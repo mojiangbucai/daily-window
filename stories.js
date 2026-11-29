@@ -1,5 +1,214 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-11-29",
+    "stories": [
+      {
+        "id": "2026-11-29-victoria-election",
+        "category": "Politics & Everyday Life",
+        "region": "Australia",
+        "date": "2026-11-28",
+        "source": "ABC News; Reuters",
+        "sourceUrl": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320",
+        "title": "Jess Wilson set to lead Victoria after election victory",
+        "dek": "Labor concedes after twelve years in state government, while counting continues.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "ABC于11月28日首发、29日更新，报道自由党—国家党联盟赢得维多利亚州选举，Ben Carroll承认败选，Jess Wilson将出任州长。此为州选举，不是澳大利亚联邦政权更替；最终席位仍待计票。Reuters交叉核实：2026-11-28，https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/",
+        "b1": [
+          "Australia's state of Victoria is preparing for a change of government. ABC News reported on November 28 that the Liberal–National Coalition had defeated Labor, putting Liberal leader Jess Wilson on course to become premier. Labor leader Ben Carroll called Wilson to accept defeat after his party's twelve years in government.",
+          "This is a state election, so it does not replace Australia's national government. State politics can still feel very close to daily life. Wilson's campaign focused on issues including damaged roads, crime and public debt. Arguments about spending and services were also part of the contest.",
+          "The winner is clear in the reporting, but counting continues. An election-night projection and a completed official seat total are different things. Readers should be careful when sharing early numbers that may change.",
+          "For the new leadership, the next test will be governing. Winning support for a fresh start is one task; explaining difficult choices is another. Residents will be able to compare the campaign's promises with the decisions that follow."
+        ],
+        "b2": [
+          "Victoria's election has ended twelve years of Labor government, with Jess Wilson expected to become the state's next premier. ABC's report, first published on November 28 and updated overnight, records Ben Carroll's concession and the Liberal–National Coalition's victory. Reuters independently reported the change in power.",
+          "The campaign connects a major political result with familiar public concerns. Roads, crime and state debt featured prominently in Wilson's message. ABC also described late proposals involving spending changes and privatisation, illustrating how a promise of renewal can involve disputed choices about services and public assets.",
+          "Two distinctions are important. This is a state-level change, rather than a change of Australia's federal government. And although the overall outcome has been called and accepted, the final allocation of seats remains subject to the counting process.",
+          "The result opens a period in which political language must become administrative decisions. A mandate to govern does not automatically settle disagreement over each individual policy. For residents, useful scrutiny will focus on what is implemented, how costs and benefits are distributed, and whether explanations remain clear after the campaign ends."
+        ],
+        "vocab": [
+          [
+            "premier",
+            "/ˈpremiə/",
+            "州长；地区政府首脑",
+            "The premier will lead the state government."
+          ],
+          [
+            "concede",
+            "/kənˈsiːd/",
+            "承认败选；承认",
+            "The leader called her opponent to concede."
+          ],
+          [
+            "projection",
+            "/prəˈdʒekʃən/",
+            "预测；推算",
+            "The projection may change as counting continues."
+          ],
+          [
+            "mandate",
+            "/ˈmændeɪt/",
+            "选民授予的执政授权",
+            "The party claimed a mandate to govern."
+          ],
+          [
+            "privatisation",
+            "/ˌpraɪvətaɪˈzeɪʃən/",
+            "私有化",
+            "The privatisation proposal prompted debate."
+          ],
+          [
+            "scrutiny",
+            "/ˈskruːtɪni/",
+            "仔细审查；监督",
+            "Public spending deserves careful scrutiny."
+          ]
+        ],
+        "question": "Which campaign promise would you examine first after a new government takes office?",
+        "thoughts": [
+          "Early action can show that a government takes voters seriously.",
+          "Major decisions also need clear evidence, costs and public scrutiny."
+        ]
+      },
+      {
+        "id": "2026-11-29-paris-womens-march",
+        "category": "Society & Equality",
+        "region": "France",
+        "date": "2026-11-28",
+        "source": "Reuters; Le Monde; Fondation des Femmes",
+        "sourceUrl": "https://www.reuters.com/video/watch/idRW194828112026RP1/",
+        "title": "Paris marches put women's safety in public view",
+        "dek": "Demonstrators call for protection, resources and a stronger response to violence.",
+        "scene": "health",
+        "readTime": 3,
+        "background": "Reuters与《世界报》11月28日确认巴黎发生反对针对女性暴力的示威。《世界报》指出有两个不同队伍，不宜把全部团体视为同一组织。相关全面立法仍在议会程序中。https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html 。组织方事前说明，2026-11-25：https://fondationdesfemmes.org/actualites/manifestation-28-novembre-2026-paris/",
+        "b1": [
+          "People marched in Paris on November 28 to call for stronger action against violence towards women. Reuters reported women's rights groups and students taking part in protest, with high living costs also among the concerns. Le Monde described two separate marches, reminding readers that a shared issue does not mean every group has the same approach.",
+          "One important demand concerned protection that works in practice. Before the demonstration, the Fondation des Femmes had called for resources for organisations helping victims, as well as changes in the system. These are the campaigners' demands, rather than proof that a proposed reform has already taken effect.",
+          "The connection between money and safety can be worth considering. A person who wants to leave a dangerous situation may also need somewhere to live and people able to offer support. Public debate can ask how those needs fit together.",
+          "A march makes concerns visible for a day. The longer question is what follows: reliable services, clear responsibilities and ways to check whether promises produce meaningful help."
+        ],
+        "b2": [
+          "Demonstrations in Paris on November 28 brought demands for women's safety into the streets. Reuters highlighted violence against women and living costs, while Le Monde reported distinct processions rather than a single unified event. That distinction matters: participants may share a broad concern while differing over political priorities and methods.",
+          "The protests also focused attention on the relationship between legislation and practical capacity. The Fondation des Femmes' earlier call to march emphasised support for victims and resources for specialist organisations. Le Monde described a wider legislative proposal still making its way through parliament, rather than a completed reform whose effects could already be measured.",
+          "The underlying issue extends beyond the wording of a law. Protection may depend on whether people can reach support, understand their options and find somewhere safe to go. Economic insecurity can complicate those decisions; this is a reason to examine services alongside legal commitments.",
+          "Public mobilisation can bring attention to neglected experiences. Its lasting significance, however, will depend on subsequent choices by institutions and decision-makers. Careful reporting should distinguish campaign demands, legislative progress and evidence of actual improvements, instead of treating them as interchangeable."
+        ],
+        "vocab": [
+          [
+            "demonstration",
+            "/ˌdemənˈstreɪʃən/",
+            "示威；集会",
+            "The demonstration called attention to public concerns."
+          ],
+          [
+            "procession",
+            "/prəˈseʃən/",
+            "行进队伍",
+            "The procession moved through the city."
+          ],
+          [
+            "legislation",
+            "/ˌledʒɪsˈleɪʃən/",
+            "立法；法律",
+            "The legislation is still being considered."
+          ],
+          [
+            "capacity",
+            "/kəˈpæsəti/",
+            "服务能力；承载能力",
+            "Support organisations need sufficient capacity."
+          ],
+          [
+            "specialist",
+            "/ˈspeʃəlɪst/",
+            "专业的；专门人员",
+            "The charity provides specialist support."
+          ],
+          [
+            "mobilisation",
+            "/ˌməʊbəlaɪˈzeɪʃən/",
+            "社会动员",
+            "Public mobilisation can attract attention to an issue."
+          ]
+        ],
+        "question": "How can people judge whether a public commitment to safety leads to practical change?",
+        "thoughts": [
+          "Clear legal protections can set standards and responsibilities.",
+          "Support services also need dependable resources and accessibility."
+        ]
+      },
+      {
+        "id": "2026-11-29-chaucers-community-books",
+        "category": "Culture & Community",
+        "region": "United States",
+        "date": "2026-11-28",
+        "source": "The Santa Barbara Independent",
+        "sourceUrl": "https://www.independent.com/2026/11/28/another-chapter-in-mahri-kerleys-storied-history/",
+        "title": "A bookseller honoured for making room for readers",
+        "dek": "A new profile celebrates Mahri Kerley and the community around Chaucer's Books.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "《Santa Barbara Independent》于11月28日刊登人物报道：Chaucer’s Books创办人Mahri Kerley获2026年圣巴巴拉县文学推广荣誉。颁奖聚会实际在11月23日；本篇按报道日期收录，未写成28日才颁奖。",
+        "b1": [
+          "A bookstore can be a place to buy something, but it can also become part of a community's memory. A November 28 profile in The Santa Barbara Independent celebrates Mahri Kerley, founder of Chaucer's Books, who was honoured as Santa Barbara County's Literary Champion for 2026. The gathering took place on November 23.",
+          "Kerley began the shop in 1974. In the report, she remembers customers helping move the bookstore when it needed a new location. She also describes ordering an extra copy when someone requested a book, thinking another reader might want it too.",
+          "Those details suggest a business built through attention to people. A recommendation or a conversation can lead someone towards a book they would not have searched for alone.",
+          "For an English student, such places offer another way to encounter reading: through curiosity rather than a fixed assignment. The wider question is what a town gains when readers can browse, ask questions and share interests in a space that has become familiar over many years."
+        ],
+        "b2": [
+          "A local literary honour can recognise work that is less visible than publishing a celebrated novel. A November 28 Santa Barbara Independent profile focuses on Mahri Kerley, founder of Chaucer's Books and the county's Literary Champion for 2026. The recognition was celebrated at a gathering on November 23, not on the article's publication date.",
+          "The report traces the store's beginnings to 1974 and recalls a move in which customers helped transport its contents. Such recollections make the relationship between a shop and its readers tangible. They suggest that a cultural institution can grow through repeated small encounters rather than a single grand project.",
+          "That is worth considering in an age when locating a particular title can be quick and convenient online. Discovery is a different experience: a conversation, an unfamiliar shelf or an unexpected recommendation may change what someone chooses to read.",
+          "The two forms of access need not be enemies. The interesting question is what each makes possible. A longstanding bookstore can offer continuity and a shared setting for intellectual curiosity, while its future still depends on the practical work of keeping the doors open."
+        ],
+        "vocab": [
+          [
+            "bookseller",
+            "/ˈbʊkselə/",
+            "书商；书店经营者",
+            "The bookseller recommended a short novel."
+          ],
+          [
+            "browse",
+            "/braʊz/",
+            "随意翻阅；浏览",
+            "She likes to browse before choosing a book."
+          ],
+          [
+            "recollection",
+            "/ˌrekəˈlekʃən/",
+            "回忆",
+            "His recollection brought the old shop to life."
+          ],
+          [
+            "tangible",
+            "/ˈtændʒəbəl/",
+            "具体可感的",
+            "The story gives a tangible example of community support."
+          ],
+          [
+            "continuity",
+            "/ˌkɒntɪˈnjuːəti/",
+            "延续性",
+            "The shop provides a sense of continuity."
+          ],
+          [
+            "curiosity",
+            "/ˌkjʊəriˈɒsəti/",
+            "好奇心",
+            "An unfamiliar title sparked her curiosity."
+          ]
+        ],
+        "question": "What can a physical bookstore offer that a search box might miss?",
+        "thoughts": [
+          "Browsing and conversation can create unexpected discoveries.",
+          "Online access can also help readers find books unavailable nearby."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "stories": [
       {
