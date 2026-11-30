@@ -1,5 +1,214 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-11-30",
+    "stories": [
+      {
+        "id": "2026-11-30-spain-election-result",
+        "category": "Politics & Society",
+        "region": "Spain",
+        "date": "2026-11-29",
+        "source": "Reuters; El País",
+        "sourceUrl": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+        "title": "Spain's election ends one contest and opens another",
+        "dek": "Sánchez concedes as the People's Party wins, with coalition arrangements still ahead.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "11月29日晚报道确认桑切斯承认败选，人民党胜出。这是此前选前报道的重要后续；与Vox的潜在联合执政并不等于已完成组阁。同步核对El País当晚现场报道：https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+        "b1": [
+          "Spain's election has moved from predictions to a result. On November 29, Pedro Sánchez accepted defeat and congratulated People's Party leader Alberto Núñez Feijóo. Reuters reported that the People's Party had won and was expected to seek a governing majority with Vox.",
+          "The result is an important change from the campaign story. Before voting, leaders could express confidence and polls could suggest possibilities. Now there is a concession. However, choosing the next government's partners and agreeing on their plans remains a separate task.",
+          "For voters, the next questions are practical. Which promises will become part of an agreement? Where will parties compromise? A shared wish to replace an opponent does not mean that partners agree about everything.",
+          "Following those decisions can make election news easier to understand. Instead of seeing one dramatic night as the end of politics, readers can watch how votes become responsibilities. The useful distinction is between winning an election, finding enough parliamentary support and then carrying out policies that affect everyday life."
+        ],
+        "b2": [
+          "Spain's November 29 election has produced a decisive new development: Pedro Sánchez conceded defeat and congratulated Alberto Núñez Feijóo. Reuters reported a People's Party victory and the prospect of a majority coalition with Vox. El País's election coverage independently recorded the concession and the winner's response.",
+          "This advances the story beyond the polling and campaign claims covered earlier. It does not, however, establish that a governing agreement has already been completed. Electoral success and government formation answer different questions: who has secured support, and how will that support be organised into an administration?",
+          "The distinction is particularly important when parties negotiate. A coalition programme can alter the priorities each party presented separately, and an agreement may reveal which commitments are negotiable. Voters deserve to understand those choices rather than being told that the result settles every policy dispute.",
+          "The next useful evidence will therefore concern concrete agreements and parliamentary steps. An election can provide a route to power without demonstrating how effectively it will be used. Following the transition helps connect the drama of a result with the slower work of accountability."
+        ],
+        "vocab": [
+          [
+            "concession",
+            "/kənˈseʃən/",
+            "承认败选；让步",
+            "The concession confirmed that the leader accepted defeat."
+          ],
+          [
+            "parliamentary",
+            "/ˌpɑːləˈmentəri/",
+            "议会的",
+            "The party needs parliamentary support."
+          ],
+          [
+            "coalition",
+            "/ˌkəʊəˈlɪʃən/",
+            "政治联盟；联合政府",
+            "The parties discussed a coalition."
+          ],
+          [
+            "transition",
+            "/trænˈzɪʃən/",
+            "过渡；转变",
+            "The transition will involve several formal steps."
+          ],
+          [
+            "negotiable",
+            "/nɪˈɡəʊʃiəbəl/",
+            "可协商的",
+            "Some commitments may prove negotiable."
+          ],
+          [
+            "accountability",
+            "/əˌkaʊntəˈbɪləti/",
+            "问责；承担责任",
+            "Clear promises make accountability easier."
+          ]
+        ],
+        "question": "What should voters look for in a coalition agreement after an election?",
+        "thoughts": [
+          "Compromise can turn competing priorities into a workable programme.",
+          "Parties should explain clearly when an agreement changes their promises."
+        ]
+      },
+      {
+        "id": "2026-11-30-college-board-security",
+        "category": "Technology & Education",
+        "region": "United States",
+        "date": "2026-11-28",
+        "source": "Reuters; BleepingComputer",
+        "sourceUrl": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+        "title": "A cyberattack reaches the college application process",
+        "dek": "College Board investigates unauthorised access while students face uncertainty.",
+        "scene": "health",
+        "readTime": 3,
+        "background": "Reuters与BleepingComputer于11月28日报道College Board账号及助学金申请系统遭未授权访问。已确认部分基本账号资料受影响；具体人数及助学金资料影响仍在调查。机构称未发现考试成绩与试题库遭不当访问的证据，不能写成所有财务资料已泄露。补充原始采访：https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "b1": [
+          "Applying to college often means trusting a website with important information. A November 28 Reuters report describes a cyberattack on College Board, the organisation behind the SAT and AP exams. It said intruders accessed account-creation and financial-aid application systems.",
+          "Some basic account information, including names and email addresses, was exposed, according to the organisation. The full effect on financial-aid users was still being assessed. College Board said it had found no evidence of improper access to its store of test scores and exam content.",
+          "Those details need to stay separate. Access to an application system does not automatically prove that every document inside it was taken. Equally, an investigation that is unfinished cannot provide every answer families want.",
+          "For students, the human problem is uncertainty during an already demanding process. Institutions need to communicate what they know, what remains unknown and how disruptions affect people trying to meet deadlines. Digital security is therefore also about access to education, rather than only a technical problem behind a screen."
+        ],
+        "b2": [
+          "A security incident at College Board has brought digital trust into the college application process. Reuters and BleepingComputer reported on November 28 that unauthorised activity affected systems for account registration and financial-aid applications. The organisation said some basic account details were exposed, while investigators continued to assess the broader impact.",
+          "The most important reporting task is to preserve the boundaries of the evidence. College Board said there was no evidence of improper access to its repository of scores and test content. The impact on financial-aid information remained under investigation, so neither complete reassurance nor a claim that all sensitive documents were stolen would be justified.",
+          "This matters because families interact with these services under time pressure. A disruption can create practical anxiety even for someone who does not yet know whether their own account was affected.",
+          "A useful institutional response needs more than a technical repair. Clear updates should distinguish confirmed findings, unresolved questions and changes to service availability. For the public, the case illustrates how cybersecurity and educational opportunity can intersect: the reliability of an application system becomes part of a student's ability to navigate an important transition."
+        ],
+        "vocab": [
+          [
+            "unauthorised",
+            "/ʌnˈɔːθəraɪzd/",
+            "未经授权的",
+            "The team investigated unauthorised access."
+          ],
+          [
+            "breach",
+            "/briːtʃ/",
+            "安全漏洞；数据泄露事件",
+            "The organisation disclosed a data breach."
+          ],
+          [
+            "repository",
+            "/rɪˈpɒzɪtəri/",
+            "资料库；存储库",
+            "The repository contains test results."
+          ],
+          [
+            "assess",
+            "/əˈses/",
+            "评估",
+            "Investigators are assessing the impact."
+          ],
+          [
+            "disruption",
+            "/dɪsˈrʌpʃən/",
+            "中断；扰乱",
+            "The disruption complicated the application process."
+          ],
+          [
+            "unresolved",
+            "/ˌʌnrɪˈzɒlvd/",
+            "尚未解决的",
+            "Several questions remain unresolved."
+          ]
+        ],
+        "question": "What information would you most need from an institution investigating a data breach?",
+        "thoughts": [
+          "Fast updates can reduce uncertainty even before every detail is known.",
+          "Messages should clearly separate verified facts from preliminary assumptions."
+        ]
+      },
+      {
+        "id": "2026-11-30-atlantic-sister-cities",
+        "category": "Culture & Community",
+        "region": "Ghana & Barbados",
+        "date": "2026-11-29",
+        "source": "Caribbean National Weekly; Ghana Broadcasting Corporation",
+        "sourceUrl": "https://www.caribbeannationalweekly.com/posts/ghanas-cape-coast-and-barbados-speightstown-establish-sister-city-partnership",
+        "title": "Two coastal communities build a connection across the Atlantic",
+        "dek": "Cape Coast and Speightstown's partnership looks towards education and shared historical memory.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "11月29日Caribbean National Weekly报道加纳Cape Coast与巴巴多斯Speightstown结为友好城市；仪式实际于11月27日举行。GBC于28日报道并直接记录总统发言。学生互访是提出的合作方向，并非已实施项目。https://www.gbcghanaonline.com/general/ghana-barbados/2026/",
+        "b1": [
+          "Two towns on opposite sides of the Atlantic are building a new relationship. Cape Coast in Ghana and Speightstown in Barbados have established a sister-city partnership. Caribbean National Weekly reported the agreement on November 29, following a ceremony held two days earlier.",
+          "The connection carries a difficult history. Both places were linked to the transatlantic trade in enslaved Africans. The partnership aims to support cultural ties, historical understanding and educational exchanges. Ghana's President John Dramani Mahama proposed visits through which schoolchildren could learn alongside one another. Those exchanges are a proposal, not an activity already completed.",
+          "For young people, learning about history can feel different when it includes meeting people whose communities share part of the story. A place name on a map can become the beginning of a conversation.",
+          "The constructive opportunity is to turn an official agreement into relationships that last. That will require practical arrangements as well as ceremonies. The question is how residents themselves can help shape the connection and make it meaningful for a new generation."
+        ],
+        "b2": [
+          "Cape Coast and Speightstown have formalised a sister-city relationship linking Ghana and Barbados. A November 29 Caribbean National Weekly report describes the agreement, while Ghana Broadcasting Corporation's November 28 coverage records the ceremony and John Dramani Mahama's call for practical cooperation. The event itself took place on November 27.",
+          "The towns' connection is rooted in the transatlantic slave trade: one associated with forced departure from Africa, the other with arrival in the Caribbean. The proposed partnership seeks to develop cultural and educational links without erasing that history. Student exchanges were suggested as a future possibility, rather than presented as an established programme.",
+          "The initiative raises a useful question about public memory. Monuments and ceremonies can recognise a past, but ongoing relationships may create different opportunities for learning. A student conversation, for example, could reveal both shared experiences and differences between present-day communities.",
+          "Success should therefore be judged beyond the signing ceremony. Meaningful participation, accessible exchanges and sustained local involvement would help turn symbolism into cooperation. Remembering forced separation can become a starting point for voluntary connection, provided the people involved have a real role in shaping what follows."
+        ],
+        "vocab": [
+          [
+            "partnership",
+            "/ˈpɑːtnəʃɪp/",
+            "合作关系",
+            "The partnership links two coastal communities."
+          ],
+          [
+            "enslaved",
+            "/ɪnˈsleɪvd/",
+            "被奴役的",
+            "The exhibition tells the stories of enslaved people."
+          ],
+          [
+            "heritage",
+            "/ˈherɪtɪdʒ/",
+            "历史文化遗产",
+            "Students explored their shared heritage."
+          ],
+          [
+            "symbolism",
+            "/ˈsɪmbəlɪzəm/",
+            "象征意义",
+            "The ceremony carries powerful symbolism."
+          ],
+          [
+            "sustained",
+            "/səˈsteɪnd/",
+            "持续的",
+            "Cooperation requires sustained involvement."
+          ],
+          [
+            "voluntary",
+            "/ˈvɒləntəri/",
+            "自愿的",
+            "The programme encourages voluntary participation."
+          ]
+        ],
+        "question": "What kind of student exchange would help people understand a shared history more deeply?",
+        "thoughts": [
+          "Meeting families and hearing local stories can make history more personal.",
+          "Careful preparation is needed so that visits go beyond ceremonial appearances."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "stories": [
       {
