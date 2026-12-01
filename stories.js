@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-01",
+    "stories": [
+      {
+        "id": "2026-12-01-duterte-trial-opens",
+        "category": "Politics & Society",
+        "region": "Philippines / Netherlands",
+        "date": "2026-11-30",
+        "source": "GMA News Online",
+        "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1011150/rodrigo-duterte-pleads-not-guilty-in-icc-trial/story/",
+        "title": "A trial in The Hague, watched from the Philippines",
+        "dek": "Former Philippine President Rodrigo Duterte pleaded not guilty as judges opened his trial at the International Criminal Court.",
+        "scene": "health",
+        "readTime": 3,
+        "background": "11 月 30 日，菲律宾前总统罗德里戈·杜特尔特在荷兰海牙出庭，对三项危害人类罪指控作无罪答辩。案件涉及其担任达沃市长及菲律宾总统期间与禁毒行动有关的谋杀和谋杀未遂指控。开庭后，法官仍需审查证据才能作出裁决。",
+        "b1": [
+          "On November 30, former Philippine President Rodrigo Duterte appeared before three judges in The Hague, a city in the Netherlands. It was the first day of his trial at the International Criminal Court. Duterte pleaded not guilty to three charges of crimes against humanity. His answer tells the court that he denies the charges. The judges will hear evidence before they decide the case.",
+          "The accusations concern killings and attempted killings linked to an anti-drug campaign. Some of the alleged crimes date back to his time as mayor of Davao City. Others concern the years when he was president. Lawyers for Duterte argue that the case should be heard in the Philippines and that the killings do not meet the legal definition of crimes against humanity.",
+          "The hearing mattered far beyond the courtroom. In the Philippines, families who lost relatives gathered to watch a broadcast of the hearing. For some, the trial is a chance to have their questions heard in public. It will take time for the court to reach a decision."
+        ],
+        "b2": [
+          "The opening of Rodrigo Duterte’s trial on November 30 brought two questions into the same courtroom. What happened to people targeted during the Philippine anti-drug campaign, and what responsibility, if any, did its former leader bear? At the International Criminal Court in The Hague, Duterte denied all three counts. Prosecutors allege that he shares responsibility for murder and attempted murder that they say formed part of a broader campaign against civilians.",
+          "GMA News Online reported that prosecutors identified 56 incidents in their case. That figure describes the scope of the allegations brought before the judges. Estimates of the wider death toll differ and cover different periods, which makes direct comparisons difficult. Duterte’s defence disputes the legal basis of the charges and argues that the Philippines has courts capable of hearing the cases.",
+          "For people following from the Philippines, the proceedings are also about who gets to speak. Lawyers representing victims can bring their clients’ experiences before the judges. The court’s separate task is to weigh evidence about the accused and decide whether the prosecution has proved the charges."
+        ],
+        "vocab": [
+          [
+            "plead not guilty",
+            "/pliːd nɑːt ˈɡɪlti/",
+            "作无罪答辩",
+            "The defendant chose to plead not guilty at the hearing."
+          ],
+          [
+            "charge",
+            "/tʃɑːrdʒ/",
+            "刑事指控",
+            "The judge read each charge aloud."
+          ],
+          [
+            "evidence",
+            "/ˈevɪdəns/",
+            "证据",
+            "The court listened to both sides and examined the evidence."
+          ],
+          [
+            "civilian",
+            "/səˈvɪliən/",
+            "平民",
+            "The report included accounts from civilian witnesses."
+          ],
+          [
+            "prosecution",
+            "/ˌprɑːsɪˈkjuːʃən/",
+            "控方；公诉",
+            "The prosecution called its first witness."
+          ],
+          [
+            "scope",
+            "/skoʊp/",
+            "范围",
+            "The document explained the scope of the inquiry."
+          ]
+        ],
+        "question": "What should an international court do to keep a trial accessible to families who live far from the courtroom?",
+        "thoughts": [
+          "Provide translated broadcasts and plain-language summaries so families can follow each stage.",
+          "Offer private briefings and protect sensitive testimony when public access could put people at risk."
+        ]
+      },
+      {
+        "id": "2026-12-01-senegal-budget-standoff",
+        "category": "Politics & Society",
+        "region": "Senegal",
+        "date": "2026-11-30",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/africa/senegals-president-says-he-is-open-dissolving-parliament-amid-budget-standoff-2026-11-30/",
+        "title": "Senegal’s budget dispute puts parliament’s future in question",
+        "dek": "President Bassirou Diomaye Faye raised the possibility of an early legislative election as a dispute over public finances continued.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "塞内加尔总统巴西鲁·迪奥马耶·法耶与国民议会就政府预算发生争执。法耶表示愿意考虑解散议会，但尚未作出决定。国际货币基金组织执行董事会也尚未批准拟议的 22 亿美元项目。",
+        "b1": [
+          "Every budget sets out how a government plans to raise and spend money. In Senegal, a disagreement about those plans has turned into a question about when people might vote again. On Sunday, President Bassirou Diomaye Faye said he was willing to consider ending the current National Assembly early. Reuters reported on November 30 that he could do this from December 2. If he takes that step, voters would choose a new group of lawmakers.",
+          "The head of the Assembly is Ousmane Sonko, who used to be Faye’s prime minister. Sonko’s party, Pastef, has most of the seats. Lawmakers have rejected several budget proposals. Earlier in November, Faye signed an order that put changes to the 2026 budget into effect despite the disagreement.",
+          "Senegal is also seeking a programme worth $2.2 billion from the International Monetary Fund. The Fund’s board has yet to approve it. For now, two decisions remain open: whether the president will call a new election and whether Senegal will get the financial support it is seeking."
+        ],
+        "b2": [
+          "In Dakar, a dispute over public finances has become a test of how Senegal’s president and legislature share power. Bassirou Diomaye Faye can dissolve the National Assembly from December 2, when it will have been in place for two years. He has raised the possibility in a televised interview, leaving legislators and voters to weigh what an early election could achieve.",
+          "The conflict has a personal history. Ousmane Sonko, now the Assembly’s president, once served as Faye’s prime minister. His party, Pastef, still controls most seats, which gives it leverage over budget proposals. Faye used a decree earlier in November to put a revised 2026 budget into force after legislative resistance. A new election would give voters a chance to change who holds that leverage, although they could return a similar majority.",
+          "The dispute also matters to the International Monetary Fund. The proposed $2.2 billion programme is tied to Senegal’s efforts to address its debt, and board approval is still pending. A vote could settle who speaks for the electorate in parliament. Decisions about spending and debt would still have to be made."
+        ],
+        "vocab": [
+          [
+            "budget",
+            "/ˈbʌdʒɪt/",
+            "预算",
+            "The city set aside more money for buses in its new budget."
+          ],
+          [
+            "lawmaker",
+            "/ˈlɔːˌmeɪkər/",
+            "立法者；议员",
+            "A lawmaker asked how the proposal would affect schools."
+          ],
+          [
+            "dissolve",
+            "/dɪˈzɑːlv/",
+            "解散（议会等）",
+            "The constitution sets out when the president can dissolve parliament."
+          ],
+          [
+            "decree",
+            "/dɪˈkriː/",
+            "政令；法令",
+            "The president issued a decree on government spending."
+          ],
+          [
+            "leverage",
+            "/ˈlevərɪdʒ/",
+            "影响力；谈判筹码",
+            "The smaller party gained leverage because its votes were needed."
+          ],
+          [
+            "pending",
+            "/ˈpendɪŋ/",
+            "尚待决定的",
+            "The request is still pending, so the project cannot start yet."
+          ]
+        ],
+        "question": "When elected leaders disagree over a budget, what should determine whether they keep negotiating or call an early election?",
+        "thoughts": [
+          "More negotiation gives representatives time to reach an agreement and keeps public business moving.",
+          "An early election lets voters weigh in when the current leaders cannot agree on a way forward."
+        ]
+      },
+      {
+        "id": "2026-12-01-athens-old-acropolis-museum",
+        "category": "Culture & Society",
+        "region": "Greece",
+        "date": "2026-11-30",
+        "source": "The Guardian",
+        "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities",
+        "title": "Old coins and new art share a home on the Acropolis",
+        "dek": "The renovated Old Acropolis Museum in Athens gives visitors two ways to explore what people choose to remember.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "雅典卫城山上的旧卫城博物馆修缮后重新开放。原馆藏的许多重要文物早已迁至山脚的新馆，如今旧馆既展出古代文物，也呈现伊拉克裔美国艺术家迈克尔·拉科维茨的当代作品。",
+        "b1": [
+          "On a hill above Athens, visitors can once again enter the Old Acropolis Museum. The nineteenth-century building stands near the Parthenon. When many of its best-known objects moved to the new museum at the bottom of the hill, the old building lost its main job. Now it has opened again with rooms for ancient objects and art made in our own time.",
+          "One exhibition tells the story of Athens through more than 750 objects. Visitors can see coins and small figures, the sort of things that help us picture ordinary life in another age. They can also see work by Michael Rakowitz, an Iraqi American artist. His work asks what people remember when they are forced to leave home.",
+          "There are many ways to spend time in a museum. You can stop to read a label or look carefully at a single object. In this building, you can also walk between objects made centuries apart and think about why people kept them. A small piece of clay and a work by a living artist can each lead you to a different story."
+        ],
+        "b2": [
+          "What should happen to a museum after its most famous objects are moved elsewhere? In Athens, the Old Acropolis Museum has reopened after a renovation that cost €6.2 million, according to The Guardian. Its former collection helped give the newer museum at the foot of the hill its purpose. The older building, close to the Parthenon, now has a different role: it makes room for contemporary art at a site associated with the ancient world.",
+          "Iraqi American artist Michael Rakowitz uses that setting to explore memory and displacement. His installation draws in part on the experiences of refugee communities in Greece. Nearby, ancient objects such as coins and small statues offer clues to lives that can be hard to imagine from the scale of the monuments outside.",
+          "Putting those exhibits in one institution changes the questions a visitor might ask. An archaeologist can use a coin to learn about the city that made it. An artist can invite us to think about why someone might carry an ordinary object when leaving home. Both questions begin with looking closely at what a person or community has kept."
+        ],
+        "vocab": [
+          [
+            "renovation",
+            "/ˌrenəˈveɪʃən/",
+            "翻修；修缮",
+            "The library reopened after a two-year renovation."
+          ],
+          [
+            "contemporary",
+            "/kənˈtempəreri/",
+            "当代的",
+            "The gallery displays contemporary photographs by local artists."
+          ],
+          [
+            "exhibition",
+            "/ˌeksɪˈbɪʃən/",
+            "展览",
+            "Our class visited an exhibition on the history of writing."
+          ],
+          [
+            "installation",
+            "/ˌɪnstəˈleɪʃən/",
+            "装置艺术作品",
+            "The installation filled the room with light and recorded voices."
+          ],
+          [
+            "displacement",
+            "/dɪsˈpleɪsmənt/",
+            "流离失所；被迫迁离",
+            "The novel follows a family rebuilding its life after displacement."
+          ],
+          [
+            "archaeologist",
+            "/ˌɑːrkiˈɑːlədʒɪst/",
+            "考古学家",
+            "An archaeologist found pieces of a bowl near the old road."
+          ]
+        ],
+        "question": "How can a museum display new art at an ancient site while giving visitors enough time and space to learn about the site itself?",
+        "thoughts": [
+          "Arrange related old and new works together and explain the connections in clear labels.",
+          "Give each exhibition its own room so visitors can choose when to make connections."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "stories": [
       {
