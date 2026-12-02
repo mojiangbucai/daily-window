@@ -1,5 +1,274 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-02",
+    "stories": [
+      {
+        "id": "2026-12-02-sweden-prime-minister-vote",
+        "category": "Politics & Society",
+        "region": "Sweden",
+        "date": "2026-11-30",
+        "source": "Sveriges riksdag",
+        "sourceUrl": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+        "title": "How Sweden approved a prime minister with 127 yes votes",
+        "dek": "Ulf Kristersson secured another term because fewer than half of Sweden’s lawmakers voted against him.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "瑞典议会于 11 月 30 日通过提名，由乌尔夫·克里斯特松继续担任首相。瑞典规则规定，至少 175 名议员投反对票才会否决提名，此次反对票为 158 张。",
+        "b1": [
+          "On November 30, Sweden’s parliament approved Ulf Kristersson for another term as prime minister. The numbers may look surprising at first. There were 127 votes in favour, 158 against and 63 abstentions. One member was absent. Since more people voted no than yes, how did he get the job?",
+          "In Sweden, parliament follows a special rule when it votes on a proposed prime minister. The candidate can take office unless at least 175 members vote no. A member who abstains chooses to vote neither yes nor no. Since the number of no votes stayed below 175, the proposal passed.",
+          "The vote came after a general election in September and more than two months of talks. Kristersson’s government brings together four parties: the Moderate Party, the Centre Party, the Christian Democrats and the Liberals. Together, they hold fewer than half the seats in parliament. Now they will have to find support from other parties when they want to pass laws."
+        ],
+        "b2": [
+          "Sweden’s November 30 vote illustrates the difference between allowing a government to form and promising to help it govern. Parliament approved Ulf Kristersson, the Moderate Party leader, after September’s election left his previous bloc without a majority. The Speaker’s proposal faced 158 votes against it. Under Swedish rules, only 175 or more votes against would have blocked it.",
+          "The Centre Party had changed sides shortly before the vote. It joined the Moderates, Christian Democrats and Liberals in a four-party coalition. Most of the Sweden Democrats’ lawmakers abstained, which helped clear the way for the new government. That decision did not bring their party into the cabinet. Reuters reported that the coalition would still have to seek support for legislation, potentially from different parties on different issues.",
+          "For voters, the distinction can be useful once the negotiations disappear from the front pages. The parliamentary vote settled who would lead the government. It left room for further bargaining over what that government will actually do."
+        ],
+        "vocab": [
+          [
+            "abstain",
+            "/əbˈsteɪn/",
+            "弃权",
+            "Several members chose to abstain during the vote."
+          ],
+          [
+            "candidate",
+            "/ˈkændɪdeɪt/",
+            "候选人",
+            "The committee interviewed each candidate on Friday."
+          ],
+          [
+            "coalition",
+            "/ˌkoʊəˈlɪʃən/",
+            "政党联盟；联合政府",
+            "Three parties formed a coalition after the election."
+          ],
+          [
+            "majority",
+            "/məˈdʒɔːrəti/",
+            "多数",
+            "The proposal needs a majority to pass."
+          ],
+          [
+            "legislation",
+            "/ˌledʒɪsˈleɪʃən/",
+            "立法；法律",
+            "Lawmakers debated new legislation on public transport."
+          ],
+          [
+            "bargaining",
+            "/ˈbɑːrɡənɪŋ/",
+            "谈判；协商",
+            "The agreement followed weeks of bargaining."
+          ]
+        ],
+        "question": "What are the benefits and drawbacks of letting a government take office without requiring a majority of yes votes?",
+        "thoughts": [
+          "It can help parties form a government when an election gives no side a clear majority.",
+          "Requiring more yes votes could show that a new government already has enough support to carry out its plans."
+        ]
+      },
+      {
+        "id": "2026-12-02-venezuela-pardons-plan",
+        "category": "Politics & Society",
+        "region": "Venezuela",
+        "date": "2026-12-01",
+        "source": "El País",
+        "sourceUrl": "https://elpais.com/america/2026-12-01/delcy-rodriguez-anuncia-indultos-en-venezuela.html",
+        "title": "Venezuela announces a plan for December pardons",
+        "dek": "Acting President Delcy Rodríguez told the National Assembly that she intends to grant pardons this month.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "委内瑞拉代总统德尔西·罗德里格斯于 12 月 1 日在国民议会宣布，计划本月给予部分人员特赦，提到涉及政治案件的人及她所称因贫困而被刑事化的人群。报道记录的是宣布的计划，具体执行情况仍待核实。",
+        "b1": [
+          "On December 1, Venezuela’s acting president, Delcy Rodríguez, spoke to the National Assembly in Caracas. While presenting her economic plans, she said that she intended to grant pardons during December. She spoke about people held in cases connected to politics and also about people she said had been punished because of their poverty.",
+          "A pardon is an official decision that can forgive an offence or remove a punishment. When a government announces that it plans to give pardons, families still need information about individual cases. For example, they might need to know whose case will be reviewed and when a decision will reach the relevant authorities.",
+          "El País reported Rodríguez’s announcement on the day of the speech. The report describes a plan, and it gives no complete list of the people who would receive a pardon. For someone waiting for news about a relative, the next important detail may be a name, a formal document or an official date for the decision to take effect."
+        ],
+        "b2": [
+          "Venezuela’s acting president used a speech on the country’s economic future to make an announcement with a much shorter timetable. Addressing the National Assembly on December 1, Delcy Rodríguez said she intended to issue pardons that month. El País reported that she referred both to political prisoners and to people she described as being criminalised because they were poor.",
+          "The announcement leaves room for questions about how officials will define those groups. Broad language does not tell a lawyer whether a particular client qualifies, or tell a family when a decision concerning their relative might be made. Even an announced pardon and a confirmed release are events that may be reported at different times. Each needs its own evidence.",
+          "For people following the story, the useful milestones are individual decisions, clear eligibility rules and verifiable changes in people’s circumstances. These details would also allow the public to judge the reach of the policy. Until then, the speech establishes what Rodríguez says she intends to do during December."
+        ],
+        "vocab": [
+          [
+            "acting",
+            "/ˈæktɪŋ/",
+            "代理的；代行职务的",
+            "The acting chair led the meeting until a new chair was chosen."
+          ],
+          [
+            "pardon",
+            "/ˈpɑːrdən/",
+            "特赦",
+            "A lawyer asked the authorities to consider a pardon."
+          ],
+          [
+            "grant",
+            "/ɡrænt/",
+            "正式给予；准予",
+            "The committee agreed to grant the students more time."
+          ],
+          [
+            "take effect",
+            "/teɪk ɪˈfekt/",
+            "生效",
+            "The new rules will take effect next month."
+          ],
+          [
+            "eligibility",
+            "/ˌelɪdʒəˈbɪləti/",
+            "资格；是否符合条件",
+            "The website lists the eligibility rules for the scholarship."
+          ],
+          [
+            "verifiable",
+            "/ˈverɪfaɪəbəl/",
+            "可核实的",
+            "The journalist asked for a verifiable date."
+          ]
+        ],
+        "question": "How could authorities explain who qualifies for a pardon while protecting the privacy of the people involved?",
+        "thoughts": [
+          "Publish clear criteria and anonymised totals so the public can see how decisions are made.",
+          "Give detailed information privately to the people affected and their lawyers, especially in sensitive cases."
+        ]
+      },
+      {
+        "id": "2026-12-02-unicef-children-ai-rules",
+        "category": "Technology & Society",
+        "region": "United States / Global",
+        "date": "2026-12-01",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/business/media-telecom/unicef-chief-warns-ai-risks-children-calls-regulation-2026-12-01/",
+        "title": "Who should make AI safer for children?",
+        "dek": "UNICEF Executive Director Catherine Russell called on governments to strengthen oversight of children’s exposure to AI.",
+        "scene": "health",
+        "readTime": 3,
+        "background": "联合国儿童基金会执行主任凯瑟琳·拉塞尔于 12 月 1 日在纽约接受路透社采访时，呼吁各国加强对儿童接触人工智能的监管。她认为，保护儿童不能只靠传播 AI 内容的社交媒体公司自律。",
+        "b1": [
+          "Imagine a young teenager opening a social media app. Some of the pictures, voices or messages on the screen may have been made with artificial intelligence. For that teenager, it may be hard to tell who made a piece of content or whether it should be trusted. This is one reason rules about AI can matter even to children who never open an AI app on purpose.",
+          "On December 1, Catherine Russell, the head of UNICEF, spoke to Reuters at a conference in New York. She urged governments to do more to protect children from risks linked to AI. She also questioned whether social media companies that share AI-made material could be expected to set and enforce all the necessary rules themselves.",
+          "One possible rule would require a clear label when a picture or voice has been made with AI. Another could make it easier for a young person to report upsetting material. Russell’s comments were a call for action. Governments and companies still face decisions about which protections to use."
+        ],
+        "b2": [
+          "Catherine Russell’s December 1 interview at the Reuters NEXT conference raised a question of responsibility. When companies distribute AI-generated material to children, who decides what precautions those companies must take? The UNICEF executive director argued that governments should strengthen regulation and that voluntary action by social media firms would be insufficient on its own.",
+          "The debate extends beyond warnings on individual posts. A label may help a child recognise a synthetic voice, but companies also make decisions about what their systems recommend and what personal information they collect. UNICEF’s earlier guidance addresses both children’s privacy and the need to test AI systems for safety. Those issues point to questions a regulator could ask before a product reaches a large audience.",
+          "The difficult part is turning general principles into rules that people can use. A school tool, a public social feed and a chatbot that imitates a friend may call for different safeguards. Any approach also needs to be clear enough for young users and their families to understand what protection they can expect."
+        ],
+        "vocab": [
+          [
+            "exposure",
+            "/ɪkˈspoʊʒər/",
+            "接触；暴露于",
+            "The study looked at teenagers’ exposure to online advertising."
+          ],
+          [
+            "regulation",
+            "/ˌreɡjəˈleɪʃən/",
+            "监管；规章",
+            "The new regulation requires clearer notices about how data is collected."
+          ],
+          [
+            "distribute",
+            "/dɪˈstrɪbjuːt/",
+            "分发；传播",
+            "The platform can distribute a short video to millions of people."
+          ],
+          [
+            "synthetic",
+            "/sɪnˈθetɪk/",
+            "人工合成的",
+            "The audio guide used a synthetic voice."
+          ],
+          [
+            "precaution",
+            "/prɪˈkɔːʃən/",
+            "预防措施",
+            "The school added extra checks as a precaution."
+          ],
+          [
+            "safeguard",
+            "/ˈseɪfɡɑːrd/",
+            "保护措施",
+            "A simple reporting button can be one safeguard against abuse."
+          ]
+        ],
+        "question": "Which safeguard should governments ask platforms to introduce first for children who see AI-generated material?",
+        "thoughts": [
+          "Clear labels would help children identify AI material while keeping useful tools available.",
+          "Safety testing and limits on recommendations may prevent problems that a label alone cannot address."
+        ]
+      },
+      {
+        "id": "2026-12-02-christmas-eve-living-heritage",
+        "category": "Culture & Society",
+        "region": "Lithuania / Poland / Ukraine",
+        "date": "2026-12-01",
+        "source": "Notes from Poland",
+        "sourceUrl": "https://notesfrompoland.com/2026/12/01/unesco-adds-poland-lithuania-and-ukraines-christmas-eve-traditions-to-heritage-list/",
+        "title": "Three countries and an empty place at the table",
+        "dek": "UNESCO recognised Christmas Eve traditions shared by Lithuania, Poland and Ukraine, including customs kept around the dinner table.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "联合国教科文组织于 12 月 1 日将立陶宛、波兰和乌克兰共同申报的平安夜庆祝传统列入非物质文化遗产名录。相关习俗包括在桌布下铺干草、留一个空座位，以及准备多道传统菜肴。",
+        "b1": [
+          "At some Christmas Eve dinners in Lithuania, Poland and Ukraine, families set one more place than they need. They may put hay under the tablecloth and prepare a meal with at least twelve dishes. On December 1, UNESCO added the three countries’ shared Christmas Eve traditions to its list of intangible cultural heritage. The list recognises customs that people practise and pass on to others.",
+          "Some dishes cross national borders. A sweet dish made with grain, poppy seeds and honey has related names in the three countries. Fish and beetroot soup can also appear on the table. In Poland, some families break pieces from a thin wafer and offer one another good wishes before dinner.",
+          "A meal like this can be a lesson without a classroom. A child can find out how a dish is made by helping an older relative in the kitchen. A guest can ask why a place at the table has been left empty. Each December gives people another chance to share the answers."
+        ],
+        "b2": [
+          "The UNESCO listing announced on December 1 recognises a tradition that depends on people doing ordinary things together: planning a meal, laying a table and sharing food. Lithuania initiated the joint nomination with Poland and Ukraine. Their application drew attention to details familiar across borders, including hay tucked beneath the tablecloth and a place left unoccupied.",
+          "One reason a shared listing works is that it leaves space for variation. A preparation of grain, poppy seeds and honey is known by related names in the three countries. Other dishes and rituals can vary by household. A Polish family might share a wafer before supper, while another family’s evening may be organised around different recipes or memories.",
+          "A list entry can make a custom more visible to people who have never taken part in it. Keeping the practice going takes a different kind of work. It may mean showing a child how to prepare an ingredient, recording an older relative’s recipe or making room for a newcomer at a celebration. These small acts give a living tradition somewhere to go next."
+        ],
+        "vocab": [
+          [
+            "tablecloth",
+            "/ˈteɪbəlklɔːθ/",
+            "桌布",
+            "We spread a clean tablecloth before the guests arrived."
+          ],
+          [
+            "heritage",
+            "/ˈherɪtɪdʒ/",
+            "文化遗产；传统",
+            "The festival celebrates the town’s musical heritage."
+          ],
+          [
+            "wafer",
+            "/ˈweɪfər/",
+            "薄脆片；薄饼",
+            "Each guest received a small wafer before the meal."
+          ],
+          [
+            "nomination",
+            "/ˌnɑːməˈneɪʃən/",
+            "提名；申报",
+            "The countries submitted a joint nomination for the tradition."
+          ],
+          [
+            "unoccupied",
+            "/ʌnˈɑːkjəpaɪd/",
+            "空着的；无人占用的",
+            "The chair near the window remained unoccupied."
+          ],
+          [
+            "variation",
+            "/ˌveriˈeɪʃən/",
+            "变化；不同形式",
+            "Every family seems to have its own variation of the recipe."
+          ]
+        ],
+        "question": "What should a community preserve when a tradition has many local and family versions?",
+        "thoughts": [
+          "Document a few shared practices so new participants have a clear starting point.",
+          "Record many family versions to show how the tradition changes and stays meaningful."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "stories": [
       {
