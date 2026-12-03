@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-03",
+    "stories": [
+      {
+        "id": "2026-12-03-israel-coalition-talks",
+        "category": "Politics & Society",
+        "region": "Israel",
+        "date": "2026-12-02",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/israel-election-netanyahu-eisenkot-coalition-government-46211a040717ea7a0c643dad2204e537",
+        "title": "Why 48 seats leave Israel’s next government undecided",
+        "dek": "Gadi Eisenkot has signed deals with several parties, but he still needs enough support to win a vote in parliament.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "以色列 10 月 27 日议会选举后，亚沙尔党领导人加迪·艾森科特获组阁机会。他已与多个政党达成协议，但其阵营在 120 席议会中只有 48 席。截至 12 月 2 日报道时，组阁仍在谈判。",
+        "b1": [
+          "Weeks after Israel’s October 27 election, Gadi Eisenkot says he is close to forming a government. On December 2, the Associated Press reported that the Yashar party leader had reached agreements with partners from different parts of the political spectrum. His group still had only 48 of the 120 seats in the Knesset, Israel’s parliament. Benjamin Netanyahu remained prime minister while the talks continued.",
+          "A new government needs more yes votes than no votes when lawmakers vote on it. Some parties may choose to abstain, meaning they vote neither yes nor no. Other parties can support the proposed government in the vote and stay outside it. This gives Eisenkot several ways to look for the extra support he needs.",
+          "One issue in the talks is whether students at ultra-Orthodox Jewish religious schools should be exempt from military service. Parties disagree on what to do about those exemptions. Eisenkot faces a December 6 deadline to form a government and can seek an extension."
+        ],
+        "b2": [
+          "For Gadi Eisenkot, getting several parties to sign coalition agreements has solved only part of the problem. The former military chief’s bloc holds 48 seats in the 120-member Knesset. An approval vote depends on how many lawmakers actually vote for and against the proposed government. Parties may therefore influence the result by abstaining or by offering support without seeking cabinet posts.",
+          "That arithmetic gives smaller parties leverage. United Torah Judaism, which holds seven seats, has said it is in talks with Eisenkot. The question of military service complicates the negotiations. Eisenkot and allies have advocated ending longstanding exemptions for most ultra-Orthodox men. Winning over a party that wants to protect those exemptions could strain the agreements he has already made.",
+          "The negotiations show why an election result and a governing agreement arrive on different timetables. Voters decide who sits in parliament, and those legislators decide how to use their seats. As of December 2, Eisenkot was still trying to put together a government ahead of his December 6 deadline."
+        ],
+        "vocab": [
+          [
+            "coalition",
+            "/ˌkoʊəˈlɪʃən/",
+            "政党联盟；联合政府",
+            "Several parties negotiated a coalition after the election."
+          ],
+          [
+            "abstain",
+            "/əbˈsteɪn/",
+            "弃权",
+            "Two lawmakers chose to abstain in the final vote."
+          ],
+          [
+            "exempt",
+            "/ɪɡˈzempt/",
+            "免除的；获豁免的",
+            "Children under six are exempt from the entrance fee."
+          ],
+          [
+            "extension",
+            "/ɪkˈstenʃən/",
+            "延期；延长期",
+            "The team requested a one-week extension."
+          ],
+          [
+            "leverage",
+            "/ˈlevərɪdʒ/",
+            "谈判筹码；影响力",
+            "The smaller party gained leverage when its votes became necessary."
+          ],
+          [
+            "cabinet",
+            "/ˈkæbɪnət/",
+            "内阁",
+            "The cabinet met to discuss the annual budget."
+          ]
+        ],
+        "question": "When should a small party offer support from outside a government instead of joining it?",
+        "thoughts": [
+          "Outside support lets a party keep its independence and judge each proposal separately.",
+          "Joining the government gives a party more responsibility and a clearer chance to carry out its promises."
+        ]
+      },
+      {
+        "id": "2026-12-03-google-georgia-data-center",
+        "category": "Technology & Business",
+        "region": "United States",
+        "date": "2026-12-02",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+        "title": "What a Google data center could mean for its neighbours",
+        "dek": "Google plans a $17 billion campus in Columbia County, Georgia, with proposed jobs and funding for household energy improvements.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "谷歌于 12 月 2 日宣布，拟在美国佐治亚州哥伦比亚县投资 170 亿美元建设数据中心园区。谷歌预计项目将带来数千个建筑岗位及约 450 个长期运营岗位，这些仍是预估。",
+        "b1": [
+          "A data center is a building full of computers that store information and run online services. On December 2, Google said it plans to spend $17 billion on a new group of data center buildings in Columbia County, Georgia. The company expects construction to create thousands of jobs. It also expects about 450 people to have long-term jobs running the site.",
+          "The two kinds of jobs tell different parts of the story. During construction, workers build the site and install equipment. After it opens, a smaller team can keep the buildings and machines running. For someone thinking about training for a new job, it matters when the work will begin and how long it is expected to last.",
+          "Large data centers also need a lot of electricity. Google said it would increase its funding for energy programmes in Georgia to $15 million. Some of that money is intended to help households use less electricity through repairs and upgrades. The campus and its expected jobs were still plans at the time of the announcement."
+        ],
+        "b2": [
+          "Google’s planned $17 billion data center campus in Columbia County shows how a decision about computing capacity becomes a local question about jobs and power. For Google, the project adds infrastructure as demand grows. For nearby communities, the practical questions include how many jobs will last and who will pay for any additional electricity infrastructure.",
+          "The company separates its projections into thousands of construction jobs and around 450 long-term operational positions. The distinction matters when residents weigh the benefits of hosting a large project. Google also announced plans to support electrical apprenticeship centres in Georgia. Those programmes aim to train workers whose skills could be useful on other projects as well.",
+          "Reuters reported that data centers’ electricity use is drawing political scrutiny. Google says it is expanding state-wide energy impact funding to $15 million, with some funds intended to help households lower their bills through efficiency upgrades and related work. The announcement gives residents figures to track as the project develops, from the posts actually filled to the improvements households receive."
+        ],
+        "vocab": [
+          [
+            "campus",
+            "/ˈkæmpəs/",
+            "园区；校园",
+            "The company plans to build a research campus near the station."
+          ],
+          [
+            "construction",
+            "/kənˈstrʌkʃən/",
+            "建设；施工",
+            "Construction of the new library will begin next year."
+          ],
+          [
+            "operational",
+            "/ˌɑːpəˈreɪʃənəl/",
+            "运营的；运转中的",
+            "The plant needs an operational team after it opens."
+          ],
+          [
+            "apprenticeship",
+            "/əˈprentɪsʃɪp/",
+            "学徒培训",
+            "She started an apprenticeship to become an electrician."
+          ],
+          [
+            "scrutiny",
+            "/ˈskruːtəni/",
+            "仔细审视；监督",
+            "The energy plan came under public scrutiny."
+          ],
+          [
+            "efficiency",
+            "/ɪˈfɪʃənsi/",
+            "效率；能效",
+            "New windows improved the building’s energy efficiency."
+          ]
+        ],
+        "question": "What should a county ask a data center developer to report once construction begins?",
+        "thoughts": [
+          "Track how many residents are hired and how many jobs last beyond construction.",
+          "Publish electricity use and grid costs so residents can see how the project affects local services."
+        ]
+      },
+      {
+        "id": "2026-12-03-unesco-disability-community-projects",
+        "category": "Community & Culture",
+        "region": "China / Mongolia",
+        "date": "2026-12-02",
+        "source": "UNESCO",
+        "sourceUrl": "https://www.unesco.org/en/articles/unesco-selects-ten-community-led-projects-advance-disability-inclusion-china-and-mongolia",
+        "title": "From blind football to a warning everyone can receive",
+        "dek": "UNESCO selected ten projects led by disability organisations in China and Mongolia, including work on theatre, school sport and emergency alerts.",
+        "scene": "health",
+        "readTime": 3,
+        "background": "联合国教科文组织在 12 月 2 日发布的消息中公布了残障包容小额资助的入选项目。35 份申请中有 10 个项目获选，中国占 6 个，蒙古国占 4 个。入选意味着项目获得支持，成效仍需后续观察。",
+        "b1": [
+          "Imagine that a warning appears on a screen during an emergency. The message may be clear to people who can see it, while others need a different way to receive the same information. One project in Mongolia will explore how disaster warnings can better reach people with visual disabilities. UNESCO listed it among ten projects selected for support in China and Mongolia.",
+          "The programme received 35 proposals and chose six projects in China and four in Mongolia. The projects have different aims. The Mongolian Blind Football Federation plans to help secondary school students and teachers learn about disability through football. A project in Beijing aims to help women with disabilities lead accessible theatre activities.",
+          "These projects start with the experiences of people who know the barriers first-hand. Their ideas may change how a lesson, performance or warning is designed. The selection gives local groups a chance to put those ideas into practice. Later, they can find out what works and what still needs to change."
+        ],
+        "b2": [
+          "UNESCO’s small grants programme brings a basic design question into several areas of community life: who decides what needs to change? Its East Asia office selected ten of 35 proposals for support in China and Mongolia. Organisations of persons with disabilities are set to lead the projects, which range from accessible public information to opportunities for leadership in sport and the arts.",
+          "A theatre project in Beijing focuses on women with disabilities becoming facilitators. That role shifts some decisions about how sessions are run to people who have direct experience of access barriers. In Mongolia, a project on disaster alerts explores whether warnings can reach people with visual disabilities in a form they can use. The two projects work in very different settings, yet both ask whose experience shapes a service.",
+          "The grants support planned work, so success will need to be assessed as the projects develop. For an emergency alert, a practical test would be whether people receive and understand it in time. For a theatre programme, participants could help define what meaningful leadership looks like."
+        ],
+        "vocab": [
+          [
+            "proposal",
+            "/prəˈpoʊzəl/",
+            "提案；申请方案",
+            "The group wrote a proposal for a new sports programme."
+          ],
+          [
+            "accessible",
+            "/əkˈsesəbəl/",
+            "无障碍的；便于使用的",
+            "The exhibition provides accessible guides in several formats."
+          ],
+          [
+            "barrier",
+            "/ˈbæriər/",
+            "障碍",
+            "A flight of stairs can be a barrier to entering the building."
+          ],
+          [
+            "facilitator",
+            "/fəˈsɪləteɪtər/",
+            "活动引导者；协调者",
+            "The facilitator helped everyone contribute to the discussion."
+          ],
+          [
+            "alert",
+            "/əˈlɜːrt/",
+            "警报；提醒",
+            "We received a weather alert before the storm."
+          ],
+          [
+            "first-hand",
+            "/ˌfɜːrstˈhænd/",
+            "亲身地；直接地",
+            "The organisers learned first-hand what made the route difficult."
+          ]
+        ],
+        "question": "How should schools choose an activity that helps students understand disability and access?",
+        "thoughts": [
+          "Try an activity such as blind football so students can discover the value of different ways to communicate.",
+          "Invite disabled people to lead the activity and explain which everyday barriers they want students to understand."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "stories": [
       {
