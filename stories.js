@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-04",
+    "stories": [
+      {
+        "id": "2026-12-04-kim-keon-hee-supreme-court",
+        "category": "Politics & Society",
+        "region": "South Korea",
+        "date": "2026-12-03",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/south-koreas-supreme-court-upholds-5-year-prison-term-former-first-lady-kim-2026-12-03/",
+        "title": "South Korea’s top court upholds five-year sentence for former first lady",
+        "dek": "The Supreme Court upheld Kim Keon Hee’s prison sentence in a case about luxury gifts and political favours.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "12 月 3 日，韩国最高法院维持对前第一夫人金建希的五年监禁判决。法院认定她收受贿赂，送礼者希望借此获得公职任命等帮助。金建希否认有不当行为。",
+        "b1": [
+          "South Korea’s Supreme Court upheld a five-year prison sentence for former first lady Kim Keon Hee on December 3. The judges agreed with a lower court that Kim had accepted valuable gifts in exchange for political favours. Reuters reported that the gifts included jewellery and a gold turtle. Kim, the wife of former President Yoon Suk Yeol, has denied wrongdoing.",
+          "People give presents for many reasons. In this case, the court looked at what the people who gave the gifts hoped to receive. One business owner wanted a government job for his son-in-law. A former university president wanted to lead the country’s national education commission. The judgment concerned gifts received both before and during Yoon’s presidency.",
+          "Kim did not attend court when the ruling was given. Her lawyer told reporters that they respected the decision. The case offers a way to think about public trust. If people believe that a valuable present can help someone gain access to a public job, they may begin to doubt how appointments are made."
+        ],
+        "b2": [
+          "A luxury gift is easy to describe. Its purpose can be much harder to establish. On December 3, South Korea’s Supreme Court upheld the five-year prison term of Kim Keon Hee, the former first lady, after agreeing with a lower court’s finding that she had accepted bribes. Kim has denied wrongdoing, and her lawyer said they respected the decision.",
+          "The people involved in the case had different reasons for seeking influence. According to Reuters, a construction company owner wanted an appointment for a relative, while a former university president wanted a senior education post. The court considered gifts from before and during Yoon Suk Yeol’s presidency. Those details matter because informal access can be valuable even when the recipient has no formal authority to make an appointment.",
+          "Rules on gifts can make such relationships easier to examine. A disclosure record might show when a gift arrived and who sent it. Courts still have to assess what the evidence says about the purpose of the exchange in an individual case."
+        ],
+        "vocab": [
+          [
+            "uphold",
+            "/ʌpˈhoʊld/",
+            "维持（判决）",
+            "The appeals court decided to uphold the earlier ruling."
+          ],
+          [
+            "sentence",
+            "/ˈsentəns/",
+            "刑罚；判刑",
+            "The judge explained how the sentence had been decided."
+          ],
+          [
+            "bribe",
+            "/braɪb/",
+            "贿赂",
+            "The official reported an offer of a bribe."
+          ],
+          [
+            "favour",
+            "/ˈfeɪvər/",
+            "关照；特殊照顾",
+            "The contractor asked for a favour after the meeting."
+          ],
+          [
+            "appointment",
+            "/əˈpɔɪntmənt/",
+            "任命",
+            "The appointment to the public board was announced on Friday."
+          ],
+          [
+            "disclosure",
+            "/dɪsˈkloʊʒər/",
+            "披露；公开",
+            "The rules require disclosure of expensive gifts."
+          ]
+        ],
+        "question": "How should a government decide which gifts connected to public office must be declared?",
+        "thoughts": [
+          "Require disclosure of all gifts above a clear value so the public can see who gave them.",
+          "Look at the relationship and timing as well, because a low-value gift can still be part of a pattern."
+        ]
+      },
+      {
+        "id": "2026-12-04-nvidia-senate-hearing",
+        "category": "Technology & Business",
+        "region": "United States",
+        "date": "2026-12-03",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
+        "title": "US senators question Nvidia’s CEO over chip exports",
+        "dek": "Jensen Huang testified before the Senate Banking Committee about safeguards for advanced AI chips and what he told his board.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "12 月 3 日，英伟达首席执行官黄仁勋出席美国参议院银行委员会听证会。两党议员就先进芯片出口管制、客户审查及他向董事会披露的信息提问。听证会仍属于调查和监督程序。",
+        "b1": [
+          "On December 3, Nvidia chief executive Jensen Huang answered questions from US senators for more than three hours. The Senate Banking Committee was examining rules that control where advanced computer chips can be sold. Nvidia makes chips widely used for artificial intelligence, so lawmakers wanted to know what happens after those products leave the company.",
+          "Senators from both major parties asked about Megaspeed, a Singapore-based company that had bought Nvidia products. They wanted to know whether chips could have reached destinations where sales were restricted, and what Nvidia had done when concerns came up. The Associated Press reported that Nvidia had stopped selling to Megaspeed in June 2025. Huang also told senators he had not informed Nvidia’s board about a personal relationship with a former employee of that customer.",
+          "The meeting was a public hearing. Senators could ask Huang to explain past decisions and put his answers on the record. Their questions also pointed to a wider problem: once a product is sold, how can companies and regulators check where it goes?"
+        ],
+        "b2": [
+          "The December 3 hearing put two kinds of oversight side by side. Senators wanted to understand how Nvidia monitored the sale of advanced chips and how its own directors learned about possible conflicts involving senior management. Jensen Huang, appearing as chief executive, faced questions from Democrats and Republicans on the Senate Banking Committee.",
+          "A sale to a customer based in one country can raise compliance questions about where the equipment eventually goes. The committee examined Nvidia’s dealings with Singapore-based Megaspeed amid allegations that the customer had diverted restricted chips. Senators also pressed Huang on his relationship with a former Megaspeed employee. According to the Associated Press, Huang testified that he had not disclosed the relationship to Nvidia’s board.",
+          "The senators’ questions and Huang’s answers give the public a record to compare with other evidence. They also highlight how two safeguards can depend on one another. Regulators need accurate information about customers and deliveries, while a corporate board needs enough information to ask whether business decisions were made independently."
+        ],
+        "vocab": [
+          [
+            "testify",
+            "/ˈtestɪfaɪ/",
+            "作证",
+            "The chief executive agreed to testify before the committee."
+          ],
+          [
+            "oversight",
+            "/ˈoʊvərsaɪt/",
+            "监督",
+            "The committee provides oversight of public spending."
+          ],
+          [
+            "restriction",
+            "/rɪˈstrɪkʃən/",
+            "限制；管制",
+            "The new restriction applies to certain exports."
+          ],
+          [
+            "divert",
+            "/daɪˈvɜːrt/",
+            "转运；改变去向",
+            "The company investigated an attempt to divert a shipment."
+          ],
+          [
+            "disclose",
+            "/dɪsˈkloʊz/",
+            "披露",
+            "Directors must disclose any financial interest in a supplier."
+          ],
+          [
+            "compliance",
+            "/kəmˈplaɪəns/",
+            "合规；遵守规定",
+            "The company hired a team to check compliance with trade rules."
+          ]
+        ],
+        "question": "Who should carry more responsibility for checking where restricted chips end up?",
+        "thoughts": [
+          "Manufacturers know their products and customers best, so they can spot unusual orders early.",
+          "Public authorities have investigative powers and can coordinate checks across companies and borders."
+        ]
+      },
+      {
+        "id": "2026-12-04-canberra-car-culture-art",
+        "category": "Culture & Everyday Life",
+        "region": "Australia",
+        "date": "2026-12-04",
+        "source": "ABC News (Australia)",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-04/act-full-throttle-car-exhibition-national-gallery-of-australia/107456836",
+        "title": "A woven Toyota and a Porsche that needed a wider door",
+        "dek": "A Canberra exhibition uses cars to explore how people see themselves and the places they live.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "澳大利亚国家美术馆的汽车文化展《Full Throttle》将于 12 月 5 日向公众开放。展品包括澳大利亚中部女性编织团体制作的彩虹色丰田越野车，以及艺术家埃尔温·武尔姆创作的保时捷雕塑。澳大利亚广播公司于当地时间 12 月 4 日刊发报道。",
+        "b1": [
+          "When the National Gallery of Australia prepared its new exhibition, one artwork was so wide that staff had to remove the front doors to bring it inside. The sculpture, by artist Erwin Wurm, looks like a Porsche that has grown round and heavy. It is part of Full Throttle, an exhibition scheduled to open in Canberra on December 5.",
+          "Another car in the exhibition was made in a very different way. Fifty women from the Tjanpi Desert Weavers in central Australia spent two months making a large, brightly coloured version of a Toyota LandCruiser. Viewers can recognise the shape of a vehicle used in remote areas and see the work of many hands in its woven surface.",
+          "The show also brings together films, paintings, clothes and photographs. A visitor who knows little about art may still arrive with a memory of a family car, a long journey or a first driving lesson. Those ordinary memories give people somewhere to start when they look at the work."
+        ],
+        "b2": [
+          "The practical challenge of getting Erwin Wurm’s oversized Porsche sculpture through the entrance gives the National Gallery of Australia’s exhibition an almost comic opening scene. The work, borrowed from MONA in Hobart, changes the shape of a car many viewers might associate with speed and status. By exaggerating its size, Wurm gives visitors a reason to look again at an object they already recognise.",
+          "The woven Toyota by the Tjanpi Desert Weavers offers a different point of view. Fifty women from remote central Australia contributed to the piece. Their choice of a LandCruiser draws attention to a vehicle with a familiar place in travel outside cities. The visible work of weaving gives that familiar shape a second story about how an artwork gets made.",
+          "Full Throttle is scheduled to run from December 5 to April 11 at the Canberra gallery. Its use of sculpture, film and other forms opens the exhibition to several audiences. One visitor can follow the design of the cars, while another may pay more attention to what the artworks say about daily life."
+        ],
+        "vocab": [
+          [
+            "sculpture",
+            "/ˈskʌlptʃər/",
+            "雕塑",
+            "A steel sculpture stands outside the library."
+          ],
+          [
+            "woven",
+            "/ˈwoʊvən/",
+            "编织而成的",
+            "The artist used woven fabric to cover the frame."
+          ],
+          [
+            "remote",
+            "/rɪˈmoʊt/",
+            "偏远的",
+            "The road links several remote communities."
+          ],
+          [
+            "oversized",
+            "/ˈoʊvərsaɪzd/",
+            "特大号的；尺寸过大的",
+            "The oversized painting barely fit into the lift."
+          ],
+          [
+            "exaggerate",
+            "/ɪɡˈzædʒəreɪt/",
+            "夸张；夸大",
+            "The cartoonist chose to exaggerate the shape of the car."
+          ],
+          [
+            "status",
+            "/ˈsteɪtəs/",
+            "地位",
+            "Some buyers see an expensive watch as a symbol of status."
+          ]
+        ],
+        "question": "What everyday object would you put in an exhibition about your community, and how would you display it?",
+        "thoughts": [
+          "Display a familiar object with stories from the people who use it every day.",
+          "Ask artists to change its shape or materials so visitors can see a familiar object differently."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "stories": [
       {
