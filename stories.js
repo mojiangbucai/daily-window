@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-05",
+    "stories": [
+      {
+        "id": "2026-12-05-un-secretary-general-selection",
+        "category": "Politics & Society",
+        "region": "United Nations / Global",
+        "date": "2026-12-04",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/un-secretary-general-security-council-guterres-b842a4f55059c60a5853507c109ad259",
+        "title": "Why the United Nations still has no next leader",
+        "dek": "The Security Council had yet to agree on a successor to António Guterres as the end of his term approached.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "联合国秘书长安东尼奥·古特雷斯的任期将于 12 月 31 日结束。美联社 12 月 4 日报道，安理会仍未就推荐哪位继任者达成一致。根据《联合国宪章》，秘书长由联大根据安理会的推荐任命。",
+        "b1": [
+          "António Guterres has led the United Nations for ten years. His term ends on December 31, but on December 4 the Associated Press reported that the organisation still had no agreement on who should take his place. The next term is due to begin on January 1. Eight people were in the running at the time of the report.",
+          "Choosing a secretary-general involves two groups. First, the Security Council must recommend a candidate. The General Assembly, where all 193 member countries are represented, then appoints the candidate. Five countries have permanent seats on the council: China, France, Russia, the United Kingdom and the United States. Each can block a formal recommendation.",
+          "The council has been using private practice votes to find out how much support each candidate has. The latest round mentioned in the report, held on November 30, did not produce agreement. Liberia’s ambassador, Lewis Brown II, said he would help council members continue talking in December. What happens if the year ends without a choice is still unclear."
+        ],
+        "b2": [
+          "The uncertainty over António Guterres’s successor shows how much power sits with the UN Security Council at the start of the appointment process. The General Assembly makes the appointment, but it needs a name from the council before it can take that step. A candidate with support from many countries can still face opposition from one of the five permanent council members, any of whom can veto a formal recommendation.",
+          "At the tenth informal poll on November 30, council members again failed to settle on a candidate. The polls let diplomats test support without publishing how each country voted. They can help identify a possible compromise, although they leave people outside the room with little information about why a particular person is being held up.",
+          "The Associated Press reported on December 4 that no agreement had emerged. Guterres’s term ends on December 31 and the incoming term is scheduled to start on January 1. An appointment close to that date would give the new leader little time to prepare."
+        ],
+        "vocab": [
+          [
+            "successor",
+            "/səkˈsesər/",
+            "继任者",
+            "The director introduced her successor to the staff."
+          ],
+          [
+            "term",
+            "/tɜːrm/",
+            "任期",
+            "His second term ends in December."
+          ],
+          [
+            "recommend",
+            "/ˌrekəˈmend/",
+            "推荐；建议",
+            "The panel will recommend a candidate for the role."
+          ],
+          [
+            "veto",
+            "/ˈviːtoʊ/",
+            "否决；否决权",
+            "One member threatened to veto the proposal."
+          ],
+          [
+            "informal",
+            "/ɪnˈfɔːrməl/",
+            "非正式的",
+            "Delegates held informal talks before the meeting."
+          ],
+          [
+            "compromise",
+            "/ˈkɑːmprəmaɪz/",
+            "折中方案；妥协",
+            "Both sides accepted a compromise after a long discussion."
+          ]
+        ],
+        "question": "How much of the process for choosing an international leader should take place in public?",
+        "thoughts": [
+          "Publish more information about the votes so member countries can see where the process is stuck.",
+          "Keep early talks private so diplomats can explore compromises before taking a public position."
+        ]
+      },
+      {
+        "id": "2026-12-05-tiktok-senegal-migration-posts",
+        "category": "Technology & Society",
+        "region": "Senegal / Spain",
+        "date": "2026-12-04",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/business/media-telecom/tiktok-removes-some-migrant-boat-content-response-senegal-complaint-2026-12-04/",
+        "title": "TikTok reviews posts about dangerous boat crossings",
+        "dek": "The platform said it had started taking down material that broke its rules after a request from Senegalese police.",
+        "scene": "health",
+        "readTime": 3,
+        "background": "路透社 12 月 4 日报道，塞内加尔警方要求 TikTok 处理其认为鼓励危险海上偷渡的内容。TikTok 称已开始下架违反平台规则的内容，未披露具体数量。警方发言人当时表示尚未核实相关内容是否已被移除。",
+        "b1": [
+          "On December 4, TikTok told Reuters it had started removing some posts connected to migration from Senegal. Earlier in the week, Senegalese police asked the video platform to take down material they believed was encouraging people to make dangerous boat journeys to Europe. Some of those journeys head towards Spain’s Canary Islands.",
+          "Police said that some videos showed an attractive picture of life in Europe while leaving out the risks of crossing the sea. The company said it reviewed the material and removed posts that broke its rules. It kept some posts it considered educational. TikTok did not say how many videos it had removed. A police spokesperson said he had yet to check whether the posts that concerned the authorities were gone.",
+          "People share migration stories for different reasons. One person might describe a personal experience. Another might try to persuade viewers to pay for a trip. That difference helps explain why deciding what to remove can take more care than looking for videos on a single topic."
+        ],
+        "b2": [
+          "Senegal’s request to TikTok raises a difficult question about what a video does as well as what it shows. A clip of people arriving in the Canary Islands can document an experience. Another clip with similar images could be used to promote a risky crossing. Senegalese police said some posts made the journey sound appealing and omitted the dangers.",
+          "TikTok told Reuters on December 4 that it had begun removing content that violated its rules. It said some material was educational and stayed online. The company did not identify the posts it removed or give a total. A police spokesperson said he had yet to verify whether the company had removed the material that concerned investigators. The accounts establish that some moderation started, while leaving its scope uncertain.",
+          "Senegalese civil society groups also questioned how much removing material can achieve. Reuters reported that some wanted the government to focus on issues such as limited employment for young people. The two responses address different points in a person’s decision: what they encounter online and what options they have at home."
+        ],
+        "vocab": [
+          [
+            "crossing",
+            "/ˈkrɔːsɪŋ/",
+            "横渡；渡海行程",
+            "Rough weather delayed the ferry crossing."
+          ],
+          [
+            "platform",
+            "/ˈplætfɔːrm/",
+            "网络平台",
+            "She posted the interview on a video platform."
+          ],
+          [
+            "omit",
+            "/oʊˈmɪt/",
+            "省略；遗漏",
+            "The short notice omitted the date of the second meeting."
+          ],
+          [
+            "moderation",
+            "/ˌmɑːdəˈreɪʃən/",
+            "内容审核与管理",
+            "The platform explained its moderation rules to users."
+          ],
+          [
+            "verify",
+            "/ˈverɪfaɪ/",
+            "核实",
+            "The reporter called the agency to verify the number."
+          ],
+          [
+            "scope",
+            "/skoʊp/",
+            "范围",
+            "The company has yet to explain the scope of its review."
+          ]
+        ],
+        "question": "How should a platform tell the difference between a video that documents a dangerous crossing and one that promotes it?",
+        "thoughts": [
+          "Look for what the speaker asks viewers to do, such as paying for a trip.",
+          "Keep accounts of personal experience available and ask for more context when the purpose is unclear."
+        ]
+      },
+      {
+        "id": "2026-12-05-korea-hanji-paper",
+        "category": "Culture & Everyday Life",
+        "region": "South Korea",
+        "date": "2026-12-03",
+        "source": "Korea.net",
+        "sourceUrl": "https://www.korea.net/NewsFocus/Culture/view?articleId=303903",
+        "title": "A sheet of paper that carries a craft tradition",
+        "dek": "UNESCO has recognised the skills behind hanji, a Korean paper used in books, crafts and everyday objects.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "联合国教科文组织委员会于 12 月 2 日在厦门将韩国传统韩纸制作技艺及相关文化实践列入非物质文化遗产名录。韩国政府门户网站 Korea.net 于 12 月 3 日报道。韩纸以构树皮纤维等为原料，可用于印刷、手工艺和日常用品。",
+        "b1": [
+          "A sheet of hanji begins with fibres from the bark of the paper mulberry tree. A paper maker lifts the fibres from water using a bamboo screen. As the screen moves, the fibres spread into a thin layer. The sheet is then dried and smoothed. It takes practice to make the layer even.",
+          "On December 2, a UNESCO committee meeting in Xiamen, China, added the traditional skills behind this Korean paper to its list of intangible cultural heritage. Korea.net reported the decision the next day. Hanji has been used for printing and keeping records, and people also make crafts and everyday objects with it.",
+          "There will be a chance to see some of these uses in Seoul. An exhibition at the Craft Trend Fair is planned for December 17 to 20. It is expected to include books and other products made with hanji. Looking closely at a finished piece might make a visitor wonder how something as ordinary as paper can carry so much knowledge."
+        ],
+        "b2": [
+          "What exactly does UNESCO recognise when a craft enters its heritage list? In the case of hanji, the Korean paper recognised at a committee meeting in Xiamen on December 2, the entry covers the techniques and cultural practices surrounding its production. A finished book can be kept on a shelf for generations. The skills used to make its paper have to be passed from person to person.",
+          "Korea.net’s December 3 report describes paper makers working with mulberry bark fibres and a bamboo screen. The maker’s movement helps distribute the fibres across the screen before drying. The wider craft has also depended on communities, especially in places where people can obtain the materials locally. Preserving that knowledge involves more than collecting examples of finished paper.",
+          "A display planned for Seoul’s Craft Trend Fair from December 17 to 20 will show books and other hanji products. Seeing different uses together may help explain why teaching the craft matters. New applications can give people a reason to learn a technique that they might otherwise encounter only in a museum."
+        ],
+        "vocab": [
+          [
+            "bark",
+            "/bɑːrk/",
+            "树皮",
+            "The guide showed us the pale bark of the tree."
+          ],
+          [
+            "fibre",
+            "/ˈfaɪbər/",
+            "纤维",
+            "The cloth is made from plant fibre."
+          ],
+          [
+            "even",
+            "/ˈiːvən/",
+            "均匀的",
+            "Spread the mixture into a thin, even layer."
+          ],
+          [
+            "craft",
+            "/kræft/",
+            "手艺；工艺",
+            "He learned the craft from his grandmother."
+          ],
+          [
+            "heritage",
+            "/ˈherɪtɪdʒ/",
+            "文化遗产",
+            "The exhibition celebrates the region’s musical heritage."
+          ],
+          [
+            "application",
+            "/ˌæplɪˈkeɪʃən/",
+            "用途；应用",
+            "The designer found a new application for the material."
+          ]
+        ],
+        "question": "What would do more to keep a paper-making tradition going: teaching the original process or finding new ways to use the paper?",
+        "thoughts": [
+          "Teach the original process so learners can understand the material and reproduce the craft.",
+          "Develop new uses so more people work with the paper and create demand for the skill."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "stories": [
       {
