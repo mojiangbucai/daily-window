@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-06",
+    "stories": [
+      {
+        "id": "2026-12-06-gambia-marble-vote",
+        "category": "Politics & Society",
+        "region": "The Gambia",
+        "date": "2026-12-05",
+        "source": "Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
+        "title": "The Gambia votes with marbles as counting begins",
+        "dek": "President Adama Barrow sought a third term in a seven-candidate race, with jobs and living costs on voters’ minds.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "冈比亚于 12 月 5 日举行总统选举，现任总统阿达马·巴罗寻求第三个任期，另有六名候选人参选。选民把弹珠投入代表所选候选人的金属桶。投票已结束，官方结果预计于 12 月 6 日公布。",
+        "b1": [
+          "On December 5, people in The Gambia went to the polls to choose their president. They voted by dropping a marble into a metal drum marked with the picture of their chosen candidate. After voting ended, election workers began counting. This method dates back to the 1960s and was introduced to make voting easier for people who could not read.",
+          "More than 1.14 million people were registered to vote. They could choose between President Adama Barrow and six challengers. One was Ousainou Darboe, a former vice president and a longtime opposition leader. Another was Isatou Touray, the first woman to run for president in the country.",
+          "Some people voting for the first time told Al Jazeera they were worried about rising prices and a shortage of jobs. Their concerns will remain important whoever wins. The candidate who gets the most valid votes wins, even without more than half. The election commission was expected to give the official result on Sunday, December 6."
+        ],
+        "b2": [
+          "Election day in The Gambia put a simple object at the centre of a national decision. A voter drops one marble into a drum bearing a candidate’s picture. As the Associated Press reported, representatives of candidates can observe the local count. The method helps illustrate that a voting system has to work for people with different levels of literacy, as well as for the officials who count the votes.",
+          "Adama Barrow was seeking a third term on December 5. His challengers included Ousainou Darboe and Isatou Touray. In a race with seven candidates, votes can spread across several choices. Under the country’s electoral rule, victory goes to the candidate with the highest valid total, so a winner can emerge without winning an absolute majority.",
+          "Al Jazeera’s interviews with first-time voters drew attention to jobs and the cost of living. The stories they told help explain what voters may look for after the counting ends. Polling stations had closed, and the official announcement was expected on December 6."
+        ],
+        "vocab": [
+          [
+            "marble",
+            "/ˈmɑːrbəl/",
+            "弹珠",
+            "A blue marble rolled across the table."
+          ],
+          [
+            "challenger",
+            "/ˈtʃælɪndʒər/",
+            "挑战者；竞争对手",
+            "The challenger spoke to voters in the town square."
+          ],
+          [
+            "valid",
+            "/ˈvælɪd/",
+            "有效的",
+            "Election officials counted only valid votes."
+          ],
+          [
+            "literacy",
+            "/ˈlɪtərəsi/",
+            "读写能力",
+            "The library offers free literacy classes for adults."
+          ],
+          [
+            "observe",
+            "/əbˈzɜːrv/",
+            "观察；监督",
+            "Two representatives were allowed to observe the count."
+          ],
+          [
+            "absolute majority",
+            "/ˈæbsəluːt məˈdʒɔːrəti/",
+            "绝对多数；超过半数",
+            "No party won an absolute majority of seats."
+          ]
+        ],
+        "question": "What makes a voting method easy to use and easy to trust?",
+        "thoughts": [
+          "Use simple materials and clear pictures so voters can make their choices without help.",
+          "Make the count open to observers so candidates and voters can check how the result was reached."
+        ]
+      },
+      {
+        "id": "2026-12-06-doha-mediation-us-iran",
+        "category": "World Affairs",
+        "region": "Qatar / Iran / United States",
+        "date": "2026-12-05",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856",
+        "title": "In Doha, diplomats describe the difficulty of ending a war",
+        "dek": "Qatar and Iran discussed the state of mediation at a forum where no agreement to end the war was announced.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "12 月 5 日，多哈论坛在卡塔尔举行。卡塔尔首相兼外交大臣穆罕默德·本·阿卜杜勒拉赫曼·阿勒萨尼表示，结束美伊战争的调停面临困难。伊朗外交部长阿巴斯·阿拉格齐称局势仍有失控风险。",
+        "b1": [
+          "On December 5, diplomats gathered at the Doha Forum in Qatar. One major question was how to bring the war between the United States and Iran to an end. Qatar’s prime minister and foreign minister, Mohammed bin Abdulrahman Al Thani, said that mediation was difficult and that efforts could reach a point where progress stopped.",
+          "Mediation means helping parties in a dispute communicate and look for an agreement. A mediator can make it easier for officials to speak, even when the governments involved disagree about what should happen first. At the forum, Iran’s foreign minister, Abbas Araghchi, said the situation remained dangerous and that Iran still supported a proposal based on an understanding reached in June. He said the next move was up to Washington.",
+          "Araghchi also met officials from several countries on the sidelines of the forum. The meetings showed that diplomats were still in contact. The Associated Press reported concern about how the war would end, and the forum produced no announced agreement to end it."
+        ],
+        "b2": [
+          "A forum can gather diplomats in one place while leaving the hardest decisions unresolved. The December 5 Doha Forum offered an example. Qatar’s prime minister and foreign minister, Mohammed bin Abdulrahman Al Thani, described obstacles to mediating an end to the US–Iran war. Iranian Foreign Minister Abbas Araghchi warned that the situation remained volatile and pointed to Iran’s existing proposal, based on a June memorandum of understanding.",
+          "The two statements tell readers different things. Qatar described the difficulty of moving negotiations forward. Araghchi set out Iran’s position and assigned responsibility for the next step to Washington. That is Iran’s account of what should happen next. The Associated Press reported no new settlement from the gathering.",
+          "Informal meetings can matter even when the public speeches reveal little movement. Araghchi met counterparts from Egypt, Saudi Arabia, Pakistan and Iraq on the sidelines. Those conversations gave governments a chance to exchange views directly. A later sign of progress would be a step that the parties publicly agree to take and can be seen to carry out."
+        ],
+        "vocab": [
+          [
+            "mediate",
+            "/ˈmiːdieɪt/",
+            "调停；斡旋",
+            "A neighbouring country offered to mediate the dispute."
+          ],
+          [
+            "sidelines",
+            "/ˈsaɪdlaɪnz/",
+            "场边；正式活动之外",
+            "The ministers spoke on the sidelines of the conference."
+          ],
+          [
+            "volatile",
+            "/ˈvɑːlətəl/",
+            "不稳定的；易急剧变化的",
+            "Officials described the situation as volatile."
+          ],
+          [
+            "memorandum",
+            "/ˌmeməˈrændəm/",
+            "备忘录",
+            "The two organisations signed a memorandum of understanding."
+          ],
+          [
+            "counterpart",
+            "/ˈkaʊntərpɑːrt/",
+            "对等职位的人",
+            "The minister called her counterpart in another country."
+          ],
+          [
+            "settlement",
+            "/ˈsetəlmənt/",
+            "解决协议",
+            "The talks ended without a settlement."
+          ]
+        ],
+        "question": "When negotiations are difficult, what should mediators share publicly about their progress?",
+        "thoughts": [
+          "Explain any concrete steps and setbacks so people can see what is being done.",
+          "Keep the details of early talks private to give officials room to consider compromises."
+        ]
+      },
+      {
+        "id": "2026-12-06-amtrak-holiday-travel",
+        "category": "Everyday Life",
+        "region": "United States",
+        "date": "2026-12-03",
+        "source": "Amtrak",
+        "sourceUrl": "https://media.amtrak.com/2026/12/amtrak-breaks-thanksgiving-ridership-record-for-third-year-in-a-row/",
+        "title": "How Amtrak made room for the Thanksgiving rush",
+        "dek": "The US rail operator reported 1.264 million riders during the holiday travel period, a record for the third year in a row.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "美国铁路运营商 Amtrak 于 12 月 3 日公布，感恩节出行期间客流为 126.4 万人次，比上年增加近 3%，连续第三年创纪录。为应对客流，公司在部分列车上加挂车厢，并在部分日期加开班次。",
+        "b1": [
+          "For many families in the United States, Thanksgiving means a trip to see relatives or friends. A lot of people want to travel during the same few days, so finding a seat can be difficult. On December 3, Amtrak reported that 1,264,000 riders used its services during the Thanksgiving travel period. The total was nearly three percent higher than the year before and set a record for the third year in a row.",
+          "To prepare for busy days, the railway added cars to some Northeast Regional trains between November 20 and 30. It also ran extra services on selected days between Washington and New York, serving stops along the way. A longer train can carry more people at the same departure time. An extra train gives people another time to choose.",
+          "Washington Union Station recorded more than 200,000 riders during the holiday period for the first time, according to Amtrak. A busy station is one reminder that holiday travel depends on what happens both on board and on the platform."
+        ],
+        "b2": [
+          "A holiday rush creates a scheduling problem. Demand rises quickly, but rail operators still have to work with available trains, staff and platforms. Amtrak said on December 3 that its Thanksgiving travel period drew 1.264 million riders, nearly three percent above the previous year’s figure. It was the third consecutive record for that holiday period.",
+          "The company used two ways to increase capacity. It lengthened selected Northeast Regional trains from November 20 through November 30, and added departures on particular dates between Washington and New York. Each change helps in a different way. Extra cars increase the seats available on an existing service. Additional departures can spread passengers across more times, which matters when many people want to arrive before the same family meal.",
+          "Amtrak also reported that holiday ridership at Washington Union Station grew by ten percent and passed 200,000 for the first time. Those figures describe an especially busy period. To judge what passengers would gain from permanent changes, planners would also need to look at ordinary weeks and at when trains fill up."
+        ],
+        "vocab": [
+          [
+            "rush",
+            "/rʌʃ/",
+            "高峰；蜂拥",
+            "The station hired extra staff for the holiday rush."
+          ],
+          [
+            "ridership",
+            "/ˈraɪdərʃɪp/",
+            "客流量；乘车人次",
+            "Bus ridership increased after the route was extended."
+          ],
+          [
+            "departure",
+            "/dɪˈpɑːrtʃər/",
+            "发车；出发",
+            "We arrived half an hour before departure."
+          ],
+          [
+            "consecutive",
+            "/kənˈsekjətɪv/",
+            "连续的",
+            "The shop stayed open late for three consecutive nights."
+          ],
+          [
+            "capacity",
+            "/kəˈpæsəti/",
+            "运力；容量",
+            "Adding a carriage increased the train’s capacity."
+          ],
+          [
+            "fill up",
+            "/fɪl ʌp/",
+            "坐满；装满",
+            "Morning trains tend to fill up quickly."
+          ]
+        ],
+        "question": "If a rail operator could either add cars to busy trains or run more departures, how should it choose?",
+        "thoughts": [
+          "Add cars when most passengers want to leave at the same time.",
+          "Run more departures when passengers would benefit from a wider choice of times."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "stories": [
       {
