@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-07",
+    "stories": [
+      {
+        "id": "2026-12-07-gambia-barrow-result",
+        "category": "Politics & Society",
+        "region": "The Gambia",
+        "date": "2026-12-06",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+        "title": "Barrow wins a third term with about 39 percent of the vote",
+        "dek": "The Gambia’s election commission announced the result on December 6, turning attention to the president’s promises on term limits and jobs.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "冈比亚独立选举委员会于 12 月 6 日公布总统选举结果，现任总统阿达马·巴罗以约 39% 的得票率赢得第三个任期。该国总统选举为单轮投票，得票最多者当选。",
+        "b1": [
+          "The Gambia’s election commission announced on December 6 that President Adama Barrow had won a third term. He received about 39 percent of the vote in the election the previous day. His closest challenger was Ousainou Darboe, the candidate of the United Democratic Party. Barrow faced six challengers in all, and the country holds just one round of voting for president.",
+          "Barrow first took office in 2017 and won again in 2021. The Associated Press reported that his government’s work on roads and other public projects helped explain his support. His decision to stand again also drew criticism, because he had earlier promised to introduce a limit of two terms for presidents.",
+          "For people following the result, the next questions are about what the government will do with another term. New roads can be easy to see. Progress on jobs or on changing the rules for future presidents may take longer to judge. These issues will still matter to people who voted for other candidates."
+        ],
+        "b2": [
+          "The figure of about 39 percent tells two stories about Adama Barrow’s victory. It was enough to place him first among seven candidates and secure a third term. It also showed that support was spread across the field. The Independent Electoral Commission announced the result on December 6, one day after voters went to the polls.",
+          "The result puts a previous promise back in view. Barrow had pledged to introduce a two-term limit, but he was able to seek a third term under the rules in force. A proposal to change the rules and a change that has actually taken effect are separate milestones. Voters can use that distinction to judge what happens during the new term.",
+          "The Associated Press pointed to road building and other infrastructure as part of Barrow’s record, alongside continuing concerns about economic hardship. Those issues give people different ways to evaluate the next government. A new project offers a visible sign of spending, while better opportunities for young workers may take longer to measure."
+        ],
+        "vocab": [
+          [
+            "term",
+            "/tɜːrm/",
+            "任期",
+            "The president began a new term in January."
+          ],
+          [
+            "challenger",
+            "/ˈtʃælɪndʒər/",
+            "挑战者；竞争对手",
+            "The challenger spoke to voters in several towns."
+          ],
+          [
+            "pledge",
+            "/pledʒ/",
+            "承诺",
+            "The mayor made a pledge to improve public transport."
+          ],
+          [
+            "in force",
+            "/ɪn fɔːrs/",
+            "已生效；现行有效",
+            "The old rule is still in force."
+          ],
+          [
+            "milestone",
+            "/ˈmaɪlstoʊn/",
+            "里程碑；重要节点",
+            "The agreement was a milestone in the negotiations."
+          ],
+          [
+            "infrastructure",
+            "/ˈɪnfrəˌstrʌktʃər/",
+            "基础设施",
+            "The city invested in its transport infrastructure."
+          ]
+        ],
+        "question": "What should voters look at first when judging a leader who has just won another term?",
+        "thoughts": [
+          "Compare the promises with specific decisions the government can make in its first months.",
+          "Track longer-term changes such as job opportunities, since the effects of decisions can take time."
+        ]
+      },
+      {
+        "id": "2026-12-07-youtube-ai-music-payouts",
+        "category": "Technology & Culture",
+        "region": "United States / Global",
+        "date": "2026-12-05",
+        "source": "TechCrunch",
+        "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "title": "YouTube changes who gets paid for AI-made music",
+        "dek": "The platform is rolling out rules to exclude fully AI-generated tracks from subscription payouts.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "YouTube 于 12 月 4 日宣布，正逐步将完全由 AI 生成的音乐排除在订阅收入分成之外。TechCrunch 于 12 月 5 日报道，公告没有详细说明如何划定「完全由 AI 生成」的界线，也没有宣布取消相关广告收入分成。",
+        "b1": [
+          "A song on YouTube can have listeners who pay for a subscription. Some of the money from those subscriptions goes to people who make music. YouTube says it is changing how that money is shared. As TechCrunch reported on December 5, tracks made entirely by artificial intelligence will be excluded from subscription payments under a change the company is rolling out.",
+          "Some songs are made by people who use an AI tool for only part of the work. Others may be made entirely by a computer system. The announcement did not explain exactly how YouTube would draw a line between those cases. It also did not say that the same change would apply to money from advertising.",
+          "YouTube says it is introducing another tool for singers and their representatives. It can look for AI-made copies of a participating singer’s voice. If the tool finds a match, the artist can decide whether to ask YouTube to remove the material. This gives the artist a choice about how to respond."
+        ],
+        "b2": [
+          "YouTube’s new payout policy asks a question that a listener may never have to answer while enjoying a song. How much of a track must a person make for it to qualify for a share of subscription revenue? The company says it is rolling out an exclusion for fully AI-generated tracks. TechCrunch pointed out that the announcement left the boundary of that category unclear.",
+          "That boundary matters to musicians who use digital tools at different stages. A singer might use software to clean up a recording, while a producer might use AI to create an entire performance. These examples illustrate why a useful policy needs to explain how it handles different kinds of involvement. The published announcement addressed subscription money and gave no equivalent decision about advertising revenue.",
+          "YouTube also began rolling out a tool that can flag simulated singing voices for participating artists. Detection is the first step in that process. The artist can then decide whether to request removal. These are two distinct changes: one affects how subscription revenue is distributed, and the other gives artists a way to respond to a possible imitation."
+        ],
+        "vocab": [
+          [
+            "subscription",
+            "/səbˈskrɪpʃən/",
+            "订阅",
+            "The music subscription renews every month."
+          ],
+          [
+            "payout",
+            "/ˈpeɪaʊt/",
+            "付款；分成款项",
+            "The service issues a payout at the end of each month."
+          ],
+          [
+            "exclude",
+            "/ɪkˈskluːd/",
+            "排除",
+            "The new rules exclude duplicate entries."
+          ],
+          [
+            "qualify",
+            "/ˈkwɑːləfaɪ/",
+            "符合资格",
+            "Local musicians can qualify for the grant."
+          ],
+          [
+            "flag",
+            "/flæɡ/",
+            "标记，提示审核",
+            "Users can flag a video for review."
+          ],
+          [
+            "imitation",
+            "/ˌɪməˈteɪʃən/",
+            "模仿；仿制品",
+            "He did an imitation of his favourite singer."
+          ]
+        ],
+        "question": "How should a music platform decide whether a track made with AI still qualifies for subscription revenue?",
+        "thoughts": [
+          "Ask creators to disclose how they used AI and assess whether a person shaped the key musical choices.",
+          "Set clear categories for common uses and give creators a simple way to appeal decisions."
+        ]
+      },
+      {
+        "id": "2026-12-07-kyoto-imperial-procession",
+        "category": "Culture & Everyday Life",
+        "region": "Japan",
+        "date": "2026-12-06",
+        "source": "The Asahi Shimbun",
+        "sourceUrl": "https://smart.asahi.com/v/article/ASVD62VTBVD6PLZB001M.php",
+        "title": "Kyoto turns its streets into a lesson in history",
+        "dek": "A costumed procession retraced Emperor Go-Mizunoo’s visit to Nijo Castle, four centuries after the original event.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "12 月 6 日，日本京都举行「宽永行幸」四百周年纪念行列，重现江户时代早期后水尾天皇应德川幕府邀请前往二条城的场景。《朝日新闻》报道当天活动已举行。",
+        "b1": [
+          "People in Kyoto watched a historical procession make its way through the city on December 6. Some participants wore costumes modelled on clothing from the early Edo period. The event marked 400 years since Emperor Go-Mizunoo visited Nijo Castle at the invitation of the Tokugawa government. The Asahi Shimbun reported that the reenactment took place on Sunday and showed the group entering the castle grounds.",
+          "The route led from Kyoto Gyoen National Garden to Nijo Castle. The festival organised the procession into groups representing the emperor, Empress Consort Masako and Shogun Iemitsu. A shogun was a military ruler. Seeing the groups pass in order could help people picture how a formal visit brought different parts of Japan’s leadership together.",
+          "A museum can show clothing and pictures from the past. A procession gives people another way to learn about the same period. People can follow its movement through places they use today. For someone standing on a familiar street, the experience can raise new questions about who once used that route and why."
+        ],
+        "b2": [
+          "The main event of Kyoto’s Kan’ei Gyoko anniversary festival took a historic journey out of the archive and into the street. On December 6, a public reenactment followed a route from Kyoto Gyoen National Garden to Nijo Castle. The original visit, in 1626, brought Emperor Go-Mizunoo to the castle at the invitation of the Tokugawa authorities. The Asahi Shimbun confirmed that the anniversary procession took place.",
+          "The organisers divided the reenactment into groups representing the emperor, Empress Consort Masako and Shogun Iemitsu. That structure gives spectators a way to notice details that can be difficult to imagine from a written description alone. The order of the groups and the clothing provide prompts for questions about ceremony and rank.",
+          "Reconstructing a ceremony also changes the role of the audience. Visitors have to decide where to stand and what to look for as the procession moves. Someone who sees it reach the castle may leave curious about the original visit. A good programme or guide can help turn that curiosity into a closer look at the historical record."
+        ],
+        "vocab": [
+          [
+            "procession",
+            "/prəˈseʃən/",
+            "行列；仪式队伍",
+            "A procession moved slowly through the city centre."
+          ],
+          [
+            "reenactment",
+            "/ˌriːɪˈnæktmənt/",
+            "历史场景重现",
+            "The festival included a reenactment of a historic visit."
+          ],
+          [
+            "grounds",
+            "/ɡraʊndz/",
+            "建筑周围的场地",
+            "Visitors gathered in the castle grounds."
+          ],
+          [
+            "spectator",
+            "/ˈspekteɪtər/",
+            "观众",
+            "A spectator raised a camera as the musicians passed."
+          ],
+          [
+            "rank",
+            "/ræŋk/",
+            "等级；地位",
+            "Different colours once indicated a person’s rank."
+          ],
+          [
+            "archive",
+            "/ˈɑːrkaɪv/",
+            "档案馆；档案",
+            "The local archive holds maps of the old city."
+          ]
+        ],
+        "question": "What would help you learn more from a historical procession than from a museum visit?",
+        "thoughts": [
+          "Watching people move through the city would help me imagine what a large ceremony felt like.",
+          "I would want a guide that explains the roles and clothing, so the spectacle leads to specific questions."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "stories": [
       {
