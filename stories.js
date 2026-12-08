@@ -1,5 +1,274 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-08",
+    "stories": [
+      {
+        "id": "2026-12-08-us-senate-democratic-agenda",
+        "category": "Politics & Society",
+        "region": "United States",
+        "date": "2026-12-07",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/senate-democrats-chuck-schumer-bea58e21ded428a716c6b14bf285f39e",
+        "title": "What Senate Democrats want to do with their new majority",
+        "dek": "After the US midterms, Chuck Schumer outlined proposals on stock trading, health insurance and tariffs.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "美国中期选举后，即将担任参议院多数党领袖的查克·舒默于 12 月 7 日向美联社介绍民主党的立法计划，包括限制政府官员股票交易、恢复部分医保税收抵免，以及撤销特朗普的关税上调。这些仍是提案方向。",
+        "b1": [
+          "On December 7, Chuck Schumer explained what US Senate Democrats plan to do when they take the majority next year. Speaking to the Associated Press, he named three priorities. He wants to stop government officials from trading stocks, bring back tax credits for some health insurance plans and reverse tariff increases introduced by President Donald Trump.",
+          "Each proposal could affect people in a different way. A health insurance tax credit can reduce what eligible households pay for coverage. A tariff is a tax on goods brought into a country. A stock trading ban would set limits on what officials can do with their own money while they hold public jobs.",
+          "The election gives Democrats more power to decide what the Senate discusses. Passing a bill still takes votes, and the president can veto a bill that reaches his desk. For families waiting to see whether their costs will change, the next step is to watch which ideas become bills and how lawmakers vote on them."
+        ],
+        "b2": [
+          "The US midterms changed who will set the Senate agenda, and Chuck Schumer has begun saying how Democrats intend to use that power. In a December 7 interview with the Associated Press, the incoming majority leader described plans to restrict stock trading by government officials, restore tax credits for Affordable Care Act plans and repeal Trump’s tariff increases.",
+          "The proposals link political accountability to household costs. Stock trading restrictions address concerns about officials benefiting from information or influence connected to their jobs. Insurance tax credits and tariffs reach households through different channels, such as the price of coverage or the cost of imported goods. The details of each bill will determine who is affected.",
+          "Democrats are expected to hold 56 Senate seats, the AP reported. That gives them control of the chamber, but many bills still face a 60-vote procedural hurdle. A presidential veto could create a further obstacle. The early agenda therefore tells voters where the party wants to start, while the votes ahead will show how much of it can become law."
+        ],
+        "vocab": [
+          [
+            "majority",
+            "/məˈdʒɔːrəti/",
+            "多数；多数党地位",
+            "The party won a majority in the Senate."
+          ],
+          [
+            "agenda",
+            "/əˈdʒendə/",
+            "议程；优先事项",
+            "Housing was at the top of the council’s agenda."
+          ],
+          [
+            "tax credit",
+            "/tæks ˈkredɪt/",
+            "税收抵免",
+            "Families can apply for a tax credit if they meet the rules."
+          ],
+          [
+            "tariff",
+            "/ˈtærɪf/",
+            "关税",
+            "The company paid a tariff on imported parts."
+          ],
+          [
+            "repeal",
+            "/rɪˈpiːl/",
+            "废除；撤销",
+            "Lawmakers voted to repeal the old rule."
+          ],
+          [
+            "hurdle",
+            "/ˈhɜːrdəl/",
+            "障碍；关卡",
+            "The proposal cleared its first hurdle in committee."
+          ]
+        ],
+        "question": "Which item should the new Senate majority put first, and what would you use to judge its success?",
+        "thoughts": [
+          "Start with health insurance because families can track changes in what they pay.",
+          "Start with stock trading rules because clearer boundaries could strengthen trust in public office."
+        ]
+      },
+      {
+        "id": "2026-12-08-mexico-election-rules-protest",
+        "category": "Politics & Society",
+        "region": "Mexico",
+        "date": "2026-12-06",
+        "source": "Reuters (via ThePrint)",
+        "sourceUrl": "https://theprint.in/world/thousands-flood-mexico-streets-in-protest-over-election-rules/3119402/?amp=",
+        "title": "In Mexico, protesters ask how votes should turn into seats",
+        "dek": "Marches highlighted a dispute over how 200 lower-house seats will be allocated ahead of the 2027 elections.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "路透社 12 月 6 日报道，墨西哥多地民众上街抗议国会下院比例代表席位的分配规则。抗议者认为该规则有利于执政党莫雷纳党。总统克劳迪娅·辛鲍姆否认选举机构偏袒执政党，称有关规则依照现行法律制定。",
+        "b1": [
+          "Thousands of people marched in Mexico City and other cities on December 6. They were protesting rules that help decide how votes become seats in the lower house of Congress. Mexico’s National Electoral Institute had approved criteria for assigning 200 seats through a system based on vote shares. People at the marches said the rules favoured the ruling Morena party.",
+          "The dispute has a recent example. Reuters reported that Morena and allied parties won about 54 percent of the vote in 2024 but received 73 percent of the seats in the lower house. President Claudia Sheinbaum rejected the claim that the election authority was helping the ruling party. She said the rules came from existing law and had been used before.",
+          "The protests took place ahead of important elections in 2027. For a voter, the issue can be put simply. After everyone votes, how should those votes shape the group of people who make laws? The march brought that question out of meeting rooms and into public view."
+        ],
+        "b2": [
+          "A dispute about seat allocation brought thousands of demonstrators into streets across Mexico on December 6. The immediate issue was the National Electoral Institute’s decision to approve criteria for distributing 200 proportional-representation seats in the lower house. Protesters argued that the criteria benefited Morena, the governing party. President Claudia Sheinbaum defended the rules as consistent with existing law and past practice.",
+          "Those positions reflect two ways of judging a system. One asks whether officials are applying rules already in force. The other asks what those rules produce when votes are converted into seats. Reuters reported that Morena and its allies received about 54 percent of the vote in 2024 and 73 percent of the seats, enough for a supermajority in that chamber.",
+          "The figures describe an earlier election, while the marches concerned the rules ahead of the next one. They explain why the debate has consequences beyond election day. Seat totals influence how easily lawmakers can pass ordinary legislation or, when the threshold is met, change the constitution itself."
+        ],
+        "vocab": [
+          [
+            "allocate",
+            "/ˈæləkeɪt/",
+            "分配",
+            "The committee will allocate seats using a published formula."
+          ],
+          [
+            "criterion",
+            "/kraɪˈtɪriən/",
+            "准则；标准",
+            "Cost is only one criterion for choosing a design."
+          ],
+          [
+            "demonstrator",
+            "/ˈdemənstreɪtər/",
+            "示威者",
+            "A demonstrator carried a sign through the square."
+          ],
+          [
+            "ruling party",
+            "/ˈruːlɪŋ ˌpɑːrti/",
+            "执政党",
+            "The ruling party defended the proposed change."
+          ],
+          [
+            "consistent",
+            "/kənˈsɪstənt/",
+            "一致的；符合的",
+            "The decision was consistent with the published rules."
+          ],
+          [
+            "threshold",
+            "/ˈθreʃhoʊld/",
+            "门槛；最低限度",
+            "The proposal did not reach the required voting threshold."
+          ]
+        ],
+        "question": "What should matter most when designing a system that turns votes into seats?",
+        "thoughts": [
+          "Make seat shares reflect vote shares closely so more voices reach parliament.",
+          "Give weight to local constituencies so voters know who represents their area."
+        ]
+      },
+      {
+        "id": "2026-12-08-meta-muse-eu-launch",
+        "category": "Technology & Society",
+        "region": "European Union",
+        "date": "2026-12-07",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+        "title": "Meta brings its task-handling AI assistant to the EU",
+        "dek": "Muse launched for adults on phones and the web, with an AI glasses version planned for later.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "Meta 于 12 月 7 日在欧盟推出个人 AI 助手 Muse，面向 18 岁及以上用户，支持手机和网页。公司称它可以处理订旅行、发邮件等任务，并在执行重要操作前征求用户同意。",
+        "b1": [
+          "Meta launched an AI assistant called Muse in the European Union on December 7. The company said adults aged 18 and older could use it on iOS, Android and the web. A version for Meta’s AI glasses is planned for later. Reuters reported that the assistant can handle tasks such as booking travel and sending email.",
+          "Imagine asking Muse to help organise a weekend away. It could work through some steps across connected apps or websites. Meta says that users decide which apps it can access. The company also says the assistant asks before taking important actions, such as sending a message or making a purchase.",
+          "Those details make a difference when an assistant is dealing with someone’s real plans. A draft email can still be changed. Once it has been sent, someone else may already have read it. For a new user, asking an assistant to prepare something and asking it to send or buy something are two different choices."
+        ],
+        "b2": [
+          "Meta’s December 7 launch of Muse in the EU puts the question of permission at the centre of a familiar task. An assistant can compare travel options, but making a booking changes the user’s plans and may spend money. A useful system therefore needs to make it clear when it is preparing an action and when it is about to take one.",
+          "Meta says adults can use Muse on phones and the web. According to the company, users can choose what the assistant accesses and must approve important actions. Meta also says Muse conversations and data held in its virtual computer are kept separate from its advertising systems. That claim concerns a particular use of the data. Meta describes a separate setting for whether interactions can be used to improve its AI.",
+          "The launch offers a concrete way to think about the trade-off between convenience and control. Giving an assistant access to a calendar may help it plan a trip around commitments. Giving it permission to send a message raises a different question about how much the user wants it to do."
+        ],
+        "vocab": [
+          [
+            "launch",
+            "/lɔːntʃ/",
+            "推出；上线",
+            "The company will launch the service next month."
+          ],
+          [
+            "access",
+            "/ˈækses/",
+            "访问权限；获取",
+            "The app needs access to the calendar."
+          ],
+          [
+            "approve",
+            "/əˈpruːv/",
+            "批准；同意",
+            "Please approve the payment before we place the order."
+          ],
+          [
+            "permission",
+            "/pərˈmɪʃən/",
+            "许可；权限",
+            "The service asked for permission to read the file."
+          ],
+          [
+            "trade-off",
+            "/ˈtreɪdˌɔːf/",
+            "权衡；取舍",
+            "There is a trade-off between speed and accuracy."
+          ],
+          [
+            "commitment",
+            "/kəˈmɪtmənt/",
+            "承诺；已安排的事务",
+            "She moved the meeting because of a family commitment."
+          ]
+        ],
+        "question": "Which actions should an AI assistant ask you to approve every time?",
+        "thoughts": [
+          "Ask before anything that sends information or spends money, even if it is a small action.",
+          "Let users give standing permission for low-risk tasks and ask again for unusual or costly ones."
+        ]
+      },
+      {
+        "id": "2026-12-08-london-pumphouse-museum-appeal",
+        "category": "Culture & Everyday Life",
+        "region": "United Kingdom",
+        "date": "2026-12-06",
+        "source": "London Streets",
+        "sourceUrl": "https://londonstreets.uk/walthamstow-pumphouse-appeal-passes-target/",
+        "title": "A London museum raises money to lower its energy bills",
+        "dek": "Supporters pushed a volunteer-run museum past its first fundraising target, helping it plan longer-term energy improvements.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "伦敦沃尔瑟姆斯托泵房博物馆免费开放，由志愿者运营。因今后需承担预计每年约 40,800 英镑的电费，博物馆发起筹款。London Streets 于 12 月 6 日刊发报道，并在 12 月 7 日更新称已筹得 63,134 英镑。",
+        "b1": [
+          "The Walthamstow Pumphouse Museum in east London is free to visit and is run by volunteers. Its home is an old pumping station. For years the museum received electricity through the local council’s supply without paying for it directly. When it learned it would need to pay its own electricity bills, it faced an estimated cost of £40,800 a year.",
+          "The museum set an initial fundraising target of £50,000. London Streets reported that supporters had passed it, and its December 7 update put the total at £63,134. The museum wants to spend the money on work that could cut future bills. Its plans include solar panels and equipment that can help it use energy more efficiently.",
+          "A museum needs electricity for more than the lights visitors see. Heating helps keep the building and collections in a stable condition. Raising money gives the volunteers a way to plan improvements. What the museum will save each year will depend on the work that is completed and how the equipment performs."
+        ],
+        "b2": [
+          "The fundraising appeal at Walthamstow Pumphouse Museum began with a change in who would pay for electricity. The volunteer-run museum had received power through the council’s supply. Facing a projected annual bill of £40,800, it began raising money for improvements that could lower that cost over time. London Streets reported on December 6 that the appeal had passed its initial £50,000 goal, and updated the figure to £63,134 the next day.",
+          "The campaign makes visible some of the work that goes into keeping a small museum open. A free visit still depends on things like a suitable temperature for the collections and a building that can be used in winter. The museum plans to address part of that cost through changes such as solar panels and more efficient heating.",
+          "Fundraising and construction are separate milestones. The money pledged shows how much support the project has attracted. A clearer measure of what the improvements achieve will come after installation, when the museum can compare bills and see how much it costs to stay open."
+        ],
+        "vocab": [
+          [
+            "appeal",
+            "/əˈpiːl/",
+            "募捐呼吁；求助",
+            "The museum launched an appeal to repair the roof."
+          ],
+          [
+            "volunteer",
+            "/ˌvɑːlənˈtɪr/",
+            "志愿者",
+            "A volunteer showed us around the building."
+          ],
+          [
+            "estimated",
+            "/ˈestəmeɪtɪd/",
+            "估算的",
+            "The estimated cost was higher than expected."
+          ],
+          [
+            "initial",
+            "/ɪˈnɪʃəl/",
+            "最初的",
+            "The group reached its initial target in December."
+          ],
+          [
+            "pledge",
+            "/pledʒ/",
+            "承诺捐赠",
+            "Several neighbours pledged money for the repairs."
+          ],
+          [
+            "installation",
+            "/ˌɪnstəˈleɪʃən/",
+            "安装",
+            "Installation of the new heating system took two weeks."
+          ]
+        ],
+        "question": "If a free museum faces rising costs, where should it spend the first money it raises?",
+        "thoughts": [
+          "Cover urgent bills first so the museum can stay open while it makes a longer-term plan.",
+          "Invest in permanent energy improvements so the museum needs less help in future years."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "stories": [
       {
