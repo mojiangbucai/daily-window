@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-09",
+    "stories": [
+      {
+        "id": "2026-12-09-saxony-anhalt-premier",
+        "category": "Politics & Society",
+        "region": "Germany",
+        "date": "2026-12-08",
+        "source": "The Guardian",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+        "title": "A state vote in Germany draws calls to protect minorities",
+        "dek": "Saxony-Anhalt elected Ulrich Siegmund as state premier, and migrant organisations called for a response from federal and state leaders.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "12 月 8 日，德国萨克森-安哈尔特州议会在第二轮投票中以 44 票选出德国选择党议员乌尔里希·齐格蒙德担任州总理。德国多个移民组织随后呼吁联邦和各州领导人讨论保护少数群体的措施。",
+        "b1": [
+          "Lawmakers in the eastern German state of Saxony-Anhalt chose a new head of government on December 8. Ulrich Siegmund, a member of the far-right Alternative for Germany party, won in the second round of voting. The state parliament said all 83 lawmakers took part. Siegmund needed 42 votes to win and received 44 in the second round, after getting 41 in the first.",
+          "The result was important beyond the state. The Guardian reported that Siegmund became Germany’s first far-right state premier since the Second World War. Several organisations representing migrants asked national and state leaders to discuss protecting minorities at a meeting on December 10.",
+          "The vote settled who would lead the state government. For residents and community groups, the next questions are about how the government will act and how other leaders will respond. The organisations asked for concrete measures. At the time of the report, their statement was a request for action ahead of the meeting."
+        ],
+        "b2": [
+          "The second ballot turned a narrow shortfall into a victory for Ulrich Siegmund on December 8. The Saxony-Anhalt parliament reported that the Alternative for Germany candidate went from 41 votes in the first round to 44 in the second. In the 83-member chamber, the threshold was 42. That made Siegmund the new state premier and, according to The Guardian, Germany’s first far-right state premier since the Second World War.",
+          "Organisations representing migrant communities responded by focusing on the next meeting of national and state leaders. They called for the protection of minorities to be put on the agenda on December 10 and asked leaders to agree on concrete steps. The request shows how groups outside parliament can seek a response after a vote has already been decided.",
+          "A parliamentary result is easy to record. The effects of a new government emerge through later decisions. For people following the story, the meeting agenda and any commitments that follow it offer specific developments to watch."
+        ],
+        "vocab": [
+          [
+            "premier",
+            "/prɪˈmɪr/",
+            "政府首脑；州总理",
+            "The state premier addressed lawmakers on Tuesday."
+          ],
+          [
+            "ballot",
+            "/ˈbælət/",
+            "投票；选票",
+            "The first ballot ended without a winner."
+          ],
+          [
+            "minority",
+            "/maɪˈnɔːrəti/",
+            "少数群体",
+            "The council invited minority groups to the meeting."
+          ],
+          [
+            "shortfall",
+            "/ˈʃɔːrtfɔːl/",
+            "差额；不足",
+            "The organisers faced a shortfall of three volunteers."
+          ],
+          [
+            "threshold",
+            "/ˈθreʃhoʊld/",
+            "门槛；最低要求",
+            "The candidate reached the threshold in the second round."
+          ],
+          [
+            "concrete",
+            "/ˈkɑːnkriːt/",
+            "具体的；明确的",
+            "Residents asked the council for a concrete plan."
+          ]
+        ],
+        "question": "What can community organisations ask elected leaders to do after a result that worries their members?",
+        "thoughts": [
+          "Ask for clear public commitments so residents can see what leaders intend to do.",
+          "Ask for a regular meeting where residents can raise specific problems and hear how officials respond."
+        ]
+      },
+      {
+        "id": "2026-12-09-meta-bosworth-officer-status",
+        "category": "Technology & Business",
+        "region": "United States",
+        "date": "2026-12-08",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/technology/meta-board-ends-bosworths-officer-status-retains-cto-2026-12-08/",
+        "title": "Meta changes Andrew Bosworth’s officer status while he stays CTO",
+        "dek": "A regulatory filing disclosed a change to his formal designation. Meta said his technology responsibilities continue.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "Meta 在 12 月 8 日披露，董事会已于 12 月 3 日决定不再依据相关美国证券规则将安德鲁·博斯沃思列为公司高管。他继续担任首席技术官，原有职责仍在。",
+        "b1": [
+          "Andrew Bosworth is still the chief technology officer of Meta, the company behind Facebook. On December 8, Reuters reported that Meta had announced a change in how the board formally classifies him under US securities rules. The board made its decision on December 3. The company disclosed it in a filing dated December 8.",
+          "A chief technology officer, or CTO, leads important technology work. A formal designation in a filing can answer a different question about how a company records someone’s position under particular rules. Meta said Bosworth would carry on with his duties. Those duties include leading Reality Labs and overseeing work on how the company uses artificial intelligence.",
+          "A useful way to read the news is to ask two simple questions. What changed on paper, and who is doing the work? The filing answers both questions here. The board changed Bosworth’s formal status, and he continues in the job he has held since January 2022."
+        ],
+        "b2": [
+          "A change in a corporate filing can sound like a change at the top of a company. Meta’s disclosure about Andrew Bosworth is a case where the wording deserves careful reading. On December 3, the board decided that Bosworth no longer needed to be designated an officer under the US securities rules cited in its filing. Meta disclosed the decision on December 8 and said he continues his responsibilities as chief technology officer.",
+          "Reuters reported that Bosworth had been one of five named executive officers in Meta’s April proxy statement. The latest filing describes a board review of formal designations. A company spokesperson told Reuters that such reviews take place annually. Meta also said the decision left his work overseeing Reality Labs and helping steer the company’s shift towards AI in place.",
+          "For readers following leadership news, the practical distinction is between a classification used for regulatory purposes and the responsibilities assigned inside the company. The date the board changed the designation and the date it disclosed the change identify two different events."
+        ],
+        "vocab": [
+          [
+            "designation",
+            "/ˌdezɪɡˈneɪʃən/",
+            "正式指定；称谓",
+            "The board reviewed her formal designation."
+          ],
+          [
+            "disclose",
+            "/dɪsˈkloʊz/",
+            "披露",
+            "The company must disclose the decision to investors."
+          ],
+          [
+            "filing",
+            "/ˈfaɪlɪŋ/",
+            "向监管机构提交的文件",
+            "The filing listed the date of the board’s vote."
+          ],
+          [
+            "oversee",
+            "/ˌoʊvərˈsiː/",
+            "监督；负责",
+            "She oversees the engineering team."
+          ],
+          [
+            "annually",
+            "/ˈænjuəli/",
+            "每年",
+            "The organisation reviews its policy annually."
+          ],
+          [
+            "classification",
+            "/ˌklæsɪfɪˈkeɪʃən/",
+            "分类；归类",
+            "The document explains the classification of each role."
+          ]
+        ],
+        "question": "What should a company include in a short announcement about an executive’s status?",
+        "thoughts": [
+          "State which responsibilities the executive will keep so the public understands who is doing the work.",
+          "Explain the legal classification and the effective date so readers can understand the filing."
+        ]
+      },
+      {
+        "id": "2026-12-09-doha-art-festival",
+        "category": "Culture & Everyday Life",
+        "region": "Qatar",
+        "date": "2026-12-08",
+        "source": "Gulf Times",
+        "sourceUrl": "https://www.gulf-times.com/article/739762/qatar/qatar-welcomes-the-world-through-art-as-qiaf-2026-opens-with-a-grand-celebration-of-cultural-unity",
+        "title": "At a Doha art festival, visitors can watch work take shape",
+        "dek": "The eighth Qatar International Art Festival pairs painting and sculpture displays with live making and workshops.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "第八届卡塔尔国际艺术节于 12 月 7 日在多哈卡塔拉文化村开幕，计划持续至 12 月 12 日。《海湾时报》于 12 月 8 日报道，活动包括绘画与雕塑展、现场绘画和各类工作坊。",
+        "b1": [
+          "When you walk into an art exhibition, most of the work is already finished. At the Qatar International Art Festival in Doha, visitors can also see art being made. The festival opened on December 7 at Katara Cultural Village. It is the eighth edition and is scheduled to run until December 12.",
+          "Gulf Times reported that the programme included painting and sculpture displays as well as a live painting competition. The December 8 schedule offered workshops in activities such as silk painting, paper art and caricature. A caricature is a drawing that makes one or two features of a person look especially large or noticeable.",
+          "These activities give visitors different ways to spend their time. Someone can walk through an exhibition and stop at a favourite piece. In a workshop, the same person can try a material and find out what makes it hard to use. Watching an artist or trying a technique can also give visitors a question to ask the next time they look at a finished work."
+        ],
+        "b2": [
+          "The Qatar International Art Festival opened on December 7 at Katara Cultural Village in Doha. Its programme brings painting and sculpture into the same venue as live painting, workshops and performances. Gulf Times reported that the eighth edition was scheduled to continue until December 12, with the painting and sculpture exhibition available throughout the festival.",
+          "A finished object tends to hide many decisions. A painter may have tested several colours or changed the shape of a figure before settling on what a visitor sees. Live work offers a chance to notice some of those choices. Workshops give visitors another point of entry. A session on painting silk or working with paper lets them discover what a material can do before they see how an experienced artist uses it.",
+          "An international event also gives artists and audiences a place to compare approaches. People may recognise a technique they already know and see it used for a different purpose. That sort of comparison can begin with a close look at two works or a conversation during a demonstration."
+        ],
+        "vocab": [
+          [
+            "venue",
+            "/ˈvenjuː/",
+            "活动场地",
+            "The old station became a venue for concerts."
+          ],
+          [
+            "sculpture",
+            "/ˈskʌlptʃər/",
+            "雕塑",
+            "A steel sculpture stood beside the entrance."
+          ],
+          [
+            "caricature",
+            "/ˈkærɪkətʃər/",
+            "夸张人物画；漫画肖像",
+            "The artist drew a caricature of the musician."
+          ],
+          [
+            "technique",
+            "/tekˈniːk/",
+            "技巧；技法",
+            "The teacher showed us a new painting technique."
+          ],
+          [
+            "demonstration",
+            "/ˌdemənˈstreɪʃən/",
+            "演示",
+            "We watched a demonstration of how paper is made."
+          ],
+          [
+            "settle on",
+            "/ˈsetəl ɑːn/",
+            "最终选定",
+            "After several tests, the painter settled on a darker blue."
+          ]
+        ],
+        "question": "Would you learn more about an unfamiliar art form by watching an artist work or by trying it yourself?",
+        "thoughts": [
+          "Watching an artist can reveal decisions a beginner might otherwise miss.",
+          "Trying the technique makes it easier to understand why the material behaves as it does."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "stories": [
       {
