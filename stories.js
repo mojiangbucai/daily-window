@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-10",
+    "stories": [
+      {
+        "id": "2026-12-10-australia-social-media-year-one",
+        "category": "Technology & Society",
+        "region": "Australia",
+        "date": "2026-12-09",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/asia-pacific/australias-social-media-ban-turns-one-most-teens-are-still-online-2026-12-09/",
+        "title": "A year into Australia’s social media age rules, what has changed?",
+        "dek": "Platforms report closing suspected underage accounts, while research suggests many teenagers are still using the apps.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "澳大利亚针对部分社交平台的最低年龄规定于 2025 年 12 月 10 日生效。平台须采取合理措施，防止未满 16 岁的澳大利亚用户创建或保留账户。路透社在规定实施一周年前夕报道，平台关闭账户的数量与青少年实际使用情况是两种不同的指标。",
+        "b1": [
+          "Australia’s social media age rules have been in place for a year. The rules require certain platforms to take reasonable steps to stop Australians under 16 from opening or keeping accounts. The duty falls on the companies that run the platforms. Children and parents do not face penalties under the rule.",
+          "On December 9, Reuters reported that many teenagers were still using the apps. An independent study followed young users at different points after the rules began. By the middle of the year, just six percent of the underage users in that study had stayed off the apps. The study tracked its own group of users, so the figure describes that group.",
+          "Meta reported that it had disabled about 1.5 million accounts it suspected belonged to underage users since just before the rules started. Some users held more than one account. For a family wondering whether the rules have changed daily life, it helps to ask two questions. How many accounts were closed? And how often are young people still using the apps?"
+        ],
+        "b2": [
+          "Australia’s first year of social media age restrictions illustrates the gap between measuring how a company enforces a rule and measuring how people behave. The rule, in force since December 10, 2025, requires certain services to take reasonable steps to prevent under-16s from having accounts. Reuters reported that the platform figures and research on teen behaviour gave different views of what had changed.",
+          "Meta counted roughly 1.5 million suspected underage accounts that it had disabled since the week before the restriction took effect. That total counts accounts, and one person can have several. A study cited by Reuters measured whether underage users stayed off the apps over time. Its midyear figure was six percent, down from as much as a quarter early on.",
+          "Both measures can help evaluate the policy. The account figure shows how often one company took a particular enforcement action. The survey offers evidence about whether a change lasted among the people studied. A fuller assessment could also ask which teenagers were affected most and what happened to the time they previously spent on those services."
+        ],
+        "vocab": [
+          [
+            "restriction",
+            "/rɪˈstrɪkʃən/",
+            "限制",
+            "The restriction applies to accounts on certain services."
+          ],
+          [
+            "reasonable",
+            "/ˈriːzənəbəl/",
+            "合理的",
+            "The school took reasonable steps to answer parents’ questions."
+          ],
+          [
+            "disable",
+            "/dɪsˈeɪbəl/",
+            "停用",
+            "The company can disable an inactive account."
+          ],
+          [
+            "suspect",
+            "/səˈspekt/",
+            "怀疑；认为可能",
+            "The researchers suspect that some people answered twice."
+          ],
+          [
+            "enforcement",
+            "/ɪnˈfɔːrsmənt/",
+            "执行；执法",
+            "The agency is responsible for enforcement of the rule."
+          ],
+          [
+            "assessment",
+            "/əˈsesmənt/",
+            "评估",
+            "The team published an assessment of the programme."
+          ]
+        ],
+        "question": "What evidence would best show whether an age restriction has made a difference to teenagers’ lives?",
+        "thoughts": [
+          "Follow the same group of teenagers over time to see whether their habits change.",
+          "Ask platforms to report their actions consistently so researchers can compare enforcement across services."
+        ]
+      },
+      {
+        "id": "2026-12-10-canada-chile-ottawa-meeting",
+        "category": "Politics & Society",
+        "region": "Canada / Chile",
+        "date": "2026-12-08",
+        "source": "Global Affairs Canada",
+        "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2026/12/canada-chile-joint-statement.html",
+        "title": "Canada and Chile look beyond thirty years of free trade",
+        "dek": "Their foreign ministers met in Ottawa and discussed cooperation on trade, minerals, ocean protection and wildfire management.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "12 月 8 日，加拿大外交部长安妮塔·阿南德与智利外交部长弗朗西斯科·佩雷斯·马肯纳在渥太华会面。联合声明回顾两国自贸协定签署 30 周年，并提出继续在关键矿产、海洋保护和林火管理等领域合作。",
+        "b1": [
+          "The foreign ministers of Canada and Chile met in Ottawa on December 8. Canada’s Anita Anand and Chile’s Francisco Pérez Mackenna looked back at thirty years since their countries signed a free trade agreement. They also talked about what the two countries could do together next.",
+          "The agreement was signed in December 1996 and took effect in July 1997. According to their joint statement, it gives duty-free access to more than 7,000 products traded between the two countries. Duty-free access means those products can enter without the usual import tax under the agreement. The statement said the value of trade in goods between the countries reached 3.1 billion Canadian dollars in 2025.",
+          "The ministers also discussed issues such as protecting the ocean and managing wildfires. They reaffirmed support for cooperation on wildfires, including help during major emergencies. For people living in places where fires can spread quickly, one way to judge this kind of cooperation is to see how it helps authorities prepare for the next emergency."
+        ],
+        "b2": [
+          "An anniversary provided a starting point for the December 8 meeting between Canadian Foreign Minister Anita Anand and her Chilean counterpart, Francisco Pérez Mackenna. Their joint statement recalled the signing of the free trade agreement in 1996. It said merchandise trade between the countries had nearly quadrupled since the agreement took effect, reaching C$3.1 billion in 2025. That describes the change over the period without isolating how much can be attributed to the agreement.",
+          "The statement also set out areas for continued cooperation, from critical minerals to ocean protection. On wildfires, the ministers cited assistance during major emergencies and work under a memorandum signed in 2024. The meeting renewed support for existing cooperation. Its statement did not announce a new trade treaty.",
+          "Trade and emergency planning give the two countries different ways to turn diplomatic ties into practical work. Trade can be tracked in customs figures over time. For wildfire cooperation, more useful signs might include shared training or how quickly help can be organised during an emergency."
+        ],
+        "vocab": [
+          [
+            "duty-free",
+            "/ˌduːtiˈfriː/",
+            "免关税的",
+            "The agreement gives several farm products duty-free access."
+          ],
+          [
+            "counterpart",
+            "/ˈkaʊntərpɑːrt/",
+            "对等职位的人",
+            "The minister met her counterpart in Ottawa."
+          ],
+          [
+            "merchandise",
+            "/ˈmɜːrtʃəndaɪs/",
+            "商品；货物",
+            "The report covers merchandise trade between the two countries."
+          ],
+          [
+            "reaffirm",
+            "/ˌriːəˈfɜːrm/",
+            "重申",
+            "The two leaders reaffirmed their support for the project."
+          ],
+          [
+            "quadruple",
+            "/kwɑːˈdruːpəl/",
+            "增至四倍",
+            "The number of applications quadrupled in five years."
+          ],
+          [
+            "assistance",
+            "/əˈsɪstəns/",
+            "援助；协助",
+            "The town requested assistance after the fire."
+          ]
+        ],
+        "question": "How would you judge whether cooperation on wildfires is working before a serious fire occurs?",
+        "thoughts": [
+          "Look for joint training and clear plans that local teams can use.",
+          "Check whether authorities have agreed who will provide help and how quickly it can arrive."
+        ]
+      },
+      {
+        "id": "2026-12-10-scotland-whaligoe-steps-access",
+        "category": "Culture & Everyday Life",
+        "region": "Scotland, United Kingdom",
+        "date": "2026-12-09",
+        "source": "STV News",
+        "sourceUrl": "https://news.stv.tv/highlands-islands/highland-beauty-spot-whaligoe-steps-get-900000-funding-boost",
+        "title": "A better way to reach Scotland’s Whaligoe Steps",
+        "dek": "Funding has been secured for a new approach road, walking routes and parking at a historic coastal site in Caithness.",
+        "scene": "climate",
+        "readTime": 3,
+        "background": "苏格兰高地议会于 12 月 8 日公布，凯斯内斯的 Whaligoe Steps 游客通行改造项目已落实 900,830 英镑资金。STV News 次日报道了这笔拨款。计划包括新建停车场、改善步行路线及增设指路标识，工程尚待实施。",
+        "b1": [
+          "Visitors to the Whaligoe Steps in Caithness, northern Scotland, could get an easier route to the coastal site. On December 9, STV News reported that funding had been secured for improvements. The Highland Council put the amount at £900,830. The plans include a new access road, better walking routes and a car park with 21 spaces.",
+          "Council leader Raymond Bremner said the increase in tourism had made parking more difficult for the local area. Visitors arriving by car need somewhere to stop. People who live nearby still need to use the same roads. The council hopes a better entrance and a separate place to park will make the approach safer and reduce pressure on nearby streets.",
+          "Signs and a wooden walkway are also part of the plan. Small changes can matter when someone arrives at a place for the first time. A clear sign can show where to go, and a better path can make the route easier to follow. The money is in place, and the improvements still have to be built."
+        ],
+        "b2": [
+          "A coastal landmark can draw visitors from far away, yet the difficulties of receiving them often start at a road junction. The Whaligoe Steps project in Caithness has secured £900,830, according to the Highland Council. STV News reported on December 9 that the work is intended to improve safety and access while easing pressure on nearby roads and homes.",
+          "The proposed 21-space car park includes accessible spaces. The plans also provide for a dedicated approach road, clearer signs and a timber boardwalk. Each feature deals with a different stage of a visit. A safer junction helps on arrival. Clearer walking routes and signs help people orient themselves once they get out of the car.",
+          "Funding is one milestone in a project that still needs to be delivered. Once the facilities are operating, residents and visitors may judge them by different measures. A resident may notice whether fewer cars block a local street. A first-time visitor may care more about whether the route is easy to understand from the moment they arrive."
+        ],
+        "vocab": [
+          [
+            "landmark",
+            "/ˈlændmɑːrk/",
+            "地标",
+            "The old bridge is a local landmark."
+          ],
+          [
+            "secure",
+            "/sɪˈkjʊr/",
+            "获得；落实",
+            "The group secured funding for the repairs."
+          ],
+          [
+            "junction",
+            "/ˈdʒʌŋkʃən/",
+            "交叉路口",
+            "Turn left at the next junction."
+          ],
+          [
+            "accessible",
+            "/əkˈsesəbəl/",
+            "无障碍的；便于使用的",
+            "The building has an accessible entrance."
+          ],
+          [
+            "boardwalk",
+            "/ˈbɔːrdwɔːk/",
+            "木板步道",
+            "A boardwalk crosses the wet ground."
+          ],
+          [
+            "orient",
+            "/ˈɔːrient/",
+            "辨明方向；确定方位",
+            "The map helped us orient ourselves in the old town."
+          ]
+        ],
+        "question": "What should planners prioritise when improving access to a small historic site?",
+        "thoughts": [
+          "Make the route easier to follow and provide accessible parking for visitors who need it.",
+          "Design the changes around what nearby residents and the landscape can handle year-round."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "stories": [
       {
