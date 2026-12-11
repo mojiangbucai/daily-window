@@ -1,5 +1,274 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-11",
+    "stories": [
+      {
+        "id": "2026-12-11-israel-confidence-vote",
+        "category": "Politics",
+        "region": "Israel",
+        "date": "2026-12-10",
+        "source": "The Guardian",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+        "title": "Gadi Eisenkot takes office after a close vote in Israel",
+        "dek": "Israel’s parliament backed a new government 58 to 50. Its new prime minister will need support beyond his own coalition.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "12月10日，以色列议会以58票赞成、50票反对通过对新政府的信任投票。前军方领导人加迪·艾森科特随后宣誓就任总理，接替本雅明·内塔尼亚胡。10月27日的选举未让双方取得议会多数，新总理仍需争取执政联盟之外的支持。",
+        "b1": [
+          "Gadi Eisenkot became Israel’s prime minister on December 10. He took the oath of office after the country’s parliament, called the Knesset, backed his new government. Fifty-eight lawmakers voted in favour and 50 voted against. Eisenkot once led Israel’s military. He replaces Benjamin Netanyahu, who moves into opposition.",
+          "The vote came after an election on October 27. Neither Eisenkot nor Netanyahu came out of that election with a majority in parliament. Eisenkot had to talk to other parties and find enough support to form a government. Some lawmakers from outside his group helped him win. Other lawmakers chose to abstain, meaning they voted neither for nor against the new government.",
+          "Before the vote, Eisenkot told lawmakers that he wanted to address deep divisions in the country. Taking office gives him a chance to act on that promise. When the government brings a new law to parliament, the parties that helped it take office will have another choice to make. They can support that law or ask for changes before voting for it."
+        ],
+        "b2": [
+          "Israel’s October election and Thursday’s confidence vote answered two different questions. The election decided who would sit in the Knesset. The confidence vote determined whether Gadi Eisenkot had enough support among those lawmakers to form a government. He won by 58 votes to 50 and was sworn in, ending Benjamin Netanyahu’s latest period in office.",
+          "The new government is a minority coalition. Some members of Arab-led parties outside it helped secure the result, and lawmakers who abstained also shaped the outcome. A party can help a prime minister take office without joining the cabinet or committing to every bill. That distinction matters when the government needs to pass a budget or when parties disagree on a proposal.",
+          "Eisenkot has pledged to govern for citizens who did not support him and to address divisions within Israel. His government takes office amid continuing regional conflicts, while Netanyahu has pledged to work against it from the opposition. The next test will come as the coalition seeks backing for specific decisions, each of which may bring a different set of partners to the table."
+        ],
+        "vocab": [
+          [
+            "confidence vote",
+            "/ˈkɑːnfɪdəns voʊt/",
+            "信任投票",
+            "The new government won its first confidence vote."
+          ],
+          [
+            "take office",
+            "/teɪk ˈɑːfɪs/",
+            "就职",
+            "The mayor will take office in January."
+          ],
+          [
+            "coalition",
+            "/ˌkoʊəˈlɪʃən/",
+            "政治联盟",
+            "Three parties formed a coalition after the election."
+          ],
+          [
+            "abstain",
+            "/əbˈsteɪn/",
+            "弃权",
+            "Two lawmakers decided to abstain from the vote."
+          ],
+          [
+            "opposition",
+            "/ˌɑːpəˈzɪʃən/",
+            "反对派",
+            "The opposition asked for more time to review the bill."
+          ],
+          [
+            "pledge",
+            "/pledʒ/",
+            "承诺",
+            "The party pledged to publish its plans before the debate."
+          ]
+        ],
+        "question": "How might a government handle disagreements when it relies on parties outside its coalition?",
+        "thoughts": [
+          "It could negotiate separately on each bill so more groups have a voice.",
+          "It could agree on a short list of shared goals early so voters know what to expect."
+        ]
+      },
+      {
+        "id": "2026-12-11-honda-ceo-transition",
+        "category": "Business & Technology",
+        "region": "Japan",
+        "date": "2026-12-10",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/asia-pacific/honda-appoints-mahito-shikama-president-effective-april-1-2026-12-10/",
+        "title": "Honda picks a software-era engineer as its next CEO",
+        "dek": "Mahito Shikama is due to take over on April 1, 2027, as Honda weighs how quickly to invest in fully electric cars.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "本田12月10日宣布，曾参与自动驾驶和汽车软件开发的工程师四竈真人（Mahito Shikama）将于2027年4月1日出任社长兼全球首席执行官。现任负责人三部敏宏（Toshihiro Mibe）届时将转任董事长。",
+        "b1": [
+          "Honda has chosen its next chief executive. The Japanese company announced on December 10 that Mahito Shikama will take over on April 1, 2027. The current chief executive, Toshihiro Mibe, is due to become chair of the company. Shikama is 49. He started out at Honda working on engines and later helped develop technology that lets cars handle some driving tasks on their own.",
+          "The change comes at a difficult time for Honda’s car business. It has faced weak sales in China and has had to change some of its plans for electric cars. Shikama said he wanted Honda to get better at making and selling hybrids. These cars use a fuel engine and an electric motor. He also said Honda should be ready to offer fully electric models when demand grows.",
+          "Different drivers need different things from a car. Someone who can charge at home may be happy to go fully electric. Another driver may prefer hybrid technology because it still lets them fill up at a fuel station. Honda is trying to serve buyers in both situations."
+        ],
+        "b2": [
+          "Honda’s next chief executive has worked on both engines and vehicle software. Mahito Shikama joined the Japanese automaker in 2002 and later worked on automated driving. Honda’s board approved the leadership changes on December 10. Shikama will succeed Toshihiro Mibe on April 1, 2027, when Mibe is due to move into the role of chair.",
+          "The handover comes after Honda’s first annual loss as a listed company, which Reuters linked to losses on electric vehicle investments and weak sales in China. Shikama called for a stronger hybrid business while keeping Honda ready to introduce competitive battery-powered cars as demand develops. His comments point to the challenge of keeping up with rivals while judging how much customers are ready to spend on new technology.",
+          "For a carmaker, getting the timing wrong can be costly in either direction. Launching too early can leave factories with more capacity than orders. Waiting too long gives rivals more time to improve their products and build relationships with buyers. Shikama’s appointment brings engineering experience to a decision that also depends on prices, charging infrastructure and local rules."
+        ],
+        "vocab": [
+          [
+            "succeed",
+            "/səkˈsiːd/",
+            "接替",
+            "She will succeed him as head of the team."
+          ],
+          [
+            "handover",
+            "/ˈhændˌoʊvər/",
+            "交接",
+            "The handover will take place in April."
+          ],
+          [
+            "hybrid",
+            "/ˈhaɪbrɪd/",
+            "混合动力汽车",
+            "They rented a hybrid for their weekend trip."
+          ],
+          [
+            "automated",
+            "/ˈɔːtəmeɪtɪd/",
+            "自动化的",
+            "The new car has an automated parking feature."
+          ],
+          [
+            "capacity",
+            "/kəˈpæsəti/",
+            "产能；容量",
+            "The factory has the capacity to make more cars."
+          ],
+          [
+            "infrastructure",
+            "/ˈɪnfrəˌstrʌktʃər/",
+            "基础设施",
+            "The city is expanding its charging infrastructure."
+          ]
+        ],
+        "question": "How should carmakers balance affordable hybrids today with investment in fully electric cars?",
+        "thoughts": [
+          "Hybrids can help buyers save fuel while charging networks develop.",
+          "Earlier investment in fully electric cars could make better models available sooner."
+        ]
+      },
+      {
+        "id": "2026-12-11-korean-language-classes",
+        "category": "Education",
+        "region": "South Korea / Global",
+        "date": "2026-12-09",
+        "source": "Korea JoongAng Daily",
+        "sourceUrl": "https://www.koreajoongangdaily.com/korea/over-3000-schools-in-52-countries-now-teach-korean/13014332",
+        "title": "Korean lessons reach more than 3,000 schools abroad",
+        "dek": "From Sri Lanka to Vietnam and Brazil, students are finding new ways to learn Korean in and beyond the classroom.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "据韩国教育部12月9日公布的数据，2026年有52个国家的3,133所中小学开设韩语常规课或课后班，比上一年多356所，学习人数超过25.7万。斯里兰卡和越南是增长较快的国家。",
+        "b1": [
+          "More students around the world have a chance to learn Korean at school. On December 9, South Korea’s education ministry said that 3,133 schools in 52 countries taught the language this year. Last year, 2,777 schools offered it. Some students take Korean during the school day, while others go to lessons after their regular classes.",
+          "Sri Lanka had the biggest rise. The number of schools offering Korean there grew from 214 to 295. Students can choose Korean as a subject in the exams they take when applying to university. In Vietnam, the number of schools with Korean lessons also went up. Students there can use the results of a Korean language test in place of the foreign language option on a national school exam.",
+          "South Korea’s education ministry said that interest in pop culture, including K-pop, helped drive demand. That interest may give a student a reason to start. A regular class can give them a place to ask questions, practise with friends and find out what they can say on their own."
+        ],
+        "b2": [
+          "Korean has crossed a milestone in school education abroad. According to figures released by South Korea’s education ministry, more than 257,000 pupils studied the language this year at 3,133 schools across 52 countries. The ministry counted regular classes and after-school programmes. The total is up by 356 schools from the previous year.",
+          "In Vietnam, the number rose from 169 schools to 214. Since January, the country has accepted results from the Test of Proficiency in Korean in place of the foreign language elective on its high school graduation exam, which universities use in admissions. Brazil took a different approach. A government platform that already offered free English and Spanish lessons added Korean, with courses ranging from basic letters to everyday conversation.",
+          "Music and television can give learners a personal reason to study a language. A school exam or a free online course changes how easily they can carry on. Through an exam, a student can earn credit for what they know. Through a free course, they can try a lesson even if their own school has no teacher who can offer it."
+        ],
+        "vocab": [
+          [
+            "milestone",
+            "/ˈmaɪlstoʊn/",
+            "里程碑",
+            "Finishing my first book in English was a milestone."
+          ],
+          [
+            "pupil",
+            "/ˈpjuːpəl/",
+            "中小学生",
+            "Each pupil chose a book to read over the holidays."
+          ],
+          [
+            "elective",
+            "/ɪˈlektɪv/",
+            "选修课",
+            "I took a film elective in my first year."
+          ],
+          [
+            "proficiency",
+            "/prəˈfɪʃənsi/",
+            "熟练程度",
+            "The course helped her improve her English proficiency."
+          ],
+          [
+            "admissions",
+            "/ədˈmɪʃənz/",
+            "招生；录取",
+            "The admissions office explained how to submit test scores."
+          ],
+          [
+            "conversation",
+            "/ˌkɑːnvərˈseɪʃən/",
+            "交谈；会话",
+            "We practised a conversation about buying train tickets."
+          ]
+        ],
+        "question": "How should schools decide which additional languages to teach?",
+        "thoughts": [
+          "They could ask students what they are excited to learn and start there.",
+          "They could choose languages that local families and teachers can help students practise."
+        ]
+      },
+      {
+        "id": "2026-12-11-turner-prize-m62",
+        "category": "Culture",
+        "region": "United Kingdom",
+        "date": "2026-12-10",
+        "source": "The Guardian",
+        "sourceUrl": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+        "title": "How a motorway journey helped inspire a Turner Prize winner",
+        "dek": "Simeon Barclay’s The Ruin brings poetry, jazz and memories of northern England into a Middlesbrough gallery.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "12月10日，英国艺术家西缅·巴克莱（Simeon Barclay）凭《废墟》（The Ruin）获2026年透纳奖及2.5万英镑奖金。他把对英格兰北部M62高速公路的记忆融入诗歌、爵士乐和影像。入围作品展在米德尔斯伯勒现代艺术学院展出至2027年3月29日。",
+        "b1": [
+          "Think about a road you often travel on. You might remember a view from the window or the feeling of heading somewhere new. For artist Simeon Barclay, the M62 motorway in northern England brings back that feeling. On December 10 he won the Turner Prize, a British contemporary art award, for a work shaped in part by memories of that road.",
+          "The work is called The Ruin. It grew out of a live performance with poetry and jazz. For the gallery version, Barclay used video in a dark space with scaffolding and balloons. The motorway meant a way out towards new experiences when he was growing up. Later, he worked in manufacturing for 16 years and studied art at night school.",
+          "Barclay received the £25,000 prize at a ceremony in Middlesbrough. Visitors can see his work and pieces by the other shortlisted artists at the Middlesbrough Institute of Modern Art until March 29, 2027. A visitor who uses the M62 every week might bring a different memory to the room from someone who has never taken that road."
+        ],
+        "b2": [
+          "Commuters may know the M62 through rain, traffic and long stretches behind a windscreen. Simeon Barclay, who was born in Huddersfield, remembers how the road once offered a way to reach places that felt beyond his usual world. That memory runs through The Ruin, the work that earned him the £25,000 Turner Prize in Middlesbrough on December 10.",
+          "The piece began as a live performance, pairing spoken poetry with improvised jazz. For the exhibition, Barclay translated it into a video installation staged among scaffolding and balloons. His memories of the road sit alongside broader questions about class, race and ideas of masculinity. The materials help shape how visitors hear those stories. A poem delivered in a dark room built around a moving image can feel quite different from the same words on a page.",
+          "Barclay spent 16 years in manufacturing before building his career in art. His exhibition gives visitors a chance to hear how one person remembers the region, then consider which ordinary routes or working places they would choose to tell their own story."
+        ],
+        "vocab": [
+          [
+            "motorway",
+            "/ˈmoʊtərweɪ/",
+            "高速公路（英式）",
+            "We left the motorway to have lunch in a small town."
+          ],
+          [
+            "installation",
+            "/ˌɪnstəˈleɪʃən/",
+            "装置艺术作品",
+            "The installation uses mirrors and recorded voices."
+          ],
+          [
+            "scaffolding",
+            "/ˈskæfəldɪŋ/",
+            "脚手架",
+            "Workers put up scaffolding around the theatre."
+          ],
+          [
+            "improvise",
+            "/ˈɪmprəvaɪz/",
+            "即兴创作",
+            "The drummer began to improvise halfway through the song."
+          ],
+          [
+            "shortlist",
+            "/ˈʃɔːrtlɪst/",
+            "入围名单",
+            "Four writers made the shortlist for the award."
+          ],
+          [
+            "commuter",
+            "/kəˈmjuːtər/",
+            "通勤者",
+            "Many commuters take the first train into the city."
+          ]
+        ],
+        "question": "What can a work of art reveal about an ordinary place you know well?",
+        "thoughts": [
+          "It can draw attention to small details people pass every day.",
+          "It can let neighbours compare memories of the same place and see how differently they experienced it."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "stories": [
       {
