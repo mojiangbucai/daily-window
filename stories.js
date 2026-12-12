@@ -1,5 +1,274 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-12",
+    "stories": [
+      {
+        "id": "2026-12-12-us-farm-bill",
+        "category": "Politics",
+        "region": "United States",
+        "date": "2026-12-11",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/us/us-house-passes-five-year-farm-bill-including-food-aid-provision-backed-by-2026-12-11/",
+        "title": "Why a US farm bill matters at the grocery checkout",
+        "dek": "The House approved a five-year bill that would give states two more years before they have to share the cost of federal food benefits.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "美国众议院12月11日以376票对43票通过一项五年期农业法案。法案拟将各州开始分担联邦食品援助计划 SNAP 福利支出的时间推迟两年。截至报道时，法案仍待参议院审议。",
+        "b1": [
+          "A farm bill might sound like something only farmers need to read. In the United States, it can also affect families who need help buying food. On December 11, the House of Representatives approved a five-year farm bill. The vote was 376 to 43, with support from lawmakers in both major parties.",
+          "One part deals with SNAP, a programme that helps eligible households pay for groceries. A law passed in 2025 introduced a requirement for states to pay part of the cost of SNAP benefits. The new bill would give states two more years before that requirement starts. State officials would have more time to work out how to pay for their share.",
+          "The bill also covers farming. For example, it would allow a type of petrol containing ethanol to be sold all year. Both the food and fuel proposals must clear more steps. The Senate still needs to act on the bill. If it passes the Senate, it can go to President Donald Trump for his signature."
+        ],
+        "b2": [
+          "The US House’s December 11 vote brought farm policy and food assistance together in a single five-year bill. The measure passed by 376 votes to 43. Its food aid provision concerns who pays for benefits under the Supplemental Nutrition Assistance Program, known as SNAP, which supports eligible households’ grocery budgets.",
+          "A 2025 law requires states to shoulder a share of benefit costs. The House bill would delay that change for two years. This would give state governments extra time to prepare their budgets, while leaving the cost-sharing requirement in place. For families, the debate illustrates how decisions about which level of government pays can matter alongside the rules about who qualifies for help.",
+          "The same legislation includes a measure permitting year-round sales of a petrol blend called E15. That provision has a different audience, including corn growers who want more buyers for their crop. The broad scope helps explain why lawmakers with different priorities can support the same bill. The next hurdle is the Senate, where Majority Leader John Thune said he intended to bring the bill forward."
+        ],
+        "vocab": [
+          [
+            "bipartisan",
+            "/ˌbaɪˈpɑːrtəzən/",
+            "两党共同支持的",
+            "The proposal won bipartisan support."
+          ],
+          [
+            "eligible",
+            "/ˈelɪdʒəbəl/",
+            "符合资格的",
+            "Eligible students can apply for a meal allowance."
+          ],
+          [
+            "provision",
+            "/prəˈvɪʒən/",
+            "法律条款",
+            "The bill includes a provision on school meals."
+          ],
+          [
+            "shoulder",
+            "/ˈʃoʊldər/",
+            "承担",
+            "Local governments shoulder part of the cost."
+          ],
+          [
+            "blend",
+            "/blend/",
+            "混合物",
+            "This fuel is a blend of petrol and ethanol."
+          ],
+          [
+            "hurdle",
+            "/ˈhɜːrdəl/",
+            "障碍；关卡",
+            "Finding enough votes is the next hurdle."
+          ]
+        ],
+        "question": "How should national and state governments share responsibility for food assistance?",
+        "thoughts": [
+          "National funding can keep support more consistent across states.",
+          "Sharing the cost may give states a stronger reason to improve how the programme is run."
+        ]
+      },
+      {
+        "id": "2026-12-12-india-messaging-sim",
+        "category": "Technology & Society",
+        "region": "India",
+        "date": "2026-12-10",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/",
+        "title": "India changes course on SIM rules for messaging apps",
+        "dek": "A government letter calls for gradual measures to fight fraud after dropping a planned January 1 cutoff.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "路透社12月10日报道，印度电信部门放弃原定1月1日实施的统一断用要求。按原方案，如果手机里没有注册账号时使用的 SIM 卡，即时通信应用就会停止工作。新信函要求平台分步推进绑定和风险提示。",
+        "b1": [
+          "Imagine visiting another country and putting a local SIM card in your phone. You still want to message your family on WhatsApp. Under an Indian government proposal, messaging apps would have stopped working on a phone if its registered SIM card was missing. Reuters reported on December 10 that India dropped the plan for a January 1 cutoff.",
+          "India’s telecom ministry wants to reduce online fraud. It says some people have used accounts linked to Indian phone numbers even after the original SIM was removed or turned off. The ministry has now asked several apps, including WhatsApp, Telegram and Signal, to take smaller steps. It wants apps to connect accounts to SIM cards automatically where possible and warn people when they are chatting with an account that has no SIM link.",
+          "Under the revised approach, existing users can keep using their accounts while companies work on the requests. A small change in a sign-in rule can make a big difference for people who travel, switch phones or rely on an app to stay in touch with family."
+        ],
+        "b2": [
+          "India has stepped back from enforcing a single deadline for a proposed messaging rule. Under the earlier plan, a platform would have cut off access on January 1 if the phone being used did not contain the SIM associated with the account. A December 10 letter reviewed by Reuters instead asked platforms to phase in steps such as automatic linking where feasible and warnings about unlinked accounts.",
+          "The telecom ministry sees a link between account verification and fraud prevention. Platform operators and digital rights advocates have questioned how much a strict rule would help and how many legitimate users it could disrupt. WhatsApp opposed the requirement. The stakes are substantial for its owner, Meta, because Reuters reports that WhatsApp has more than 500 million users in India.",
+          "A phased approach gives companies room to test how warnings and account checks affect ordinary use. Its effectiveness will depend partly on how the warnings are designed. A warning that explains what a missing link means could inform a conversation. A prominent warning that appears too often could become something users learn to dismiss."
+        ],
+        "vocab": [
+          [
+            "cutoff",
+            "/ˈkʌtˌɔːf/",
+            "截止时间；停止服务的时间点",
+            "The cutoff for new applications is Friday."
+          ],
+          [
+            "fraud",
+            "/frɔːd/",
+            "欺诈",
+            "The bank launched a campaign to prevent fraud."
+          ],
+          [
+            "phase in",
+            "/feɪz ɪn/",
+            "分阶段推行",
+            "The university will phase in the new system next year."
+          ],
+          [
+            "feasible",
+            "/ˈfiːzəbəl/",
+            "可行的",
+            "A full redesign is feasible if we start early."
+          ],
+          [
+            "legitimate",
+            "/ləˈdʒɪtəmət/",
+            "合法的；正当的",
+            "The system flagged a legitimate payment by mistake."
+          ],
+          [
+            "dismiss",
+            "/dɪsˈmɪs/",
+            "不理会；关闭提示",
+            "She dismissed the notification after reading it."
+          ]
+        ],
+        "question": "What makes a warning in a messaging app worth paying attention to?",
+        "thoughts": [
+          "It should explain the risk in plain words and appear only when it matters.",
+          "A stronger warning early on could help people learn which accounts deserve more caution."
+        ]
+      },
+      {
+        "id": "2026-12-12-kumamoto-confidential-birth",
+        "category": "Society",
+        "region": "Japan",
+        "date": "2026-12-10",
+        "source": "Kumamoto Nichinichi Shimbun",
+        "sourceUrl": "https://www.kumanichi.com/articles/2067353",
+        "title": "A Kumamoto hospital shares five years of confidential birth figures",
+        "dek": "Jikei Hospital counted 89 births through its programme, including 29 in the latest year.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "日本熊本市慈惠医院12月10日公布，院方自2021年12月接收首例「内密出产」以来，五年共接收89例，最近一年为29例。该安排允许产妇只向医院提供身份信息，引出如何兼顾隐私与孩子日后了解身世的问题。",
+        "b1": [
+          "Jikei Hospital in Kumamoto, in southwestern Japan, has shared new figures on a service called confidential birth. In this programme, a woman can give birth at the hospital while sharing her identity only with the hospital. Its first case was in December 2021. On December 10, the hospital said there had been 89 cases in five years. It recorded 29 in the most recent year, the highest number so far.",
+          "Women used the service for different reasons. The reason given most often was that they did not want their parents to know. Forty women said this. The hospital also reported that 70 had not seen a specialist for pregnancy care before coming to Jikei.",
+          "Some women later chose to reveal who they were. Others kept their details confidential and left identity information with the hospital. The figures show why privacy may matter to someone deciding whether to seek help. They also raise a question for the future. As children grow up, some may want to know more about where they came from."
+        ],
+        "b2": [
+          "A five-year count from Jikei Hospital offers a closer look at a form of maternity care designed around privacy. The Kumamoto hospital reported 89 confidential births since it accepted its first case in December 2021. The tally includes 29 in the latest year. Hospital director Takeshi Hasuda suggested that greater public awareness, including through social media, may have helped more people find the service.",
+          "The circumstances reported by the hospital show why staff see confidentiality as a way to reach people who might otherwise stay away. Seventy of the women had not visited an obstetrics or gynaecology service before arriving, and 40 said they wanted to keep the birth from their parents. After giving birth, 36 chose to lift confidentiality. The remaining women provided records of their identity to the hospital while keeping their names private.",
+          "Keeping a record leaves open a possibility for future access. The choices about who can request it, when they can do so and what support they receive are separate questions. A policy that promises privacy during a crisis also has to think about a child’s interests years later."
+        ],
+        "vocab": [
+          [
+            "confidential",
+            "/ˌkɑːnfɪˈdenʃəl/",
+            "保密的",
+            "The adviser keeps these conversations confidential."
+          ],
+          [
+            "identity",
+            "/aɪˈdentəti/",
+            "身份",
+            "The hospital kept a record of her identity."
+          ],
+          [
+            "maternity",
+            "/məˈtɜːrnəti/",
+            "产科的；孕产的",
+            "The hospital opened a new maternity ward."
+          ],
+          [
+            "tally",
+            "/ˈtæli/",
+            "统计总数",
+            "The final tally was higher than expected."
+          ],
+          [
+            "reveal",
+            "/rɪˈviːl/",
+            "透露；公开",
+            "The report did not reveal anyone’s name."
+          ],
+          [
+            "otherwise",
+            "/ˈʌðərwaɪz/",
+            "否则；要不然",
+            "The service reaches people who might otherwise stay away."
+          ]
+        ],
+        "question": "How could a hospital protect a parent’s privacy while keeping information a child may want later?",
+        "thoughts": [
+          "A secure record with clear rules for adult access could protect both interests.",
+          "Counselling and consent could guide access because families’ circumstances vary."
+        ]
+      },
+      {
+        "id": "2026-12-12-morris-common-paradise",
+        "category": "Culture",
+        "region": "United Kingdom",
+        "date": "2026-12-11",
+        "source": "The Guardian",
+        "sourceUrl": "https://www.theguardian.com/artanddesign/2026/dec/11/william-morris-jim-lambie-turner-prize-simeon-barclay-the-week-in-art",
+        "title": "What can a wallpaper pattern tell us about work?",
+        "dek": "A Manchester exhibition gathers more than 100 works by William Morris and asks visitors to think about the hands behind everyday objects.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "《卫报》12月11日把《威廉·莫里斯：共同的天堂》列为本周推荐展览。展览已于12月5日在曼彻斯特惠特沃思美术馆开幕，将持续至2027年10月31日，展出逾100件作品。",
+        "b1": [
+          "A roll of wallpaper can tell a story about the person who designed it and the people who made it. A new exhibition at the Whitworth in Manchester brings together more than 100 works by William Morris, a British designer, writer and activist from the nineteenth century. The Guardian picked the show as its exhibition of the week on December 11.",
+          "Morris is famous for patterns that draw on nature. The exhibition includes wallpaper, cloth, furniture and stained glass. These are things people can use to make a home feel like their own. Morris also cared about how they were made. At a time when factories could turn out everyday goods in large numbers, he valued the skills people brought to making things by hand.",
+          "The exhibition opened on December 5 and runs until October 31, 2027. It offers a simple way to look again at a familiar object. Think of a curtain, a chair or a cup in your room. What do you notice first, and what would you like to know about its maker?"
+        ],
+        "b2": [
+          "The Whitworth’s William Morris exhibition, Common Paradise, treats interiors as places where ideas about labour become visible. The Guardian highlighted the Manchester show in its December 11 arts round-up. The gallery has gathered more than 100 works, including textiles, furniture, stained glass and drawings, to explore the designer’s interests beyond his best-known decorative patterns.",
+          "Morris lived through rapid industrialisation. He questioned what mass production meant for workers and the environment, and he championed skilled craftsmanship and natural materials. His concern with who could enjoy beautiful objects sits alongside his interest in the conditions under which those objects were made. Those goals can pull against each other. Skilled work requires time, which can put its products beyond what some households can afford.",
+          "The exhibition draws on the Whitworth’s collection as well as the William Morris Gallery, and it runs until October 31, 2027. Bringing ordinary objects into a gallery gives visitors time to look closely at choices they might usually take for granted, from the way a pattern repeats to the material chosen for a piece of fabric."
+        ],
+        "vocab": [
+          [
+            "textile",
+            "/ˈtekstaɪl/",
+            "纺织品",
+            "The museum displays textiles from many regions."
+          ],
+          [
+            "stained glass",
+            "/steɪnd ɡlæs/",
+            "彩色玻璃",
+            "The afternoon light came through the stained glass."
+          ],
+          [
+            "craftsmanship",
+            "/ˈkræftsmənʃɪp/",
+            "工艺；手艺",
+            "The carved door shows careful craftsmanship."
+          ],
+          [
+            "industrialisation",
+            "/ɪnˌdʌstriələˈzeɪʃən/",
+            "工业化",
+            "Industrialisation changed the way furniture was made."
+          ],
+          [
+            "champion",
+            "/ˈtʃæmpiən/",
+            "倡导；支持",
+            "The designer championed the use of natural materials."
+          ],
+          [
+            "take for granted",
+            "/teɪk fər ˈɡræntɪd/",
+            "视为理所当然",
+            "We often take familiar objects for granted."
+          ]
+        ],
+        "question": "What would make you choose a handmade everyday object over a cheaper factory-made one?",
+        "thoughts": [
+          "I would pay more if the object would last and I could learn how it was made.",
+          "I would choose the lower price if the object worked just as well for what I needed."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "stories": [
       {
