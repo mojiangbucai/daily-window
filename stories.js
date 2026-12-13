@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-13",
+    "stories": [
+      {
+        "id": "2026-12-13-france-budget-votes",
+        "category": "Politics",
+        "region": "France",
+        "date": "2026-12-11",
+        "source": "Deutsche Welle",
+        "sourceUrl": "https://amp.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259",
+        "title": "France’s prime minister survives two no-confidence votes",
+        "dek": "Sébastien Lecornu survived two efforts to remove his government and used a constitutional rule to advance another part of the social security budget.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "法国总理塞巴斯蒂安·勒科尔尼12月11日挺过国民议会两场不信任投票，两项动议分别得到125票和172票，均未达到288票门槛。他随后再次援引法国宪法第49条第3款，推进社会保障预算的另一部分。",
+        "b1": [
+          "France’s prime minister, Sébastien Lecornu, kept his job on December 11 after two votes in the National Assembly. In both votes, opposition lawmakers sought to remove his government. Each motion needed 288 votes to bring down the government. One got 125 and the other got 172. The National Rally, the largest single party in the chamber, supported neither motion.",
+          "The votes came during a dispute about the budget. Lecornu’s government does not have a majority in parliament, so it can be hard to find enough votes for its spending plans. After the two motions failed, Lecornu used a rule called Article 49.3 to move another part of the social security budget forward.",
+          "Under this rule, a bill can go through without a vote on the text itself. Lawmakers can still try to bring down the government with a new motion. So Friday’s results gave Lecornu room to keep working on the budget, while leaving him open to another challenge in parliament."
+        ],
+        "b2": [
+          "Friday’s votes in France measured lawmakers’ willingness to remove a government in the middle of a budget dispute. Sébastien Lecornu’s minority government survived when two no-confidence motions drew 125 and 172 votes, respectively. Both fell short of the 288 required. The far-right National Rally, which had obtained concessions on pensions, declined to back either motion.",
+          "Lecornu then invoked Article 49.3 on the second part of the social security budget. The constitutional mechanism shifts the choice in front of lawmakers. Instead of holding a separate vote on whether they approve of the text, it lets the government move the measure forward unless lawmakers unite to pass a no-confidence motion. A party can therefore object to parts of a budget while deciding that it would rather keep the government in office.",
+          "The reprieve leaves the shape of the budget and the government’s future tied to further negotiations. The fresh use of Article 49.3 also opens the door to another challenge. Friday established how lawmakers voted on those two motions. Each new motion gives parties another opportunity to reconsider their position."
+        ],
+        "vocab": [
+          [
+            "motion",
+            "/ˈmoʊʃən/",
+            "动议",
+            "The assembly debated a motion to change the rules."
+          ],
+          [
+            "no-confidence",
+            "/ˌnoʊ ˈkɑːnfɪdəns/",
+            "表示不信任的",
+            "The government survived a no-confidence vote."
+          ],
+          [
+            "minority",
+            "/maɪˈnɔːrəti/",
+            "少数；未过半的",
+            "The party formed a minority government."
+          ],
+          [
+            "concession",
+            "/kənˈseʃən/",
+            "让步",
+            "Both sides made concessions during the talks."
+          ],
+          [
+            "invoke",
+            "/ɪnˈvoʊk/",
+            "援引；行使",
+            "The government invoked a power granted by the constitution."
+          ],
+          [
+            "reprieve",
+            "/rɪˈpriːv/",
+            "暂时缓解；喘息机会",
+            "The agreement gave the organisation a brief reprieve."
+          ]
+        ],
+        "question": "When is it reasonable for a government to use a special rule to move a budget forward?",
+        "thoughts": [
+          "It may be reasonable when a deadline is close and public services need funding.",
+          "Lawmakers should have more time to debate a budget when the government lacks a majority."
+        ]
+      },
+      {
+        "id": "2026-12-13-paypal-apple-pay",
+        "category": "Technology & Society",
+        "region": "United States",
+        "date": "2026-12-12",
+        "source": "AppleInsider",
+        "sourceUrl": "https://appleinsider.com/articles/26/12/12/paypal-pay-later-rolling-out-to-apple-pay-as-extra-checkout-options",
+        "title": "PayPal brings its instalment plans to Apple Pay in the US",
+        "dek": "Eligible shoppers are starting to see two PayPal options that let them spread payments over time.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "AppleInsider 12月12日报道，PayPal 正陆续向符合条件的美国 Apple Pay 用户提供分期选项，包括分四次免息付款的 Pay in 4，以及可能收取利息的 Pay Monthly。优惠是否可用取决于资格、交易和审批。",
+        "b1": [
+          "When you buy something with Apple Pay, you usually pay for it at checkout. Now some shoppers in the United States will see another way to pay. AppleInsider reported on December 12 that PayPal is adding its Pay Later service to Apple Pay. The service is becoming available over several weeks to people who meet its conditions.",
+          "PayPal has two options. Its Pay in 4 plan divides the price into four payments and does not charge interest. Pay Monthly spreads payments over a longer period and can charge interest. Shoppers need approval before they can use a plan. They can see the option at eligible checkouts on a website, in an app or at a shop.",
+          "The change gives a familiar payment screen a second job. It can show shoppers how much is due today and how much will be due later. Someone buying a winter coat, for example, may see a small first payment next to the full price. Both numbers describe the same purchase, but they answer different questions."
+        ],
+        "b2": [
+          "PayPal is starting to offer its instalment products inside Apple Pay for eligible US shoppers, according to a December 12 report from AppleInsider. The gradual rollout puts one company’s lending service inside another company’s wallet. PayPal’s documentation describes two options. Pay in 4 spreads an eligible purchase across four interest-free payments, while Pay Monthly can carry interest. Both depend on approval.",
+          "In an ordinary checkout, the biggest number on the screen is often the total price. With an instalment plan, the amount due today can be much smaller than the amount the shopper agrees to spend overall. How a screen presents those amounts matters. A display that gives each payment date equal attention invites a different decision from one that puts the first payment in the largest type.",
+          "For payment companies, the checkout is a place to compete for the customer’s attention. For shoppers, it is a place where several decisions happen quickly. The rollout makes one of those decisions more visible. A person may now be choosing both how to send the payment and when the money will leave their account."
+        ],
+        "vocab": [
+          [
+            "instalment",
+            "/ɪnˈstɔːlmənt/",
+            "一期付款；分期款",
+            "The ticket can be paid for in two instalments."
+          ],
+          [
+            "checkout",
+            "/ˈtʃekaʊt/",
+            "结账页面；收银处",
+            "The discount appeared at checkout."
+          ],
+          [
+            "eligible",
+            "/ˈelɪdʒəbəl/",
+            "符合条件的",
+            "Eligible customers can apply for the service."
+          ],
+          [
+            "rollout",
+            "/ˈroʊlaʊt/",
+            "分阶段上线",
+            "The rollout begins with a small group of users."
+          ],
+          [
+            "interest-free",
+            "/ˈɪntrəst friː/",
+            "免息的",
+            "The shop advertised an interest-free plan."
+          ],
+          [
+            "due",
+            "/duː/",
+            "到期应付的",
+            "The final payment is due in June."
+          ]
+        ],
+        "question": "What should a checkout screen show first when it offers a payment plan?",
+        "thoughts": [
+          "The full amount should be most prominent so shoppers can compare prices quickly.",
+          "The payment dates should be easy to find because timing is what makes the plan different."
+        ]
+      },
+      {
+        "id": "2026-12-13-amazon-volunteer-brigade",
+        "category": "Community",
+        "region": "Brazil",
+        "date": "2026-12-12",
+        "source": "The Guardian",
+        "sourceUrl": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+        "title": "The neighbours who help protect a stretch of the Amazon",
+        "dek": "In Brazil’s Pará state, a volunteer brigade works alongside public firefighters and helps nearby communities form their own teams.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "《卫报》12月12日报道，巴西亚马孙地区帕拉州的 Alter do Chão 自2019年起设有志愿消防队。队伍目前有21名核心志愿者，与政府消防员及护林员协作，还参与帮助其他沿河社区和原住民社区培训消防队。",
+        "b1": [
+          "A teacher, a cook and a petrol station worker all have a second role near Alter do Chão in northern Brazil. They are part of a volunteer team that helps protect a stretch of the Amazon rainforest from fire. The team began in 2019. The Guardian reported on December 12 that it now has a core group of 21 volunteers.",
+          "These neighbours work alongside government firefighters and forest rangers. They also help public agencies train teams in other communities along the lower Tapajós River. In the past couple of years, local Indigenous and riverside communities have formed 12 new teams in the area, according to the report.",
+          "Much of the work happens between fires. The Alter do Chão team talks with people about how to lower the risk of a fire spreading. Some people live far from the nearest public service, so having someone nearby who knows the community can make a difference. The volunteers bring something valuable to the work simply by knowing the places they are trying to protect."
+        ],
+        "b2": [
+          "A report from Brazil’s Pará state follows a volunteer brigade that has become part of the public response to forest fires. The group, based near Alter do Chão, was formed in 2019 and has 21 core volunteers. Its members include people who normally earn their living in schools, kitchens and local businesses. They work alongside public firefighters and forest rangers.",
+          "The group’s role extends beyond the fires closest to home. It collaborates with federal agencies to train other brigades in the lower Tapajós region. The Guardian reported that Indigenous and riverine communities there had formed 12 new brigades over the past couple of years. Local teams can be closer to a fire when it breaks out, while government agencies can bring resources from farther away.",
+          "Prevention also involves public services that can seem unrelated to firefighting. Where rubbish collection is unavailable, some residents burn their waste, creating a risk that flames spread. Conversations along the river can help people understand the risks. Reliable services and long-term funding can also help give them different choices in the first place."
+        ],
+        "vocab": [
+          [
+            "brigade",
+            "/brɪˈɡeɪd/",
+            "队；消防队",
+            "A volunteer brigade helped during the dry season."
+          ],
+          [
+            "ranger",
+            "/ˈreɪndʒər/",
+            "护林员；公园管理员",
+            "A ranger checked the paths after the storm."
+          ],
+          [
+            "riverine",
+            "/ˈrɪvəraɪn/",
+            "河边的；沿河的",
+            "Boats connect several riverine communities."
+          ],
+          [
+            "indigenous",
+            "/ɪnˈdɪdʒənəs/",
+            "原住民的；本土的",
+            "Indigenous groups shared their knowledge of the forest."
+          ],
+          [
+            "break out",
+            "/breɪk aʊt/",
+            "突然发生；爆发",
+            "A fire broke out during the dry season."
+          ],
+          [
+            "prevention",
+            "/prɪˈvenʃən/",
+            "预防",
+            "Fire prevention is part of the team’s work."
+          ]
+        ],
+        "question": "How should public agencies support volunteer teams in remote areas?",
+        "thoughts": [
+          "They could put more money into equipment and training for local teams.",
+          "They could expand public services and paid crews so volunteers have reliable backup."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "stories": [
       {
