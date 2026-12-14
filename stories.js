@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-14",
+    "stories": [
+      {
+        "id": "2026-12-14-canada-paul-martin",
+        "category": "Politics",
+        "region": "Canada",
+        "date": "2026-12-13",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/americas/former-canadian-prime-minister-paul-martin-dies-2026-12-13/",
+        "title": "Canada remembers Paul Martin, from finance minister to prime minister",
+        "dek": "The former prime minister died at 88. His career included major spending cuts, the creation of the G20 and the passage of Canada’s same-sex marriage law.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "加拿大政府12月13日宣布，第21任总理保罗·马丁去世，享年88岁。总理马克·卡尼的声明未注明去世日期或死因。马丁曾长期担任财政部长，参与推动成立二十国集团，并在2003至2006年间担任总理。",
+        "b1": [
+          "Canada’s government announced on December 13 that former prime minister Paul Martin had died at the age of 88. Mark Carney, Canada’s current prime minister, issued a statement mourning him. The statement did not give the date or cause of his death.",
+          "Before becoming prime minister, Martin spent nearly a decade as finance minister. He supported large spending cuts that helped reduce the gap between what Canada’s federal government spent and what it took in. He also helped set up the Group of 20 in 1999. It gave major economies a place to talk about financial problems that could spread from one country to another.",
+          "Martin became prime minister in December 2003. After an election in 2004, his party lost its majority in parliament, so he needed support from other parties to govern. In 2005, Canada passed a law allowing same-sex couples to marry. His Liberal Party lost the next election in January 2006. The financial changes and the marriage law came from different stages of the same career."
+        ],
+        "b2": [
+          "Paul Martin’s political career can be read through the different tasks he faced as finance minister and prime minister. Canada announced his death at 88 on December 13. The announcement came just before leaders were due to gather for a summit of the Group of 20, a forum Martin helped establish in 1999 after a series of financial crises in emerging economies.",
+          "At home, Martin became finance minister in 1993 and pursued deep federal spending cuts that helped narrow Canada’s deficit. When he took over as prime minister in 2003, he soon faced a scandal over government funding that dated back to his predecessor’s time in office. He ordered an inquiry. The Liberals lost their parliamentary majority in the 2004 election, limiting his government’s ability to act on its own.",
+          "His period in office also saw Parliament pass a law allowing same-sex marriage in 2005. The Liberals lost power the following year. A long career in finance can leave a different public memory from a short time leading the government, and both periods matter to how Canadians remember Martin."
+        ],
+        "vocab": [
+          [
+            "mourn",
+            "/mɔːrn/",
+            "哀悼",
+            "The city gathered to mourn its former mayor."
+          ],
+          [
+            "deficit",
+            "/ˈdefɪsɪt/",
+            "赤字",
+            "Lower spending helped reduce the budget deficit."
+          ],
+          [
+            "forum",
+            "/ˈfɔːrəm/",
+            "论坛；交流平台",
+            "The meeting gave teachers a forum to share ideas."
+          ],
+          [
+            "predecessor",
+            "/ˈpredəsesər/",
+            "前任",
+            "The new director continued a project started by her predecessor."
+          ],
+          [
+            "inquiry",
+            "/ɪnˈkwaɪri/",
+            "正式调查",
+            "The government ordered an inquiry into the spending."
+          ],
+          [
+            "majority",
+            "/məˈdʒɔːrəti/",
+            "多数；过半数",
+            "No party won a majority in parliament."
+          ]
+        ],
+        "question": "What should matter most when people look back on a political leader’s career?",
+        "thoughts": [
+          "Long-term changes that affect people’s lives should carry the most weight.",
+          "How the leader responds to mistakes and crises should matter just as much."
+        ]
+      },
+      {
+        "id": "2026-12-14-congo-camp-health-post",
+        "category": "Society",
+        "region": "Democratic Republic of the Congo",
+        "date": "2026-12-13",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/africa/armed-clashes-disrupt-msf-operations-congo-displacement-camp-2026-12-13/",
+        "title": "When fighting cuts off medical care in a Congo displacement camp",
+        "dek": "Doctors Without Borders says damage to a health post and blocked patient transfers have made care harder to reach in Plaine Savo.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "无国界医生12月13日通报，刚果民主共和国伊图里省的武装冲突于12月11日波及 Plaine Savo 流离失所者营地的医疗站。药房和接种室受损。该组织称，冲突期间两名患者因无法转院而死亡。",
+        "b1": [
+          "About 76,000 people live in Plaine Savo, a camp in the northeastern Democratic Republic of the Congo. Many came there after armed violence forced them to leave their homes. Doctors Without Borders runs a small health centre inside the camp. On December 13, the organisation said that fighting on Friday had reached the grounds of the centre.",
+          "The fighting damaged the pharmacy and a room used for vaccinations. Patients and staff had to leave. The organisation said that during several days of fighting, it could not transfer patients to other medical facilities. Two injured patients died after they were unable to reach the care they needed.",
+          "The centre is one part of a larger system. It can provide basic care close to where people live. Some patients also need transport to a hospital, and teams need to be able to get supplies and clean water into the camp. If travel becomes too dangerous, even a clinic with trained staff cannot meet every need on its own."
+        ],
+        "b2": [
+          "Doctors Without Borders reported on December 13 that fighting had reached the grounds of its health post in Plaine Savo two days earlier. The displacement camp, in Ituri province in the Democratic Republic of the Congo, is home to about 76,000 displaced people. Damage to the pharmacy and vaccination room forced staff and patients to flee, the organisation said.",
+          "The report illustrates the importance of a medical referral: a patient who needs treatment beyond what a small facility can provide must be able to reach one that can. The organisation said it was unable to arrange those transfers during several days of fighting, and that two injured patients died after they could not be moved to suitable facilities.",
+          "Health care in the camp relies on movement in both directions. Staff, supplies and safe drinking water need to reach the site, while some seriously ill or injured people need a way out for treatment. The organisation called for safe humanitarian access. Protecting the health post and allowing medical teams and patients to travel are connected parts of keeping care available."
+        ],
+        "vocab": [
+          [
+            "displacement",
+            "/dɪsˈpleɪsmənt/",
+            "流离失所；被迫迁移",
+            "Flooding caused the displacement of several families."
+          ],
+          [
+            "facility",
+            "/fəˈsɪləti/",
+            "设施；机构",
+            "The new facility provides care for children."
+          ],
+          [
+            "pharmacy",
+            "/ˈfɑːrməsi/",
+            "药房",
+            "She picked up the medicine at the pharmacy."
+          ],
+          [
+            "transfer",
+            "/trænsˈfɜːr/",
+            "转送；转院",
+            "The doctor arranged to transfer the patient to a larger hospital."
+          ],
+          [
+            "referral",
+            "/rɪˈfɜːrəl/",
+            "转诊",
+            "The clinic arranged a referral to a specialist."
+          ],
+          [
+            "humanitarian",
+            "/hjuːˌmænəˈteriən/",
+            "人道主义的",
+            "The storm slowed the delivery of humanitarian aid."
+          ]
+        ],
+        "question": "If a camp has limited resources, what should it prioritise to make health care more reliable?",
+        "thoughts": [
+          "A better-equipped local clinic could help more people receive care close to home.",
+          "Reliable patient transport could make a bigger difference when people need urgent specialist care."
+        ]
+      },
+      {
+        "id": "2026-12-14-croydon-indoor-marathon",
+        "category": "Everyday Life",
+        "region": "United Kingdom",
+        "date": "2026-12-13",
+        "source": "The Independent",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/ikea-london-marathon-croydon-b3101772.html",
+        "title": "A London IKEA turns its aisles into a marathon course",
+        "dek": "An indoor race in Croydon was designed around 34 laps, with medals for finishers to assemble themselves.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "据《独立报》12月13日赛前报道，伦敦克罗伊登的宜家门店定于当晚举办室内马拉松，赛道绕店内34圈，总长约42.2公里。部分报名费将捐给住房慈善机构 Shelter。报道未公布完赛人数。",
+        "b1": [
+          "A trip through a large furniture shop can feel like a long walk. In Croydon, in south London, race organisers turned that idea into a full marathon. They scheduled the event for the evening of December 13, inside an IKEA store. The route was designed to cover about 42 kilometres in 34 laps.",
+          "Instead of running past houses and parks, runners would pass displays of sofas, beds and lights. They would then go through the warehouse and past the checkouts before starting another lap. The organisers limited entries to 120 people. Some of the entry money was set aside for Shelter, a charity that helps people facing homelessness.",
+          "The plans gave runners another small job after crossing the finish line. Their medals would come in pieces for them to put together, like some of the shop’s furniture. The store was still going to be a shop again the next day, so the race also had to leave enough time for staff to get it ready for customers."
+        ],
+        "b2": [
+          "An IKEA branch in Croydon was scheduled to host a marathon on December 13. Sussex Trail Events drew up a course entirely inside the building. Its 34 laps would follow much of the route a shopper normally takes, moving through furnished rooms, down towards the warehouse and past the tills. Part of the entry fee would go to the housing charity Shelter.",
+          "Moving a long-distance race indoors creates a different set of design problems. The organisers had to make room around furniture, count each runner’s laps with electronic timing and restrict overtaking in the kitchenware area. They also had to plan around the store’s return to normal business the next morning.",
+          "The oddest design decision awaited finishers: a medal they would assemble themselves. It was a reference to the store, but it also gave the race a detail participants could talk about afterwards. The event shows how familiar spaces shape an experience. A corner that slows down a shopper can give runners a reason to adjust their pace, while a series of rooms can break a long lap into recognisable stages."
+        ],
+        "vocab": [
+          [
+            "aisle",
+            "/aɪl/",
+            "过道；货架间通道",
+            "The runner turned at the end of the aisle."
+          ],
+          [
+            "lap",
+            "/læp/",
+            "一圈",
+            "We ran one more lap before going home."
+          ],
+          [
+            "till",
+            "/tɪl/",
+            "收银机；收银处",
+            "She paid for her groceries at the till."
+          ],
+          [
+            "overtake",
+            "/ˌoʊvərˈteɪk/",
+            "超过；超越",
+            "He waited for a wider path before trying to overtake."
+          ],
+          [
+            "assemble",
+            "/əˈsembəl/",
+            "组装",
+            "It took an hour to assemble the desk."
+          ],
+          [
+            "entry fee",
+            "/ˈentri fiː/",
+            "报名费；入场费",
+            "Part of the entry fee went to a local charity."
+          ]
+        ],
+        "question": "What makes an unusual venue a good choice for a community event?",
+        "thoughts": [
+          "People may join because they are curious to see a familiar place used differently.",
+          "A good venue still needs enough room, clear signs and a plan for everyone who uses it."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "stories": [
       {
