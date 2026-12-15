@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-15",
+    "stories": [
+      {
+        "id": "2026-12-15-france-greens-melenchon",
+        "category": "Politics",
+        "region": "France",
+        "date": "2026-12-13",
+        "source": "Euronews",
+        "sourceUrl": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race",
+        "title": "France’s Greens choose to back Mélenchon for president",
+        "dek": "Around 67% of votes cast by Green Party members backed a deal with France Unbowed ahead of the 2027 election.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "12月13日，法国绿党公布党内投票结果，约67%的投票支持与「不屈法国」达成协议，在2027年总统选举中支持让-吕克·梅朗雄。绿党领导人玛丽娜·通德利耶退出总统竞选，两党还计划在随后的国民议会选举中合作。",
+        "b1": [
+          "France’s Green Party has decided to support Jean-Luc Mélenchon in the country’s 2027 presidential election. The party announced the result of its own vote on December 13. Around 67 percent of the votes cast by Green members supported a deal with Mélenchon’s party, France Unbowed. Green leader Marine Tondelier said she would end her own run for president.",
+          "In France, more than one round of voting may be needed to choose a president. If nobody wins more than half the vote in the first round, the two leading candidates go through to a second round. That makes the first round important even for parties that believe they would be unlikely to win it on their own. Working together may help their preferred candidate reach the next stage.",
+          "The deal also covers the parliamentary elections that follow the presidential race. The Greens will be able to put forward candidates in 95 districts under the agreement. Party members have settled how they will campaign together. Voters across France will make their own choices in 2027."
+        ],
+        "b2": [
+          "An internal Green Party vote has changed the line-up for France’s 2027 presidential race. Around 67 percent of votes cast backed an alliance with France Unbowed, the party of Jean-Luc Mélenchon. Marine Tondelier, the Greens’ leader, announced she would withdraw her candidacy. Supporting a shared candidate gives the two parties a way to limit competition for voters who might consider either of them.",
+          "The wider bargain concerns the parliamentary election as well. It gives the Greens the right to field candidates in 95 constituencies and provides for Green ministers in a potential France Unbowed government. These terms matter because the two parties have different interests. Mélenchon can seek support beyond his own organisation, while the Greens can pursue a presence in parliament and a possible role in government.",
+          "An endorsement also has limits. Green members chose whom the party would support, but people who normally vote Green can still choose another candidate. How they respond will depend partly on whether the joint campaign gives them a reason to feel represented."
+        ],
+        "vocab": [
+          [
+            "endorsement",
+            "/ɪnˈdɔːrsmənt/",
+            "公开支持；背书",
+            "The candidate welcomed an endorsement from the union."
+          ],
+          [
+            "withdraw",
+            "/wɪðˈdrɔː/",
+            "退出；撤回",
+            "She decided to withdraw from the race."
+          ],
+          [
+            "runoff",
+            "/ˈrʌnˌɔːf/",
+            "决选；第二轮投票",
+            "The two leading candidates advanced to the runoff."
+          ],
+          [
+            "constituency",
+            "/kənˈstɪtʃuənsi/",
+            "选区",
+            "The candidate visited towns across the constituency."
+          ],
+          [
+            "field",
+            "/fiːld/",
+            "推出（候选人）；派出",
+            "The party plans to field candidates in several cities."
+          ],
+          [
+            "bargain",
+            "/ˈbɑːrɡən/",
+            "协议；交易",
+            "The parties struck a bargain after weeks of talks."
+          ]
+        ],
+        "question": "When should a smaller political party support another party’s candidate?",
+        "thoughts": [
+          "An alliance can be useful when the parties share goals and agree on how to pursue them.",
+          "Running independently can give voters a clearer choice and help the party stay visible."
+        ]
+      },
+      {
+        "id": "2026-12-15-somali-airlines-return",
+        "category": "Everyday Life",
+        "region": "Somalia",
+        "date": "2026-12-13",
+        "source": "Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies",
+        "title": "Somali Airlines returns after 35 years",
+        "dek": "A ceremony in Mogadishu marked the national carrier’s return. Officials see a chance to improve travel links with the region and with Somalis abroad.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "索马里国家航空公司于12月13日在首都摩加迪沙举行复航仪式，距1991年停飞已有35年。三架飞机在仪式当天抵达机场，官员称初期将运营两架飞机，并计划开通区域航线。",
+        "b1": [
+          "Somali Airlines stopped flying in 1991, when Somalia’s central government collapsed. On December 13, the national airline marked its return. Three of its aircraft landed in Mogadishu, the capital, and President Hassan Sheikh Mohamud boarded one of them during a ceremony. Officials said the airline would start out using two aircraft.",
+          "The president told people at the ceremony that he had travelled with Somali Airlines when he left the country to study in 1986. He also used it when he came home after his studies. Many of the young workers at the ceremony were born after the airline stopped flying, according to Somalia’s state news agency.",
+          "Other airlines have continued to connect Somalia with places at home and abroad. The returning airline will have to earn a place alongside them. Officials hope it can make travel easier for Somalis who live abroad and want to stay connected to the country. For passengers, the return will matter most if it gives them flights they can use and rely on."
+        ],
+        "b2": [
+          "The return of Somali Airlines puts a familiar name back into a market that has changed considerably since 1991. Its relaunch was marked on December 13 by the arrival of three aircraft in Mogadishu. Officials said two aircraft would be used initially. President Hassan Sheikh Mohamud said the carrier would serve routes across the region, while Deputy Prime Minister Salah Jama pointed to the value of stronger links with Somalis overseas.",
+          "Private Somali operators and foreign airlines have maintained air links during the national carrier’s absence. That history matters because the new operation will have to attract travellers who already have some choices. Aviation analyst Alex Macheras told Al Jazeera that demand from the diaspora and limited ground transport create opportunities, while urging the airline to focus initially on domestic and regional services.",
+          "The relaunch brought together workers whose parents may remember the old carrier and passengers who will judge the new service on its own record. A nationally recognisable name can prompt people to give it a try. Regular service will determine whether they keep coming back."
+        ],
+        "vocab": [
+          [
+            "carrier",
+            "/ˈkæriər/",
+            "航空公司；承运人",
+            "The carrier added a weekly flight to the capital."
+          ],
+          [
+            "relaunch",
+            "/ˈriːlɔːntʃ/",
+            "重新启动；恢复运营",
+            "The relaunch brought a familiar service back to the city."
+          ],
+          [
+            "initially",
+            "/ɪˈnɪʃəli/",
+            "起初；初期",
+            "The new service will initially run twice a week."
+          ],
+          [
+            "domestic",
+            "/dəˈmestɪk/",
+            "国内的",
+            "The smaller airport mainly serves domestic flights."
+          ],
+          [
+            "diaspora",
+            "/daɪˈæspərə/",
+            "散居海外的人群；侨民群体",
+            "The festival drew visitors from the Somali diaspora."
+          ],
+          [
+            "rely on",
+            "/rɪˈlaɪ ɑːn/",
+            "依靠；信赖",
+            "Many residents rely on the bus to get to work."
+          ]
+        ],
+        "question": "What should a returning airline prioritise when it starts with only a few aircraft?",
+        "thoughts": [
+          "It could focus on dependable routes that people already need.",
+          "It could try a regional route that gives families and businesses a new connection."
+        ]
+      },
+      {
+        "id": "2026-12-15-disney-tiktok-creators",
+        "category": "Technology & Culture",
+        "region": "United States / Global",
+        "date": "2026-12-14",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/technology/disney-tiktok-bring-short-form-creator-videos-disney-streaming-service-2026-12-14/",
+        "title": "Disney+ will bring selected TikTok fan videos into its app",
+        "dek": "Disney and TikTok announced plans to start with creator clips inspired by Marvel’s Avengers: Doomsday later this week.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "迪士尼和 TikTok 于12月14日宣布，计划在当周晚些时候把部分入选创作者的短视频放进 Disney+ 手机端的 Verts 栏目。这些视频也会出现在 TikTok，首批围绕漫威电影《复仇者联盟：末日之战》。",
+        "b1": [
+          "People often talk about a new film by making short videos about it. Disney and TikTok announced on December 14 that some of those fan videos will soon appear inside the Disney+ mobile app. The companies plan to start later in the week with clips inspired by Avengers: Doomsday, a Marvel film due in cinemas on December 18.",
+          "Selected clips from eligible creators will appear on TikTok and in Verts, a part of the Disney+ phone app for short videos. Disney says the selection will change regularly. The companies also plan to invite some creators to a programme that offers access to events and resources to help them develop their work.",
+          "A fan who makes a short video usually wants people to see it and talk about it. Putting a clip in two apps gives it more than one place to find viewers. The companies will still decide which clips are featured. For people opening Disney+, the change means that a few minutes of fan-made material may become part of a visit to a film and television app."
+        ],
+        "b2": [
+          "Disney and TikTok announced a collaboration on December 14 that brings fan-made clips into a subscription streaming app. Starting later in the week, selected videos from eligible creators are due to appear both on TikTok and in Verts, the short-video section of the Disney+ mobile app. The first selection will tie in with Avengers: Doomsday ahead of its December 18 cinema release.",
+          "The arrangement lets a creator’s clip reach two groups of viewers. Someone on TikTok may see it while browsing a feed. Someone on Disney+ may find it while looking for something connected to the film. Disney said the selection would be refreshed regularly. The companies will also jointly run a programme for invited creators, offering opportunities such as events and career development resources.",
+          "Selection gives the companies a say in which fan voices viewers encounter. A creator may value the chance to reach another audience, while an audience may care about how much room there is for opinions or styles that an official film campaign would rarely feature. The launch offers a concrete way to see how those interests come together."
+        ],
+        "vocab": [
+          [
+            "collaboration",
+            "/kəˌlæbəˈreɪʃən/",
+            "合作",
+            "The two studios began a collaboration on a short film."
+          ],
+          [
+            "clip",
+            "/klɪp/",
+            "短视频；片段",
+            "She posted a short clip about the film."
+          ],
+          [
+            "eligible",
+            "/ˈelɪdʒəbəl/",
+            "符合资格的",
+            "Only eligible creators can submit a video."
+          ],
+          [
+            "tie in with",
+            "/taɪ ɪn wɪð/",
+            "与……配合；与……关联",
+            "The exhibit ties in with a new documentary."
+          ],
+          [
+            "refresh",
+            "/rɪˈfreʃ/",
+            "更新；换新",
+            "The editor refreshes the selection every Friday."
+          ],
+          [
+            "feature",
+            "/ˈfiːtʃər/",
+            "重点展示；收录",
+            "The app will feature videos by local artists."
+          ]
+        ],
+        "question": "How should a streaming service choose which fan videos to show?",
+        "thoughts": [
+          "It could pick clips that help viewers discover a film and understand its themes.",
+          "It could include a wider range of voices, even when their takes are less promotional."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "stories": [
       {
