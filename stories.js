@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-16",
+    "stories": [
+      {
+        "id": "2026-12-16-openai-regulator",
+        "category": "Technology & Policy",
+        "region": "United States",
+        "date": "2026-12-15",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a",
+        "title": "OpenAI’s leaders propose a US agency for AI safety",
+        "dek": "Sam Altman and Greg Brockman are asking federal officials to consider a regulator for the most powerful AI systems.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "美联社12月15日报道，OpenAI 首席执行官萨姆·奥尔特曼和总裁格雷格·布罗克曼向美国政界提出设立联邦 AI 监管机构，并建议它与一个拟设立的国际机构合作。这是企业提出的方案，仍需政策制定者决定是否采纳。",
+        "b1": [
+          "On December 15, the Associated Press reported that two OpenAI leaders were putting forward a plan for a new US government agency. Sam Altman, the company’s chief executive, and Greg Brockman, its president, want the agency to oversee the most powerful artificial intelligence systems. They also want it to work with a similar international body.",
+          "The company’s proposal says safety checks should happen while powerful models are still being built. The agency could inspect the work or ask independent experts to do so. If a company failed an important safety check, the agency could require it to deal with the problem before going further. OpenAI was taking these ideas to Congress and the Trump administration.",
+          "One question is what a safety check would look like in practice. Officials would need to decide which systems to examine, what evidence to ask for and who should review it. The proposal puts those decisions on the table. The next steps depend on what lawmakers and government officials decide."
+        ],
+        "b2": [
+          "OpenAI’s proposal would give a new federal agency a role during the development of the most powerful AI models. CEO Sam Altman and President Greg Brockman were taking the idea to Washington on December 15, after Altman discussed it with officials on the sidelines of the G20 summit in Florida. The company also envisages a separate international body that could cooperate with the US regulator.",
+          "An OpenAI memo described inspections and safety checkpoints. Under the proposal, the agency or independent experts could inspect development, and the agency could require a developer to pause further work if it failed to meet a safety standard. That would move some regulatory decisions earlier, to a point when a project may still change substantially before anyone outside the company can use it.",
+          "That timing raises questions about how a regulator would distinguish serious risks from ordinary uncertainty during research. It would also need criteria that different developers could understand and apply. The company has proposed a structure, while public officials would decide how much authority to grant and how to use it."
+        ],
+        "vocab": [
+          [
+            "regulator",
+            "/ˈreɡjəleɪtər/",
+            "监管机构；监管者",
+            "The regulator asked the companies for more evidence."
+          ],
+          [
+            "oversee",
+            "/ˌoʊvərˈsiː/",
+            "监督；监管",
+            "An independent panel will oversee the review."
+          ],
+          [
+            "inspect",
+            "/ɪnˈspekt/",
+            "检查；审查",
+            "The agency can inspect the records."
+          ],
+          [
+            "checkpoint",
+            "/ˈtʃekpɔɪnt/",
+            "检查节点",
+            "The team set a safety checkpoint before the next test."
+          ],
+          [
+            "criterion",
+            "/kraɪˈtɪriən/",
+            "标准；准则",
+            "Cost was one criterion in choosing the design."
+          ],
+          [
+            "authority",
+            "/əˈθɔːrəti/",
+            "权限；职权",
+            "The committee has the authority to request documents."
+          ]
+        ],
+        "question": "At what point should an independent reviewer get involved in the development of powerful AI?",
+        "thoughts": [
+          "Early reviews give developers time to address problems before a release.",
+          "Later reviews can assess a more complete system and avoid judging features that may change."
+        ]
+      },
+      {
+        "id": "2026-12-16-argentina-november-prices",
+        "category": "Everyday Life",
+        "region": "Argentina",
+        "date": "2026-12-15",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/americas/argentina-monthly-inflation-slows-15-november-2026-12-15/",
+        "title": "What slower inflation means for shoppers in Argentina",
+        "dek": "November prices rose 1.5% from October and were 31.9% above a year earlier.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "阿根廷国家统计与人口普查局12月15日公布，11月消费价格环比上涨1.5%，低于10月的2.2%，同比上涨31.9%。通胀放缓说明总体价格涨得慢了一些，家庭的实际开支还取决于购买项目和收入变化。",
+        "b1": [
+          "Argentina’s national statistics agency published new price figures on December 15. It said that consumer prices rose by 1.5 percent in November compared with October. In October, prices had risen by 2.2 percent from the month before. The rise in November was slower, but prices still went up overall.",
+          "A second number compares prices with the same month one year earlier. On that basis, prices were 31.9 percent higher in November. The two figures answer different questions. One tells you how much prices changed in a month. The other helps you understand why a family might be paying much more than it did last November.",
+          "The figures describe a national average. A family that spends a large part of its income on rent, food or energy may see a different change in its own budget. Income matters too. Two families can face the same price increase and feel it differently if only one of them has had a pay rise."
+        ],
+        "b2": [
+          "Argentina’s latest inflation release gives households and policymakers two time frames for thinking about prices. The national statistics agency, INDEC, put November’s monthly increase at 1.5 percent, down from 2.2 percent in October. The year-on-year rate eased from 33.1 percent in October to 31.9 percent in November. Both measures show a slower pace of increase over their respective periods.",
+          "The consumer price index combines many categories into a single figure. Their movements can vary substantially. El País reported that the housing-related category rose 3.5 percent in November, with gas tariffs contributing to the increase. A household that spends a large share of its income on those services may therefore experience the month quite differently from the national average.",
+          "Price changes also interact with earnings. When income fails to keep pace with the goods and services people buy, their purchasing power can shrink even as the headline inflation rate comes down. Monthly data can show a change in direction quickly. Tracking income and actual bills over time can help explain what that change feels like."
+        ],
+        "vocab": [
+          [
+            "inflation",
+            "/ɪnˈfleɪʃən/",
+            "通货膨胀",
+            "Higher food prices contributed to inflation."
+          ],
+          [
+            "ease",
+            "/iːz/",
+            "缓和；放缓",
+            "The rate of price growth eased in November."
+          ],
+          [
+            "year-on-year",
+            "/ˌjɪr ɑːn ˈjɪr/",
+            "同比的；与上年同期相比的",
+            "The report showed a year-on-year rise in sales."
+          ],
+          [
+            "tariff",
+            "/ˈtærɪf/",
+            "费率；关税",
+            "The new gas tariff took effect in November."
+          ],
+          [
+            "purchasing power",
+            "/ˈpɜːrtʃəsɪŋ ˌpaʊər/",
+            "购买力",
+            "Rising prices can reduce a household’s purchasing power."
+          ],
+          [
+            "keep pace with",
+            "/kiːp peɪs wɪð/",
+            "跟上……的速度",
+            "Her wages kept pace with the cost of living."
+          ]
+        ],
+        "question": "Which figures would you use to explain how rising prices affect a household?",
+        "thoughts": [
+          "National inflation makes it easier to compare changes over time and across places.",
+          "The household’s own bills and income show more directly what it can still afford."
+        ]
+      },
+      {
+        "id": "2026-12-16-tokyo-digital-hokusai",
+        "category": "Culture",
+        "region": "Japan",
+        "date": "2026-12-15",
+        "source": "Tokyo Dispatch",
+        "sourceUrl": "https://tokyodispatch.com/events/digital-hokusai-freer-collection",
+        "title": "How Tokyo is showing Hokusai paintings held in Washington",
+        "dek": "A new exhibition uses scans, full-size reproductions and projections to share rarely seen works from the Smithsonian.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "东京 NTT 跨媒体传播中心的「Digital × 北斋」展于12月15日开始，持续至2027年3月28日。展品取材于美国史密森学会国立亚洲艺术博物馆的葛饰北斋藏品，东京展览以高清复制品和数字投影呈现作品。",
+        "b1": [
+          "An exhibition in Tokyo gives visitors a new way to see paintings by the Japanese artist Katsushika Hokusai. It began on December 15 at the NTT InterCommunication Center. The paintings used in the show belong to a collection at the Smithsonian’s National Museum of Asian Art in Washington. The exhibition brings digital versions of those works to Japan.",
+          "Some of the paintings were made on folding screens. A screen can stand across part of a room, and a painting can continue from one panel to the next. The Tokyo show includes full-size copies of some screens. It also uses projections to show details at a larger scale. Visitors can zoom in on images of all six works.",
+          "The show runs through March 28, 2027. Try imagining the same painting on a phone and on a screen as wide as a room. On the phone, you might look closely at a single object. At full size, you might first notice how that object fits into the rest of the scene."
+        ],
+        "b2": [
+          "Tokyo’s Digital × Hokusai exhibition tackles a practical problem. The Smithsonian’s National Museum of Asian Art holds a collection of Hokusai paintings donated by Charles Lang Freer, whose terms restrict where the original works can be exhibited. The show, which began on December 15, draws on high-resolution images made in Washington to present six of those works in Japan.",
+          "The works include paintings on folding screens as well as the hanging scroll Breaking Waves. The organisers use different formats to make different qualities visible. Full-size reproductions show the breadth of a folding screen. A digital viewer allows visitors to enlarge small details. In a separate space, projections fill several surfaces, including the floor, to draw viewers into parts of the paintings.",
+          "These formats can influence how people read an image. A full-size copy can convey scale, while a projected sequence can direct attention in ways that a fixed painting leaves to the viewer. By putting several approaches in the same exhibition, the organisers give visitors a chance to notice what each one adds to the experience."
+        ],
+        "vocab": [
+          [
+            "folding screen",
+            "/ˈfoʊldɪŋ skriːn/",
+            "折叠屏风",
+            "A painted folding screen divided the room."
+          ],
+          [
+            "panel",
+            "/ˈpænəl/",
+            "屏风的一扇；嵌板",
+            "A bird appears on the last panel."
+          ],
+          [
+            "reproduction",
+            "/ˌriːprəˈdʌkʃən/",
+            "复制品",
+            "The gallery displayed a full-size reproduction."
+          ],
+          [
+            "projection",
+            "/prəˈdʒekʃən/",
+            "投影",
+            "A projection covered the wall and floor."
+          ],
+          [
+            "enlarge",
+            "/ɪnˈlɑːrdʒ/",
+            "放大",
+            "You can enlarge the image to examine the brushwork."
+          ],
+          [
+            "convey",
+            "/kənˈveɪ/",
+            "传达；表现",
+            "The long shot conveys the scale of the building."
+          ]
+        ],
+        "question": "What would you most want a digital exhibition to preserve about an original painting?",
+        "thoughts": [
+          "I would prioritise its scale, colour and texture so I can study how it was made.",
+          "I would welcome new ways to explore details that are hard to see when standing in a gallery."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "stories": [
       {
