@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-17",
+    "stories": [
+      {
+        "id": "2026-12-17-philippines-impeachment-vote",
+        "category": "Politics",
+        "region": "Philippines",
+        "date": "2026-12-16",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/asia-pacific/philippine-vp-duterte-believes-she-has-proved-her-innocence-ahead-impeachment-2026-12-16/",
+        "title": "Philippine senators prepare to vote in Sara Duterte’s impeachment trial",
+        "dek": "Both sides made their closing arguments on December 16. The Senate vote was scheduled for the next day.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "菲律宾副总统萨拉·杜特尔特弹劾案的控辩双方于12月16日作最后陈述。参议院原定于当地时间12月17日下午1点开始投票，并在投票前确认定罪所需的票数。控方指控涉及财产申报与来源不明的财富，杜特尔特否认指控。",
+        "b1": [
+          "On December 16, lawmakers in the Philippines heard the last arguments in the impeachment trial of Vice President Sara Duterte. The prosecution said she had failed to explain some of her wealth and had left assets out of her official records. Duterte denies the claims. Her lawyer said the evidence did not prove that she had committed an offence that justified removing her from office.",
+          "The senators are acting as judges in this trial. Their vote was scheduled to begin at 1 p.m. local time on December 17. Before voting, the Senate was due to confirm exactly how many votes were needed to find Duterte guilty. Each senator would then give a decision and could explain it.",
+          "The vote matters for the next presidential election in 2028. If the Senate convicts Duterte, she would lose her current job and could be barred from holding public office. If senators acquit her, she can continue as vice president. At the time of the December 16 report, both outcomes were still possible."
+        ],
+        "b2": [
+          "The Philippine Senate is preparing to decide the impeachment case against Vice President Sara Duterte after hearing closing arguments on December 16. The prosecutors allege discrepancies between financial records and Duterte’s declarations of assets. Her defence says the documents presented in the trial fail to establish the claims. Duterte has denied wrongdoing and described the case as politically motivated.",
+          "Under the procedure reported by Reuters, conviction requires a two-thirds majority. The impeachment court was scheduled to confirm the number of senators who count towards that threshold before the December 17 vote. Reuters calculated that if the total were 20 eligible senators, 14 votes would be needed. The conditional number matters because the vote can turn on who is counted as well as how each senator votes.",
+          "The verdict could affect the 2028 presidential race. A conviction would remove Duterte from the vice presidency and could disqualify her from future public office. Each senator is expected to state a decision publicly. Their explanations may help voters see how they weighed the evidence and the responsibility that comes with deciding an impeachment case."
+        ],
+        "vocab": [
+          [
+            "impeachment",
+            "/ɪmˈpiːtʃmənt/",
+            "弹劾",
+            "The Senate heard evidence in the impeachment trial."
+          ],
+          [
+            "allege",
+            "/əˈledʒ/",
+            "指称；指控",
+            "The lawyers allege that several records are incomplete."
+          ],
+          [
+            "asset",
+            "/ˈæset/",
+            "资产",
+            "The form asks officials to declare their assets."
+          ],
+          [
+            "threshold",
+            "/ˈθreʃhoʊld/",
+            "门槛；所需最低数值",
+            "The motion fell short of the required threshold."
+          ],
+          [
+            "acquit",
+            "/əˈkwɪt/",
+            "宣告无罪",
+            "The jury voted to acquit the defendant."
+          ],
+          [
+            "disqualify",
+            "/dɪsˈkwɑːlɪfaɪ/",
+            "取消资格",
+            "The ruling could disqualify him from holding office."
+          ]
+        ],
+        "question": "What can make an impeachment vote more understandable to the public?",
+        "thoughts": [
+          "Each senator could explain which evidence shaped their vote.",
+          "The court could publish a clear explanation of the procedure and the voting threshold before the vote."
+        ]
+      },
+      {
+        "id": "2026-12-17-infosys-office-hours",
+        "category": "Technology & Work",
+        "region": "India",
+        "date": "2026-12-16",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/business/world-at-work/indias-infosys-tightens-return-to-office-mandate-raises-minimum-hours-memo-shows-2026-12-16/",
+        "title": "Infosys changes what counts as a day in the office",
+        "dek": "From January 1, 2027, employees covered by the rule will need to spend at least six hours on site for the day to count.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "路透社12月16日根据一份内部通知报道，印度软件服务公司 Infosys 将从2027年1月1日起，把计为现场出勤的单日最低办公时间从3.5小时提高到6小时。通知重申了每月在指定办公地点工作10天的要求，但未列明新规适用的员工职级。",
+        "b1": [
+          "An office day will soon mean something different for employees covered by a rule at Infosys. Reuters reported on December 16 that the Indian software company wants workers to spend at least six hours in the office for a day to count towards attendance. Under the earlier rule, three and a half hours was enough. The new minimum is due to start on January 1, 2027.",
+          "An internal message also repeated the existing requirement to work at a set office location on 10 days each month. The message did not say which levels of staff would be covered by the new rule. It said the company wanted employees to work more closely together and build their skills.",
+          "A longer office visit can affect how someone plans the rest of the day, especially if they travel a long way to work. At the same time, if colleagues are in the same place for longer, they may find it easier to set aside time to talk through a problem or help someone who has just joined."
+        ],
+        "b2": [
+          "Infosys is raising the amount of time an employee must spend at the office for the visit to count as a day of attendance. An internal memo reviewed by Reuters set the minimum at six hours from January 1, 2027, up from three and a half. It also restated an existing requirement of 10 days per month at a designated work location. The memo did not identify the employee grades covered by the change.",
+          "The company cited collaboration and skill development as goals. A minimum number of hours gives managers a simple way to record attendance. The benefit to a team may depend on how those hours overlap. For example, a new graduate and an experienced colleague need time together if the aim is to provide guidance on a task.",
+          "The policy can also take time away from other parts of the day when staff travel far to the office. Teams could judge its effects by looking at the support new colleagues receive and how easily people can plan shared work, alongside the hours recorded."
+        ],
+        "vocab": [
+          [
+            "attendance",
+            "/əˈtendəns/",
+            "出勤",
+            "The company keeps a record of office attendance."
+          ],
+          [
+            "minimum",
+            "/ˈmɪnɪməm/",
+            "最低限度",
+            "The course requires a minimum of six hours a week."
+          ],
+          [
+            "memo",
+            "/ˈmemoʊ/",
+            "内部通知；备忘录",
+            "Staff received a memo about the new policy."
+          ],
+          [
+            "designated",
+            "/ˈdezɪɡneɪtɪd/",
+            "指定的",
+            "Please meet at the designated entrance."
+          ],
+          [
+            "overlap",
+            "/ˌoʊvərˈlæp/",
+            "重叠",
+            "Our working hours overlap on Tuesdays."
+          ],
+          [
+            "set aside",
+            "/set əˈsaɪd/",
+            "留出；拨出",
+            "We set aside an hour to train new staff."
+          ]
+        ],
+        "question": "How can a company help new employees learn while giving teams flexibility about where to work?",
+        "thoughts": [
+          "Shared office days can make it easier for new staff to get help as questions come up.",
+          "Regular video sessions and a named mentor could offer support without requiring a long commute every week."
+        ]
+      },
+      {
+        "id": "2026-12-17-kyiv-photo-stories",
+        "category": "Culture & Society",
+        "region": "Ukraine",
+        "date": "2026-12-16",
+        "source": "World Health Organization",
+        "sourceUrl": "https://www.who.int/europe/news/item/16-12-2026-who-photo-exhibition-on-rehabilitation-and-inclusion-opens-in-kyiv",
+        "title": "A photo exhibition brings stories of disability into Kyiv’s daily commute",
+        "dek": "A metro station and the Kyiv Funicular are displaying photographs and stories from 15 people.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "世卫组织12月16日在基辅金门地铁站和基辅缆索铁路站推出摄影展《Steps That Speak》。展览讲述15位经历疾病或受伤后的生活故事，涉及康复、工作、出行和无障碍环境，展期至2027年1月3日。",
+        "b1": [
+          "People passing through two transport stations in Kyiv can now stop and read a set of stories told through photographs. The World Health Organization opened the exhibition on December 16 at Zoloti Vorota metro station and the Kyiv Funicular. It shares the experiences of 15 people as they go back to work, travel or make new plans after an illness or injury.",
+          "One person in the exhibition is Andrii Shcherbatskyi. He had a serious road accident and later began using a wheelchair. Getting a driving licence took him more than 10 years, he told the WHO. Today he drives, travels and likes to fish. He also teaches other people with disabilities skills they can use in daily life.",
+          "The exhibition runs until January 3, 2027. A station is a place most people use to get somewhere else. Having the photographs there means someone can come across a story while doing something as ordinary as taking the metro home."
+        ],
+        "b2": [
+          "Kyiv’s Steps That Speak exhibition uses public transport spaces to make stories of rehabilitation part of people’s daily routines. The World Health Organization opened it on December 16 at Zoloti Vorota metro station and the Kyiv Funicular. The display, which runs through January 3, includes 15 personal stories and marks the anniversary of Ukraine’s ratification of the UN Convention on the Rights of Persons with Disabilities.",
+          "One of the people featured, Andrii Shcherbatskyi, spent nine months in intensive care after a road accident. He eventually secured a driving licence and now helps others develop independent living skills. His experience shows how a practical milestone, such as being able to make a trip on your own terms, can take years and involve support from other people.",
+          "The choice of venue also gives the exhibition a connection to the subject. A station is where passengers encounter the practical details of getting around, from lifts to signs. A portrait can tell visitors how someone lives, while the space around the portrait can prompt them to consider which design choices make ordinary journeys easier."
+        ],
+        "vocab": [
+          [
+            "rehabilitation",
+            "/ˌriːhəˌbɪlɪˈteɪʃən/",
+            "康复",
+            "Rehabilitation helped him return to work."
+          ],
+          [
+            "commute",
+            "/kəˈmjuːt/",
+            "通勤；上下班路程",
+            "She passes the station on her morning commute."
+          ],
+          [
+            "funicular",
+            "/fjuːˈnɪkjələr/",
+            "缆索铁路",
+            "We took the funicular up the steep hill."
+          ],
+          [
+            "ratification",
+            "/ˌrætəfɪˈkeɪʃən/",
+            "正式批准（条约等）",
+            "Ratification of the treaty took several months."
+          ],
+          [
+            "milestone",
+            "/ˈmaɪlstoʊn/",
+            "重要进展；里程碑",
+            "Getting her driving licence was a milestone."
+          ],
+          [
+            "on your own terms",
+            "/ɑːn jʊr oʊn tɜːrmz/",
+            "按自己的意愿或方式",
+            "The flexible hours let her return to work on her own terms."
+          ]
+        ],
+        "question": "What can a railway station offer as an exhibition venue?",
+        "thoughts": [
+          "It can reach people who might rarely visit a gallery.",
+          "A gallery can give visitors more time and quiet to explore each story closely."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "stories": [
       {
