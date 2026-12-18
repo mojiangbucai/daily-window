@@ -1,5 +1,208 @@
 window.DW_ISSUES = [
   {
+    "date": "2026-12-18",
+    "stories": [
+      {
+        "id": "2026-12-18-duterte-verdict",
+        "category": "Politics",
+        "region": "Philippines",
+        "date": "2026-12-17",
+        "source": "Associated Press",
+        "sourceUrl": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+        "title": "Philippine Senate removes Sara Duterte from office",
+        "dek": "Fifteen senators voted to convict the vice president in her impeachment trial. The ruling bars her from public office for life.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "12月17日，菲律宾参议院以弹劾法庭身份裁定副总统萨拉·杜特尔特在来源不明的财富一项指控上成立。15名参议员投票支持定罪。裁决将她免职，并终身禁止她担任公职。杜特尔特此前否认相关指控。",
+        "b1": [
+          "On December 17, the Philippine Senate found Vice President Sara Duterte guilty in her impeachment trial. Fifteen senators voted to convict her. Four voted to acquit her, and one of the 20 senators who could take part chose not to vote. The decision removed Duterte from office and barred her from holding public office for life.",
+          "The case centred on wealth that prosecutors said Duterte could not explain. They questioned how her financial records matched the information she had given in official statements about what she owned. Duterte denied wrongdoing. Her defence said the evidence did not prove the case against her.",
+          "Duterte had been expected to run for president in 2028. She and President Ferdinand Marcos Jr. won office as running mates in 2022, but their alliance later broke apart. Marcos said after the vote that he would nominate a replacement for her. The decision changes who holds the vice presidency now and who can compete in the next presidential election."
+        ],
+        "b2": [
+          "The Philippine Senate’s impeachment verdict ended Sara Duterte’s vice presidency on December 17 and barred her from public office for life. Fifteen senators voted to convict her over unexplained wealth, one more than the required 14. Four voted to acquit her, while another chose not to vote. The tally answered the question that had remained open after the closing arguments the day before.",
+          "The prosecutors pointed to discrepancies between financial records and official asset declarations. Duterte rejected the allegations, and her lawyers argued that the documents did not establish guilt. The senators were acting as an impeachment court. Their decision determines whether she can hold office and is separate from any criminal proceedings.",
+          "The immediate political question is who will take her place. President Ferdinand Marcos Jr. said he would nominate a replacement. The longer-term effect concerns the 2028 presidential election. Duterte had been considered a leading contender to succeed Marcos. Her removal and disqualification now require other politicians who were planning for that race to reconsider whom they might run against or work with."
+        ],
+        "vocab": [
+          [
+            "convict",
+            "/kənˈvɪkt/",
+            "裁定有罪",
+            "Fifteen senators voted to convict her."
+          ],
+          [
+            "acquit",
+            "/əˈkwɪt/",
+            "宣告无罪",
+            "Four senators voted to acquit her."
+          ],
+          [
+            "tally",
+            "/ˈtæli/",
+            "计票结果；总数",
+            "The clerk read out the final tally."
+          ],
+          [
+            "discrepancy",
+            "/dɪˈskrepənsi/",
+            "差异；不一致",
+            "The audit found a discrepancy between the records."
+          ],
+          [
+            "bar",
+            "/bɑːr/",
+            "禁止；取消资格",
+            "The ruling bars him from holding office."
+          ],
+          [
+            "nominate",
+            "/ˈnɑːməneɪt/",
+            "提名",
+            "The president will nominate a replacement."
+          ]
+        ],
+        "question": "What should elected officials explain to the public after an impeachment verdict?",
+        "thoughts": [
+          "They should explain which evidence and rules led to their decision.",
+          "They should also explain how the vacancy will be filled so people know what happens next."
+        ]
+      },
+      {
+        "id": "2026-12-18-micron-marcy-packaging",
+        "category": "Technology & Work",
+        "region": "United States",
+        "date": "2026-12-17",
+        "source": "Reuters",
+        "sourceUrl": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+        "title": "Micron plans a $25 billion chip packaging site in New York",
+        "dek": "The company expects the Marcy facility to begin production in 2031 and projects about 3,000 direct jobs when fully built.",
+        "scene": "health",
+        "readTime": 4,
+        "background": "美光科技12月17日宣布，计划在纽约州马西投资250亿美元，建设其在美国首座面向高带宽内存的先进封装设施，预计2031年投产。公司预计，项目全面建成后将带来约1.8万个就业岗位，其中约3000个为美光直接雇用的岗位。",
+        "b1": [
+          "Micron Technology announced on December 17 that it plans to spend 25 billion dollars on a chip packaging site in Marcy, New York. It would be the company’s first site of this kind in the United States for high-bandwidth memory. Micron expects production at the new site to begin in 2031.",
+          "In chipmaking, packaging is a step that makes chips ready to work inside a larger device. The Marcy project will focus on memory that can move large amounts of data quickly. Before the new site opens, Micron plans to use space at another Marcy facility to test its production process on a smaller scale.",
+          "The company estimates that about 18,000 jobs will be created when the project is fully built. About 3,000 of those jobs would be directly with Micron. For someone living near Marcy, the announcement is a reason to ask what kinds of workers will be needed and when openings may appear. The answers will become clearer as the project moves ahead."
+        ],
+        "b2": [
+          "Micron’s 25 billion dollar plan for Marcy, New York, highlights a stage of chipmaking that can be easy to overlook. Advanced packaging connects chips and helps them function together. The planned facility will focus on high-bandwidth memory, which moves data quickly and is used in computing systems that handle demanding workloads. Micron expects production at the new site to start in 2031.",
+          "The company has also reached an agreement to use some of Wolfspeed’s existing cleanroom space in Marcy. Micron plans to establish a small pilot production line there by 2028, before the larger facility is ready. That gives it a place to develop and test processes ahead of manufacturing at higher volumes.",
+          "The employment figures describe the company’s expectations at full build-out. Micron projects about 18,000 total jobs, including around 3,000 direct positions at the company. For local schools and workers, the timing of hiring matters alongside the size of the estimate. The pilot line and the full-scale facility represent different stages, each with its own needs."
+        ],
+        "vocab": [
+          [
+            "packaging",
+            "/ˈpækɪdʒɪŋ/",
+            "封装",
+            "The engineers work on advanced chip packaging."
+          ],
+          [
+            "bandwidth",
+            "/ˈbændwɪdθ/",
+            "带宽；数据传输能力",
+            "Higher bandwidth helps the system move data faster."
+          ],
+          [
+            "facility",
+            "/fəˈsɪləti/",
+            "设施；工厂",
+            "The company plans to build a research facility."
+          ],
+          [
+            "pilot line",
+            "/ˈpaɪlət laɪn/",
+            "试验性生产线",
+            "The pilot line lets engineers test the process."
+          ],
+          [
+            "cleanroom",
+            "/ˈkliːnruːm/",
+            "洁净室",
+            "The team tests components in a cleanroom."
+          ],
+          [
+            "project",
+            "/prəˈdʒekt/",
+            "预计；预测",
+            "The company projects steady growth in demand."
+          ]
+        ],
+        "question": "How could a town prepare for a major employer that plans to open several years from now?",
+        "thoughts": [
+          "Local colleges could build courses around skills that several employers need.",
+          "The town could wait for confirmed hiring plans before committing money to specialised programmes."
+        ]
+      },
+      {
+        "id": "2026-12-18-normandy-museum-loans",
+        "category": "Culture",
+        "region": "France / United Kingdom",
+        "date": "2026-12-16",
+        "source": "The Art Newspaper",
+        "sourceUrl": "https://www.theartnewspaper.com/2026/12/16/lewis-chessmen-sutton-hoo-treasures-renaissance-drawings-to-be-loaned-to-normandy-museums-in-bayeux-tapestry-exchange",
+        "title": "Chess pieces and a ship-burial helmet are headed to Normandy",
+        "dek": "Three exhibitions planned for 2027 will bring British Museum objects to France under the agreement that sent the Bayeux Tapestry to London.",
+        "scene": "climate",
+        "readTime": 4,
+        "background": "《艺术新闻》12月16日报道，大英博物馆将为法国诺曼底2027年的三场展览出借文艺复兴素描、刘易斯棋子和萨顿胡船葬文物。这是英法文物互借的一部分，法国出借的贝叶挂毯目前在伦敦展出。",
+        "b1": [
+          "Visitors in Normandy will be able to see three groups of objects from the British Museum in 2027. The exhibitions are part of an agreement between France and the United Kingdom. Under that agreement, France lent the Bayeux Tapestry to the British Museum in London. It tells the story of the Norman invasion of England and the Battle of Hastings in 1066.",
+          "The first of the French exhibitions is due to open in Rouen in January and will include drawings by artists such as Leonardo da Vinci and Michelangelo. A second show in Rouen will feature 34 of the Lewis chess pieces. These small figures were found on the Isle of Lewis in Scotland. A museum in Caen will show objects found in a ship burial at Sutton Hoo in England, including a helmet.",
+          "The loans let people see objects they might otherwise have to travel much farther to find. Each exhibition also gives a local museum the chance to tell the objects’ stories in its own way."
+        ],
+        "b2": [
+          "Three 2027 exhibitions in Normandy will form the French side of a museum exchange already visible in London, where the British Museum is displaying the Bayeux Tapestry. The Art Newspaper reported on December 16 that Rouen would host exhibitions of Renaissance drawings and medieval chess pieces, while Caen would display objects from the Sutton Hoo ship burial.",
+          "The drawings are scheduled to go on view in January. The two other exhibitions are due to open in April. The chess exhibition will include 34 pieces from the Lewis collection, whose carved figures were discovered on a Scottish island. The Sutton Hoo display will include the seventh-century helmet found at a ship burial in Suffolk. The objects can help tell stories about games, craft and status from different periods.",
+          "Lending also means making practical choices. Some of the Renaissance drawings are rarely lent because prolonged exposure to light can damage them. A temporary exhibition can broaden public access while giving museums a specific period in which to manage those risks. The dates are part of how the exchange works."
+        ],
+        "vocab": [
+          [
+            "loan",
+            "/loʊn/",
+            "借展；出借物",
+            "The helmet is on loan from another museum."
+          ],
+          [
+            "tapestry",
+            "/ˈtæpəstri/",
+            "挂毯；织锦",
+            "The tapestry tells a story through pictures."
+          ],
+          [
+            "carve",
+            "/kɑːrv/",
+            "雕刻",
+            "The artist carved a figure from wood."
+          ],
+          [
+            "burial",
+            "/ˈberiəl/",
+            "埋葬；墓葬",
+            "The objects were found at a burial site."
+          ],
+          [
+            "prolonged",
+            "/prəˈlɔːŋd/",
+            "长时间的；持续的",
+            "The paper can be damaged by prolonged exposure to light."
+          ],
+          [
+            "broaden",
+            "/ˈbrɔːdən/",
+            "扩大；拓宽",
+            "The gallery hopes to broaden access to its collection."
+          ]
+        ],
+        "question": "When should a museum lend a fragile object to another institution?",
+        "thoughts": [
+          "A short loan can be worthwhile when it lets a new audience see an important object.",
+          "A museum could lend a reproduction if transport and display would put the original at risk."
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "stories": [
       {
